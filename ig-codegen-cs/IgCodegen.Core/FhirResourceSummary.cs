@@ -11,7 +11,8 @@ public sealed record FhirResourceSummary(
     [property: JsonPropertyName("name")] string? Name,
     [property: JsonPropertyName("kind")] string? Kind,
     [property: JsonPropertyName("derivation")] string? Derivation,
-    // StructureDefinition.type is a string, NamingSystem.type a CodeableConcept: keep only the former.
+    // StructureDefinition.type; other resource types reuse the name for a CodeableConcept
+    // (NamingSystem) or a boolean (OperationDefinition), hence the lenient converter.
     [property:
         JsonPropertyName("type"),
         JsonConverter(typeof(StringOrNullConverter))

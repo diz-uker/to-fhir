@@ -15,8 +15,8 @@ public record FhirResourceSummary(
     @Nullable String name,
     @Nullable String kind,
     @Nullable String derivation,
-    // StructureDefinition.type is a string, NamingSystem.type a CodeableConcept: keep only the
-    // former.
+    // StructureDefinition.type; other resource types reuse the name for a CodeableConcept
+    // (NamingSystem) or a boolean (OperationDefinition), hence the lenient deserializer.
     @JsonDeserialize(using = StringOrNullDeserializer.class) @Nullable String type,
     @Nullable String content,
     @Nullable String description,
