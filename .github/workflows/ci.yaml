@@ -89,6 +89,16 @@ jobs:
         with:
           persist-credentials: false
 
+      # this job rebuilds from a fresh checkout rather than reusing java-build's output, so the
+      # prerelease version has to be stamped here too or the committed version gets published
+      - name: Stamp prerelease version
+        if: ${{ github.event.release.prerelease }}
+        env:
+          TAG: ${{ github.event.release.tag_name }}
+        run: |
+          VERSION="${TAG#v}"
+          sed -i "s/version = '.*' \/\/ x-release-please-version/version = '${VERSION}' \/\/ x-release-please-version/" build.gradle
+
       - name: Set up JDK
         uses: actions/setup-java@b843ebf9b913146b38da2eaa7aeddf76074ae1ad # v6.1.0
         with:
