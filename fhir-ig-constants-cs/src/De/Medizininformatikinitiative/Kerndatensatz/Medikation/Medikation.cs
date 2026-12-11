@@ -3,6 +3,10 @@ using Hl7.Fhir.Model;
 
 namespace De.Medizininformatikinitiative.Kerndatensatz.Medikation;
 
+[global::System.CodeDom.Compiler.GeneratedCode(
+    "IgCodegen.CSharpConstantsGenerator",
+    "de.medizininformatikinitiative.kerndatensatz.medikation 2026.0.1"
+)]
 public static class Medikation
 {
     public static class CodeSystems
@@ -114,6 +118,10 @@ public static class Medikation
 }
 
 /// <summary>Extension methods for <see cref="Medikation.CodeSystems.MiiCsMedikationWirkstofftyp"/>.</summary>
+[global::System.CodeDom.Compiler.GeneratedCode(
+    "IgCodegen.CSharpConstantsGenerator",
+    "de.medizininformatikinitiative.kerndatensatz.medikation 2026.0.1"
+)]
 public static class MiiCsMedikationWirkstofftypExtensions
 {
     /// <returns>The CodeSystem URL <c>https://www.medizininformatik-initiative.de/fhir/core/modul-medikation/CodeSystem/wirkstofftyp</c>.</returns>
@@ -164,6 +172,10 @@ public static class MiiCsMedikationWirkstofftypExtensions
 }
 
 /// <summary>Extension methods for reading <see cref="Medikation.Extensions"/> from FHIR resources.</summary>
+[global::System.CodeDom.Compiler.GeneratedCode(
+    "IgCodegen.CSharpConstantsGenerator",
+    "de.medizininformatikinitiative.kerndatensatz.medikation 2026.0.1"
+)]
 public static class MedikationFhirExtensions
 {
     /// <summary>Gets the extension <c>https://www.medizininformatik-initiative.de/fhir/core/modul-medikation/StructureDefinition/wirkstoffrelation</c> from <paramref name="resource"/>, or <c>null</c> if absent.</summary>

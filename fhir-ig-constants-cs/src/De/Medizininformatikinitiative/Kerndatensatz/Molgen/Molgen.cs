@@ -3,6 +3,10 @@ using Hl7.Fhir.Model;
 
 namespace De.Medizininformatikinitiative.Kerndatensatz.Molgen;
 
+[global::System.CodeDom.Compiler.GeneratedCode(
+    "IgCodegen.CSharpConstantsGenerator",
+    "de.medizininformatikinitiative.kerndatensatz.molgen 2026.0.4"
+)]
 public static class Molgen
 {
     public static class Profiles
@@ -213,6 +217,10 @@ public static class Molgen
 }
 
 /// <summary>Extension methods for reading <see cref="Molgen.Extensions"/> from FHIR resources.</summary>
+[global::System.CodeDom.Compiler.GeneratedCode(
+    "IgCodegen.CSharpConstantsGenerator",
+    "de.medizininformatikinitiative.kerndatensatz.molgen 2026.0.4"
+)]
 public static class MolgenFhirExtensions
 {
     /// <summary>Gets the value of extension <c>https://www.medizininformatik-initiative.de/fhir/ext/modul-molgen/StructureDefinition/empfohlene-massnahme</c> from <paramref name="resource"/>, or <c>null</c> if absent.</summary>

@@ -2,12 +2,16 @@
 // Do not edit directly.
 package de.medizininformatikinitiative.kerndatensatz.laborbefund;
 
+import jakarta.annotation.Generated;
 import org.hl7.fhir.instance.model.api.IBaseHasExtensions;
 import org.hl7.fhir.r4.model.Coding;
 import org.hl7.fhir.r4.model.Extension;
 import org.jspecify.annotations.NonNull;
 import org.jspecify.annotations.Nullable;
 
+@Generated(
+    value = "io.github.dizuker.igcodegen.JavaConstantsGenerator",
+    comments = "from de.medizininformatikinitiative.kerndatensatz.laborbefund 2026.0.3")
 public final class Laborbefund {
   private Laborbefund() {}
 

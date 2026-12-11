@@ -64,12 +64,14 @@ public final class JavaConstantsGenerator {
       AnnotationSpec.builder(ClassName.get("org.jspecify.annotations", "NonNull")).build();
   private static final AnnotationSpec NULLABLE =
       AnnotationSpec.builder(ClassName.get("org.jspecify.annotations", "Nullable")).build();
+  private static final ClassName GENERATED_TYPE = ClassName.get("jakarta.annotation", "Generated");
 
   private JavaConstantsGenerator() {}
 
   public static JavaFile generate(IgPackageModel model, String javaPackageName, String className) {
     TypeSpec.Builder rootType =
         TypeSpec.classBuilder(className)
+            .addAnnotation(generatedAnnotation(model))
             .addModifiers(Modifier.PUBLIC, Modifier.FINAL)
             .addMethod(privateConstructor());
 
@@ -88,6 +90,21 @@ public final class JavaConstantsGenerator {
             model.packageName(),
             model.packageVersion())
         .skipJavaLangImports(true)
+        .build();
+  }
+
+  /**
+   * {@code @jakarta.annotation.Generated} on the root class, so tools that skip generated code
+   * (e.g. Error Prone's {@code disableWarningsInGeneratedCode}, which matches any annotation named
+   * {@code Generated}) recognize the output without a hand-maintained path exclusion. The
+   * annotation has {@code SOURCE} retention: compiling the output needs {@code
+   * jakarta.annotation-api} on the compile classpath, but not at runtime. Carries no {@code date},
+   * so regenerating an unchanged package yields an identical file.
+   */
+  private static AnnotationSpec generatedAnnotation(IgPackageModel model) {
+    return AnnotationSpec.builder(GENERATED_TYPE)
+        .addMember("value", "$S", JavaConstantsGenerator.class.getName())
+        .addMember("comments", "$S", "from " + model.packageName() + " " + model.packageVersion())
         .build();
   }
 

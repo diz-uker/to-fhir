@@ -40,3 +40,8 @@ def icd10gm() -> Coding:
 def pzn() -> Coding:
     """Return a fresh PZN coding template."""
     return Coding(system=fhir_systems.PZN)
+
+
+def ask() -> Coding:
+    """Return a fresh ASK coding template."""
+    return Coding(system=fhir_systems.ASK)

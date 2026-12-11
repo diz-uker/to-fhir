@@ -3,6 +3,10 @@ using Hl7.Fhir.Model;
 
 namespace De.Medizininformatikinitiative.Kerndatensatz.Base;
 
+[global::System.CodeDom.Compiler.GeneratedCode(
+    "IgCodegen.CSharpConstantsGenerator",
+    "de.medizininformatikinitiative.kerndatensatz.base 2026.0.1"
+)]
 public static class Base
 {
     public static class CodeSystems
@@ -136,6 +140,10 @@ public static class Base
 }
 
 /// <summary>Extension methods for <see cref="Base.CodeSystems.MiiCsPersonVitalstatus"/>.</summary>
+[global::System.CodeDom.Compiler.GeneratedCode(
+    "IgCodegen.CSharpConstantsGenerator",
+    "de.medizininformatikinitiative.kerndatensatz.base 2026.0.1"
+)]
 public static class MiiCsPersonVitalstatusExtensions
 {
     /// <returns>The CodeSystem URL <c>https://www.medizininformatik-initiative.de/fhir/core/modul-person/CodeSystem/Vitalstatus</c>.</returns>
@@ -201,6 +209,10 @@ public static class MiiCsPersonVitalstatusExtensions
 }
 
 /// <summary>Extension methods for reading <see cref="Base.Extensions"/> from FHIR resources.</summary>
+[global::System.CodeDom.Compiler.GeneratedCode(
+    "IgCodegen.CSharpConstantsGenerator",
+    "de.medizininformatikinitiative.kerndatensatz.base 2026.0.1"
+)]
 public static class BaseFhirExtensions
 {
     /// <summary>Gets the value of extension <c>https://www.medizininformatik-initiative.de/fhir/core/modul-prozedur/StructureDefinition/Durchfuehrungsabsicht</c> from <paramref name="resource"/>, or <c>null</c> if absent.</summary>

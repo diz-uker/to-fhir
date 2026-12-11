@@ -33,6 +33,23 @@ class JavaConstantsGeneratorTest {
   }
 
   @Test
+  void rootClassIsAnnotatedAsGenerated() {
+    IgPackageModel model = model(new TreeMap<>(), new TreeMap<>(), new TreeMap<>(), Map.of());
+
+    String source =
+        JavaConstantsGenerator.generate(model, "de.example.onkologie", "Onkologie").toString();
+
+    assertTrue(source.contains("import jakarta.annotation.Generated;"));
+    int annotationIndex = source.indexOf("@Generated(");
+    assertTrue(
+        annotationIndex >= 0 && annotationIndex < source.indexOf("public final class Onkologie"),
+        "expected @Generated on the root class");
+    assertTrue(
+        source.contains("value = \"io.github.dizuker.igcodegen.JavaConstantsGenerator\""), source);
+    assertTrue(source.contains("comments = \"from de.example.onkologie 1.0.0\""), source);
+  }
+
+  @Test
   void accessorMethodHasJavadocWithTheUrlValue() {
     TreeMap<String, String> codeSystems = new TreeMap<>();
     codeSystems.put(

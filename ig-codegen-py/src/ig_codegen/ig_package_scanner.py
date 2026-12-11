@@ -3,6 +3,7 @@
 from __future__ import annotations
 
 import json
+from collections.abc import Callable
 from pathlib import Path
 
 from .ig_package_model import (
@@ -28,8 +29,33 @@ def resolve_package_content_dir(
     return fhir_packages_dir / package_name
 
 
-def scan(package_content_dir: Path, package_name: str, package_version: str) -> IgPackageModel:
-    """Reads all JSON files in the package directory and classifies them."""
+def scan(
+    package_content_dir: Path,
+    package_name: str,
+    package_version: str,
+    include: Callable[[dict], bool] | None = None,
+) -> IgPackageModel:
+    """Reads all JSON files in the package directory and classifies them.
+
+    ``include``, if given, limits which CodeSystems, StructureDefinitions and NamingSystems
+    get constants, e.g. to generate a few CodeSystems of a large terminology package
+    instead of all of them::
+
+        wanted = {
+            "http://terminology.hl7.org/CodeSystem/v2-0203",
+            "http://terminology.hl7.org/CodeSystem/medicationrequest-category",
+        }
+        scan(directory, "hl7.terminology.r4", "7.5.0",
+             lambda r: r.get("resourceType") == "CodeSystem" and r.get("url") in wanted)
+
+    It receives the resource's raw JSON ``dict``, and only for resources that have an
+    ``id`` (and for CodeSystems and StructureDefinitions also a ``url``). ValueSets are
+    never generated, and ``include`` doesn't apply to them: every ValueSet in the package
+    is still used to resolve extension bindings. An extension bound to a CodeSystem that
+    ``include`` rejects falls back to the generic ``CodeableConcept``/``Coding``
+    parameter, since that CodeSystem gets no enum.
+    """
+    accept = include if include is not None else _include_all
     resources = _read_resources(package_content_dir)
 
     code_systems: dict[str, str] = {}
@@ -43,7 +69,7 @@ def scan(package_content_dir: Path, package_name: str, package_version: str) -> 
             continue
         rid = resource.get("id")
         url = resource.get("url")
-        if not rid or not url:
+        if not rid or not url or not accept(resource):
             continue
         _classify_code_system(
             resource, to_constant_name(rid), url, code_systems, code_system_concepts
@@ -56,7 +82,7 @@ def scan(package_content_dir: Path, package_name: str, package_version: str) -> 
             continue
         rid = resource.get("id")
         url = resource.get("url")
-        if not rid or not url:
+        if not rid or not url or not accept(resource):
             continue
         _classify_structure_definition(
             resource,
@@ -74,7 +100,7 @@ def scan(package_content_dir: Path, package_name: str, package_version: str) -> 
             continue
         rid = resource.get("id")
         unique_ids = resource.get("uniqueId")
-        if not rid or not unique_ids:
+        if not rid or not unique_ids or not accept(resource):
             continue
         by_type: dict[str, list[str]] = {}
         for uid in unique_ids:
@@ -100,6 +126,10 @@ def scan(package_content_dir: Path, package_name: str, package_version: str) -> 
         extension_value_types=extension_value_types,
         naming_systems=dict(sorted(naming_systems.items())),
     )
+
+
+def _include_all(_resource: dict) -> bool:
+    return True
 
 
 def _read_resources(package_content_dir: Path) -> list[dict]:

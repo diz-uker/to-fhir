@@ -2,6 +2,11 @@
 // edit directly.
 package de.medizininformatikinitiative.kerndatensatz.icu;
 
+import jakarta.annotation.Generated;
+
+@Generated(
+    value = "io.github.dizuker.igcodegen.JavaConstantsGenerator",
+    comments = "from de.medizininformatikinitiative.kerndatensatz.icu 2026.0.2")
 public final class Icu {
   private Icu() {}
 

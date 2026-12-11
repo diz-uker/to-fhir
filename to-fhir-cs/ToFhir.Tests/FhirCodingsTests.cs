@@ -14,6 +14,7 @@ public class FhirCodingsTests
             { FhirCodings.Atc, FhirSystems.Atc },
             { FhirCodings.Icd10Gm, FhirSystems.Icd10Gm },
             { FhirCodings.Pzn, FhirSystems.Pzn },
+            { FhirCodings.Ask, FhirSystems.Ask },
         };
 
     [Theory]
@@ -48,5 +49,11 @@ public class FhirCodingsTests
     public void PznTemplateHasNoVersion()
     {
         Assert.Null(FhirCodings.Pzn().Version);
+    }
+
+    [Fact]
+    public void AskTemplateHasNoVersion()
+    {
+        Assert.Null(FhirCodings.Ask().Version);
     }
 }

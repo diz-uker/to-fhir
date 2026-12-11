@@ -2,6 +2,10 @@
 
 namespace De.Medizininformatikinitiative.Kerndatensatz.Icu;
 
+[global::System.CodeDom.Compiler.GeneratedCode(
+    "IgCodegen.CSharpConstantsGenerator",
+    "de.medizininformatikinitiative.kerndatensatz.icu 2026.0.2"
+)]
 public static class Icu
 {
     public static class Profiles

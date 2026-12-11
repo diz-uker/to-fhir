@@ -36,8 +36,46 @@ public sealed class IgPackageScanner
         return Path.Combine(fhirPackagesDir, packageName);
     }
 
-    public IgPackageModel Scan(string packageContentDir, string packageName, string packageVersion)
+    /// <summary>Scans every CodeSystem, StructureDefinition and NamingSystem in the package.</summary>
+    public IgPackageModel Scan(string packageContentDir, string packageName, string packageVersion) =>
+        Scan(packageContentDir, packageName, packageVersion, _ => true);
+
+    /// <summary>
+    /// Scans only the CodeSystems, StructureDefinitions and NamingSystems that
+    /// <paramref name="include"/> accepts, e.g. to generate constants for a few CodeSystems of a
+    /// large terminology package instead of all of them:
+    /// <code>
+    /// var wanted = new HashSet&lt;string&gt;
+    /// {
+    ///     "http://terminology.hl7.org/CodeSystem/v2-0203",
+    ///     "http://terminology.hl7.org/CodeSystem/medicationrequest-category",
+    /// };
+    /// scanner.Scan(dir, "hl7.terminology.r4", "7.5.0",
+    ///     r => r.ResourceType == "CodeSystem" &amp;&amp; wanted.Contains(r.Url!));
+    /// </code>
+    /// </summary>
+    /// <remarks>
+    /// <para>
+    /// <paramref name="include"/> only sees resources that have an <c>id</c>, and for CodeSystems
+    /// and StructureDefinitions also a <c>url</c>. NamingSystems have no <c>url</c>, so check
+    /// <see cref="FhirResourceSummary.ResourceType"/> before relying on
+    /// <see cref="FhirResourceSummary.Url"/>, as above.
+    /// </para>
+    /// <para>
+    /// ValueSets are never generated, and <paramref name="include"/> doesn't apply to them: every
+    /// ValueSet in the package is still used to resolve extension bindings. An extension bound to
+    /// a CodeSystem that <paramref name="include"/> rejects falls back to the generic
+    /// <c>CodeableConcept</c>/<c>Coding</c> parameter, since that CodeSystem gets no enum.
+    /// </para>
+    /// </remarks>
+    public IgPackageModel Scan(
+        string packageContentDir,
+        string packageName,
+        string packageVersion,
+        Func<FhirResourceSummary, bool> include
+    )
     {
+        ArgumentNullException.ThrowIfNull(include);
         var resources = ReadResources(packageContentDir);
 
         var codeSystems = new SortedDictionary<string, string>(StringComparer.Ordinal);
@@ -50,7 +88,7 @@ public sealed class IgPackageScanner
         {
             if (resource.ResourceType != "CodeSystem")
                 continue;
-            if (resource.Id is null || resource.Url is null)
+            if (resource.Id is null || resource.Url is null || !include(resource))
                 continue;
             ClassifyCodeSystem(
                 resource,
@@ -67,7 +105,7 @@ public sealed class IgPackageScanner
         {
             if (resource.ResourceType != "StructureDefinition")
                 continue;
-            if (resource.Id is null || resource.Url is null)
+            if (resource.Id is null || resource.Url is null || !include(resource))
                 continue;
             ClassifyStructureDefinition(
                 resource,
@@ -85,7 +123,12 @@ public sealed class IgPackageScanner
         {
             if (resource.ResourceType != "NamingSystem")
                 continue;
-            if (resource.Id is null || resource.UniqueId is null || resource.UniqueId.Count == 0)
+            if (
+                resource.Id is null
+                || resource.UniqueId is null
+                || resource.UniqueId.Count == 0
+                || !include(resource)
+            )
                 continue;
             var constantName = NameUtils.ToConstantName(resource.Id);
             var byTypeMutable = new SortedDictionary<string, List<string>>(StringComparer.Ordinal);

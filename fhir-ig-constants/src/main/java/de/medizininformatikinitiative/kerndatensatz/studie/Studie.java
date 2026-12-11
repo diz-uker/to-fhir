@@ -2,6 +2,7 @@
 // edit directly.
 package de.medizininformatikinitiative.kerndatensatz.studie;
 
+import jakarta.annotation.Generated;
 import java.util.Optional;
 import org.hl7.fhir.instance.model.api.IBaseHasExtensions;
 import org.hl7.fhir.r4.model.BooleanType;
@@ -14,6 +15,9 @@ import org.hl7.fhir.r4.model.StringType;
 import org.jspecify.annotations.NonNull;
 import org.jspecify.annotations.Nullable;
 
+@Generated(
+    value = "io.github.dizuker.igcodegen.JavaConstantsGenerator",
+    comments = "from de.medizininformatikinitiative.kerndatensatz.studie 2026.0.2")
 public final class Studie {
   private Studie() {}
 

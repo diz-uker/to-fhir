@@ -16,6 +16,7 @@ TEMPLATES: list[tuple[Callable[[], Coding], str]] = [
     (fhir_codings.atc, fhir_systems.ATC),
     (fhir_codings.icd10gm, fhir_systems.ICD10GM),
     (fhir_codings.pzn, fhir_systems.PZN),
+    (fhir_codings.ask, fhir_systems.ASK),
 ]
 
 
@@ -45,3 +46,6 @@ class TestTemplates:
 
     def test_pzn_has_no_version(self) -> None:
         assert fhir_codings.pzn().version is None
+
+    def test_ask_has_no_version(self) -> None:
+        assert fhir_codings.ask().version is None

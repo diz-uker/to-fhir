@@ -3,6 +3,10 @@ using Hl7.Fhir.Model;
 
 namespace De.Medizininformatikinitiative.Kerndatensatz.Laborbefund;
 
+[global::System.CodeDom.Compiler.GeneratedCode(
+    "IgCodegen.CSharpConstantsGenerator",
+    "de.medizininformatikinitiative.kerndatensatz.laborbefund 2026.0.3"
+)]
 public static class Laborbefund
 {
     public static class Profiles
@@ -70,6 +74,10 @@ public static class Laborbefund
 }
 
 /// <summary>Extension methods for reading <see cref="Laborbefund.Extensions"/> from FHIR resources.</summary>
+[global::System.CodeDom.Compiler.GeneratedCode(
+    "IgCodegen.CSharpConstantsGenerator",
+    "de.medizininformatikinitiative.kerndatensatz.laborbefund 2026.0.3"
+)]
 public static class LaborbefundFhirExtensions
 {
     /// <summary>Gets the value of extension <c>https://www.medizininformatik-initiative.de/fhir/core/modul-labor/StructureDefinition/InterpretationsbeeinflussendeEigenschaft</c> from <paramref name="resource"/>, or <c>null</c> if absent.</summary>

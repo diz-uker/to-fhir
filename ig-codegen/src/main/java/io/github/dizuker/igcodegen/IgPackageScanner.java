@@ -12,6 +12,7 @@ import java.util.List;
 import java.util.Map;
 import java.util.Set;
 import java.util.TreeMap;
+import java.util.function.Predicate;
 import org.jspecify.annotations.Nullable;
 import tools.jackson.databind.ObjectMapper;
 
@@ -45,7 +46,39 @@ public final class IgPackageScanner {
     return fhirPackagesDir.resolve(packageName);
   }
 
+  /** Scans every CodeSystem, StructureDefinition and NamingSystem in the package. */
   public IgPackageModel scan(Path packageContentDir, String packageName, String packageVersion) {
+    return scan(packageContentDir, packageName, packageVersion, resource -> true);
+  }
+
+  /**
+   * Scans only the CodeSystems, StructureDefinitions and NamingSystems that {@code include}
+   * accepts, e.g. to generate constants for a few CodeSystems of a large terminology package
+   * instead of all of them:
+   *
+   * <pre>{@code
+   * Set<String> wanted = Set.of(
+   *     "http://terminology.hl7.org/CodeSystem/v2-0203",
+   *     "http://terminology.hl7.org/CodeSystem/medicationrequest-category");
+   * scanner.scan(dir, "hl7.terminology.r4", "7.5.0",
+   *     resource -> "CodeSystem".equals(resource.resourceType()) && wanted.contains(resource.url()));
+   * }</pre>
+   *
+   * <p>{@code include} only sees resources that have an {@code id}, and for CodeSystems and
+   * StructureDefinitions also a {@code url}. NamingSystems have no {@code url}, so a filter on
+   * {@link FhirResourceSummary#url()} must allow for {@code null}, e.g. by checking {@link
+   * FhirResourceSummary#resourceType()} first as above ({@code Set.of(...).contains(null)} throws).
+   *
+   * <p>ValueSets are never generated, and {@code include} doesn't apply to them: every ValueSet in
+   * the package is still used to resolve extension bindings. An extension bound to a CodeSystem
+   * that {@code include} rejects falls back to the generic {@code CodeableConcept}/{@code Coding}
+   * parameter, since that CodeSystem gets no enum.
+   */
+  public IgPackageModel scan(
+      Path packageContentDir,
+      String packageName,
+      String packageVersion,
+      Predicate<? super FhirResourceSummary> include) {
     List<FhirResourceSummary> resources = readResources(packageContentDir);
 
     TreeMap<String, String> codeSystems = new TreeMap<>();
@@ -60,7 +93,7 @@ public final class IgPackageScanner {
       }
       String id = resource.id();
       String url = resource.url();
-      if (id == null || url == null) {
+      if (id == null || url == null || !include.test(resource)) {
         continue;
       }
       classifyCodeSystem(
@@ -77,7 +110,7 @@ public final class IgPackageScanner {
       }
       String id = resource.id();
       String url = resource.url();
-      if (id == null || url == null) {
+      if (id == null || url == null || !include.test(resource)) {
         continue;
       }
       classifyStructureDefinition(
@@ -97,7 +130,7 @@ public final class IgPackageScanner {
       }
       String id = resource.id();
       List<FhirResourceSummary.UniqueId> uniqueIds = resource.uniqueId();
-      if (id == null || uniqueIds == null || uniqueIds.isEmpty()) {
+      if (id == null || uniqueIds == null || uniqueIds.isEmpty() || !include.test(resource)) {
         continue;
       }
       TreeMap<String, List<String>> byType = new TreeMap<>();

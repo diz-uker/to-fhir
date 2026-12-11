@@ -22,3 +22,6 @@ ICD10GM = "http://fhir.de/CodeSystem/bfarm/icd-10-gm"
 
 #: The PZN system.
 PZN = "http://fhir.de/CodeSystem/ifa/pzn"
+
+#: The ASK (Arzneistoffkatalog) system.
+ASK = "http://fhir.de/CodeSystem/ask"
