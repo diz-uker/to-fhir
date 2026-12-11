@@ -28,7 +28,8 @@ import tools.jackson.databind.ObjectMapper;
  * "igCodegen": {
  *   "hl7.terminology.r4": {
  *     "className": "Terminology",
- *     "include": ["http://terminology.hl7.org/CodeSystem/v2-0203"]
+ *     "include": ["http://terminology.hl7.org/CodeSystem/v2-0203"],
+ *     "naming": "name"
  *   }
  * }
  * }</pre>
@@ -91,8 +92,9 @@ public final class IgCodegen {
       String packageVersion,
       PackageManifest.PackageOptions options) {
     List<String> include = options.include();
+    ResourceNaming naming = options.resourceNaming();
     if (include == null) {
-      return scanner.scan(packageContentDir, packageName, packageVersion);
+      return scanner.scan(packageContentDir, packageName, packageVersion, resource -> true, naming);
     }
     Set<String> wanted = Set.copyOf(include);
     Set<String> found = new HashSet<>();
@@ -108,7 +110,8 @@ public final class IgCodegen {
                 found.add(url);
               }
               return match;
-            });
+            },
+            naming);
     Set<String> missing = new TreeSet<>(wanted);
     missing.removeAll(found);
     if (!missing.isEmpty()) {

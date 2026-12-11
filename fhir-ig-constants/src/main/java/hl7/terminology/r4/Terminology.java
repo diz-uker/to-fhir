@@ -21,11 +21,11 @@ public final class Terminology {
      *
      * @return {@code http://terminology.hl7.org/CodeSystem/v2-0203}
      */
-    public static String v20203() {
+    public static String identifierType() {
       return "http://terminology.hl7.org/CodeSystem/v2-0203";
     }
 
-    public enum V20203 {
+    public enum IdentifierType {
       /** {@code AC} - Accreditation/Certification Identifier */
       AC("AC", "Accreditation/Certification Identifier"),
 
@@ -478,7 +478,7 @@ public final class Terminology {
 
       private final @Nullable String display;
 
-      V20203(@NonNull String code, @Nullable String display) {
+      IdentifierType(@NonNull String code, @Nullable String display) {
         this.code = code;
         this.display = display;
       }
@@ -486,7 +486,7 @@ public final class Terminology {
       /**
        * @return the CodeSystem URL {@code http://terminology.hl7.org/CodeSystem/v2-0203}
        */
-      public @NonNull String system(@NonNull V20203 this) {
+      public @NonNull String system(@NonNull IdentifierType this) {
         return "http://terminology.hl7.org/CodeSystem/v2-0203";
       }
 
@@ -494,7 +494,7 @@ public final class Terminology {
        * @return a new {@link Coding} for this concept, with system {@code
        *     http://terminology.hl7.org/CodeSystem/v2-0203}
        */
-      public @NonNull Coding coding(@NonNull V20203 this) {
+      public @NonNull Coding coding(@NonNull IdentifierType this) {
         return new Coding("http://terminology.hl7.org/CodeSystem/v2-0203", code, display);
       }
 
@@ -503,8 +503,8 @@ public final class Terminology {
        * @return an {@link Optional} containing the constant whose {@code code} matches, or empty if
        *     none matches
        */
-      public static Optional<@NonNull V20203> fromValue(@NonNull String code) {
-        for (V20203 value : values()) {
+      public static Optional<@NonNull IdentifierType> fromValue(@NonNull String code) {
+        for (IdentifierType value : values()) {
           if (value.code.equals(code)) {
             return Optional.of(value);
           }
@@ -517,7 +517,7 @@ public final class Terminology {
        * @return the constant whose {@code code} matches
        * @throws IllegalArgumentException if no constant has that code
        */
-      public static @NonNull V20203 fromValueOrThrow(@NonNull String code) {
+      public static @NonNull IdentifierType fromValueOrThrow(@NonNull String code) {
         return fromValue(code)
             .orElseThrow(() -> new IllegalArgumentException("Unknown code: " + code));
       }

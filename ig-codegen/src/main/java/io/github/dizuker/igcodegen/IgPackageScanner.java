@@ -79,6 +79,22 @@ public final class IgPackageScanner {
       String packageName,
       String packageVersion,
       Predicate<? super FhirResourceSummary> include) {
+    return scan(packageContentDir, packageName, packageVersion, include, ResourceNaming.ID);
+  }
+
+  /**
+   * Like {@link #scan(Path, String, String, Predicate)}, taking each resource's constant name from
+   * the source {@code naming} selects.
+   *
+   * @throws IllegalArgumentException if two CodeSystems, two profiles, two extensions or two
+   *     NamingSystems get the same constant name
+   */
+  public IgPackageModel scan(
+      Path packageContentDir,
+      String packageName,
+      String packageVersion,
+      Predicate<? super FhirResourceSummary> include,
+      ResourceNaming naming) {
     List<FhirResourceSummary> resources = readResources(packageContentDir);
 
     TreeMap<String, String> codeSystems = new TreeMap<>();
@@ -96,8 +112,9 @@ public final class IgPackageScanner {
       if (id == null || url == null || !include.test(resource)) {
         continue;
       }
-      classifyCodeSystem(
-          resource, NameUtils.toConstantName(id), url, codeSystems, codeSystemConcepts);
+      String constantName = constantName(resource, id, naming);
+      requireUnique("CodeSystem", codeSystems, constantName, url);
+      classifyCodeSystem(resource, constantName, url, codeSystems, codeSystemConcepts);
     }
 
     // Built up front (a second pass over `resources`) so an extension's `binding.valueSet` can be
@@ -115,7 +132,7 @@ public final class IgPackageScanner {
       }
       classifyStructureDefinition(
           resource,
-          NameUtils.toConstantName(id),
+          constantName(resource, id, naming),
           url,
           profiles,
           extensions,
@@ -141,9 +158,9 @@ public final class IgPackageScanner {
         byType.computeIfAbsent(uid.type(), k -> new ArrayList<>()).add(uid.value());
       }
       if (!byType.isEmpty()) {
-        namingSystems.put(
-            NameUtils.toConstantName(id),
-            new NamingSystemUniqueIds(resource.description(), byType));
+        String constantName = constantName(resource, id, naming);
+        requireUnique("NamingSystem", namingSystems, constantName, id);
+        namingSystems.put(constantName, new NamingSystemUniqueIds(resource.description(), byType));
       }
     }
 
@@ -188,6 +205,7 @@ public final class IgPackageScanner {
     if ("complex-type".equals(kind)
         && "constraint".equals(derivation)
         && "Extension".equals(resource.type())) {
+      requireUnique("extension", extensions, constantName, url);
       extensions.put(constantName, url);
       extensionValueTypes.put(
           constantName, extensionValueType(resource, codeSystemUrlByValueSetUrl));
@@ -196,6 +214,7 @@ public final class IgPackageScanner {
 
     if ("resource".equals(kind) && "constraint".equals(derivation)) {
       String version = resource.version();
+      requireUnique("profile", profiles, constantName, url);
       profiles.put(constantName, version == null ? url : url + "|" + version);
     }
   }
@@ -317,6 +336,35 @@ public final class IgPackageScanner {
       return null;
     }
     return onlyInclude.system();
+  }
+
+  private static String constantName(
+      FhirResourceSummary resource, String id, ResourceNaming naming) {
+    String name = resource.name();
+    if (naming == ResourceNaming.NAME && name != null && !name.isBlank()) {
+      return NameUtils.toConstantName(name);
+    }
+    return NameUtils.toConstantName(id);
+  }
+
+  /**
+   * Fails if {@code constantName} is already taken in {@code constants}, rather than letting the
+   * second resource silently overwrite the first.
+   */
+  private static void requireUnique(
+      String what, Map<String, ?> constants, String constantName, String newResource) {
+    Object existing = constants.get(constantName);
+    if (existing != null) {
+      throw new IllegalArgumentException(
+          "Two "
+              + what
+              + " resources get the constant name "
+              + constantName
+              + ": "
+              + (existing instanceof NamingSystemUniqueIds ? "an earlier one" : existing)
+              + " and "
+              + newResource);
+    }
   }
 
   private static void classifyCodeSystem(

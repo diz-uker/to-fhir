@@ -88,6 +88,58 @@ class IgCodegenOptionsTest {
     assertThrows(JacksonException.class, () -> generate(dir, packageJson));
   }
 
+  @Test
+  void namingNameTakesConstantNamesFromTheNameAndFallsBackToTheId(@TempDir Path dir)
+      throws Exception {
+    Path packageJson =
+        manifest(dir, "\"igCodegen\": {\"%s\": {\"naming\": \"name\"}}".formatted(PACKAGE));
+
+    String source = Files.readString(generate(dir, packageJson).getFirst());
+
+    assertTrue(source.contains("String wantedSystem()"), source);
+    // The "unwanted" fixture has no name.
+    assertTrue(source.contains("String unwanted()"), source);
+  }
+
+  @Test
+  void namingIdIsTheDefault(@TempDir Path dir) throws Exception {
+    String source = Files.readString(generate(dir, manifest(dir, "")).getFirst());
+
+    assertTrue(source.contains("String wanted()"), source);
+    assertFalse(source.contains("wantedSystem"), source);
+  }
+
+  @Test
+  void rejectsTwoResourcesWithTheSameName(@TempDir Path dir) throws Exception {
+    Path packageJson =
+        manifest(dir, "\"igCodegen\": {\"%s\": {\"naming\": \"name\"}}".formatted(PACKAGE));
+    Files.writeString(
+        dir.resolve("node_modules").resolve(PACKAGE).resolve("CodeSystem-duplicate.json"),
+        """
+        {
+          "resourceType": "CodeSystem",
+          "id": "duplicate",
+          "name": "WantedSystem",
+          "url": "https://example.org/CodeSystem/duplicate",
+          "content": "not-present"
+        }
+        """);
+
+    IllegalArgumentException e =
+        assertThrows(IllegalArgumentException.class, () -> generate(dir, packageJson));
+    assertTrue(e.getMessage().contains("WANTED_SYSTEM"), e.getMessage());
+  }
+
+  @Test
+  void rejectsUnknownNamingValues(@TempDir Path dir) throws Exception {
+    Path packageJson =
+        manifest(dir, "\"igCodegen\": {\"%s\": {\"naming\": \"title\"}}".formatted(PACKAGE));
+
+    IllegalArgumentException e =
+        assertThrows(IllegalArgumentException.class, () -> generate(dir, packageJson));
+    assertTrue(e.getMessage().contains("title"), e.getMessage());
+  }
+
   private static List<Path> generate(Path dir, Path packageJson) throws Exception {
     return new IgCodegen().generate(packageJson, dir.resolve("node_modules"), dir.resolve("out"));
   }
@@ -98,7 +150,13 @@ class IgCodegenOptionsTest {
     Files.writeString(
         packageDir.resolve("CodeSystem-wanted.json"),
         """
-        {"resourceType": "CodeSystem", "id": "wanted", "url": "%s", "content": "not-present"}
+        {
+          "resourceType": "CodeSystem",
+          "id": "wanted",
+          "name": "WantedSystem",
+          "url": "%s",
+          "content": "not-present"
+        }
         """
             .formatted(WANTED_CS));
     Files.writeString(

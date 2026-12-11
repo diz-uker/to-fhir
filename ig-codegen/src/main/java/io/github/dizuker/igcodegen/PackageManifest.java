@@ -30,9 +30,24 @@ public record PackageManifest(
    *     hl7.terminology.r4})
    * @param include if set, only the CodeSystems, StructureDefinitions and NamingSystems with one of
    *     these canonical URLs get constants; every URL must match a resource in the package
+   * @param naming {@code "id"} (the default) or {@code "name"}: where each resource's constant name
+   *     comes from, see {@link ResourceNaming}
    */
-  public record PackageOptions(@Nullable String className, @Nullable List<String> include) {
-    static final PackageOptions NONE = new PackageOptions(null, null);
+  public record PackageOptions(
+      @Nullable String className, @Nullable List<String> include, @Nullable String naming) {
+    static final PackageOptions NONE = new PackageOptions(null, null, null);
+
+    /** The parsed {@link #naming}. */
+    public ResourceNaming resourceNaming() {
+      if (naming == null || "id".equals(naming)) {
+        return ResourceNaming.ID;
+      }
+      if ("name".equals(naming)) {
+        return ResourceNaming.NAME;
+      }
+      throw new IllegalArgumentException(
+          "igCodegen naming must be \"id\" or \"name\", not \"" + naming + "\"");
+    }
   }
 
   public static PackageManifest read(Path packageJsonFile, ObjectMapper objectMapper) {

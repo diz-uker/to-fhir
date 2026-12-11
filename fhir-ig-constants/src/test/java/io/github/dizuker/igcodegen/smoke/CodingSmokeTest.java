@@ -24,7 +24,7 @@ class CodingSmokeTest {
 
   @Test
   void terminologyCodingCarriesNoVersion() {
-    Coding coding = Terminology.CodeSystems.V20203.MR.coding();
+    Coding coding = Terminology.CodeSystems.IdentifierType.MR.coding();
     assertEquals("http://terminology.hl7.org/CodeSystem/v2-0203", coding.getSystem());
     assertEquals("MR", coding.getCode());
     assertEquals("Medical record number", coding.getDisplay());

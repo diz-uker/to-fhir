@@ -12,7 +12,8 @@ namespace IgCodegen;
 /// "igCodegen": {
 ///   "hl7.terminology.r4": {
 ///     "className": "Terminology",
-///     "include": ["http://terminology.hl7.org/CodeSystem/v2-0203"]
+///     "include": ["http://terminology.hl7.org/CodeSystem/v2-0203"],
+///     "naming": "name"
 ///   }
 /// }
 /// </code>
@@ -70,8 +71,9 @@ public sealed class IgCodegenTool
         PackageOptions options
     )
     {
+        var naming = options.ResourceNaming;
         if (options.Include is null)
-            return _scanner.Scan(contentDir, packageName, packageVersion);
+            return _scanner.Scan(contentDir, packageName, packageVersion, _ => true, naming);
 
         var wanted = options.Include.ToHashSet(StringComparer.Ordinal);
         var found = new HashSet<string>(StringComparer.Ordinal);
@@ -85,7 +87,8 @@ public sealed class IgCodegenTool
                 if (match)
                     found.Add(resource.Url!);
                 return match;
-            }
+            },
+            naming
         );
         var missing = wanted.Except(found).Order(StringComparer.Ordinal).ToList();
         if (missing.Count > 0)

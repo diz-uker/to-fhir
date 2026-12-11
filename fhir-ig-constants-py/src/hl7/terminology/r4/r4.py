@@ -10,9 +10,9 @@ from fhir.resources.R4B.coding import Coding
 
 class Terminology:
     class CodeSystems:
-        V2_0203 = "http://terminology.hl7.org/CodeSystem/v2-0203"
+        IDENTIFIER_TYPE = "http://terminology.hl7.org/CodeSystem/v2-0203"
 
-        class V20203(enum.Enum):
+        class IdentifierType(enum.Enum):
             """Concepts for http://terminology.hl7.org/CodeSystem/v2-0203."""
 
             code: str

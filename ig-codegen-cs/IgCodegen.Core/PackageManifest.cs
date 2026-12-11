@@ -46,12 +46,28 @@ public sealed record PackageManifest(
 /// If set, only the CodeSystems, StructureDefinitions and NamingSystems with one of these
 /// canonical URLs get constants; every URL must match a resource in the package.
 /// </param>
+/// <param name="Naming">
+/// <c>"id"</c> (the default) or <c>"name"</c>: where each resource's constant name comes from, see
+/// <see cref="ResourceNaming"/>.
+/// </param>
 // Unknown keys fail, so that a typo like "inclde" doesn't silently generate the whole package.
 [JsonUnmappedMemberHandling(JsonUnmappedMemberHandling.Disallow)]
 public sealed record PackageOptions(
     [property: JsonPropertyName("className")] string? ClassName = null,
-    [property: JsonPropertyName("include")] List<string>? Include = null
+    [property: JsonPropertyName("include")] List<string>? Include = null,
+    [property: JsonPropertyName("naming")] string? Naming = null
 )
 {
     public static readonly PackageOptions None = new();
+
+    /// <summary>The parsed <see cref="Naming"/>.</summary>
+    public ResourceNaming ResourceNaming =>
+        Naming switch
+        {
+            null or "id" => ResourceNaming.Id,
+            "name" => ResourceNaming.Name,
+            _ => throw new ArgumentException(
+                $"igCodegen naming must be \"id\" or \"name\", not \"{Naming}\""
+            ),
+        };
 }

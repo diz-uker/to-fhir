@@ -22,6 +22,8 @@ def _manifest(tmp_path: Path, ig_codegen: dict | None = None) -> Path:
         ("unwanted", "https://example.org/CodeSystem/unwanted"),
     ]:
         resource = {"resourceType": "CodeSystem", "id": rid, "url": url, "content": "not-present"}
+        if rid == "wanted":
+            resource["name"] = "WantedSystem"
         (package_dir / f"CodeSystem-{rid}.json").write_text(json.dumps(resource), encoding="utf-8")
     manifest: dict = {"name": "example", "version": "0.1.0", "dependencies": {PACKAGE: "1.0.0"}}
     if ig_codegen is not None:
@@ -78,4 +80,43 @@ class TestIgCodegenOptions:
         package_json = _manifest(tmp_path, {PACKAGE: {"inclde": [WANTED_CS]}})
 
         with pytest.raises(ValueError, match="inclde"):
+            _generate(tmp_path, package_json)
+
+    def test_naming_name_takes_constant_names_from_the_name_and_falls_back_to_the_id(
+        self, tmp_path: Path
+    ) -> None:
+        package_json = _manifest(tmp_path, {PACKAGE: {"naming": "name"}})
+
+        source = _generate(tmp_path, package_json)[0].read_text(encoding="utf-8")
+
+        assert "WANTED_SYSTEM = " in source
+        # The "unwanted" fixture has no name.
+        assert "UNWANTED = " in source
+
+    def test_naming_id_is_the_default(self, tmp_path: Path) -> None:
+        source = _generate(tmp_path, _manifest(tmp_path))[0].read_text(encoding="utf-8")
+
+        assert "WANTED = " in source
+        assert "WANTED_SYSTEM" not in source
+
+    def test_rejects_two_resources_with_the_same_name(self, tmp_path: Path) -> None:
+        package_json = _manifest(tmp_path, {PACKAGE: {"naming": "name"}})
+        duplicate = {
+            "resourceType": "CodeSystem",
+            "id": "duplicate",
+            "name": "WantedSystem",
+            "url": "https://example.org/CodeSystem/duplicate",
+            "content": "not-present",
+        }
+        (tmp_path / "node_modules" / PACKAGE / "CodeSystem-duplicate.json").write_text(
+            json.dumps(duplicate), encoding="utf-8"
+        )
+
+        with pytest.raises(ValueError, match="WANTED_SYSTEM"):
+            _generate(tmp_path, package_json)
+
+    def test_rejects_unknown_naming_values(self, tmp_path: Path) -> None:
+        package_json = _manifest(tmp_path, {PACKAGE: {"naming": "title"}})
+
+        with pytest.raises(ValueError, match="title"):
             _generate(tmp_path, package_json)

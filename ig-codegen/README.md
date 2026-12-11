@@ -160,7 +160,8 @@ Firely Terminal ignore it. The Java, C# and Python tools all read it.
 "igCodegen": {
   "hl7.terminology.r4": {
     "className": "Terminology",
-    "include": ["http://terminology.hl7.org/CodeSystem/v2-0203"]
+    "include": ["http://terminology.hl7.org/CodeSystem/v2-0203"],
+    "naming": "name"
   }
 }
 ```
@@ -170,10 +171,20 @@ Firely Terminal ignore it. The Java, C# and Python tools all read it.
   path still follow the package name.
 - `include` limits the CodeSystems, StructureDefinitions and NamingSystems that get constants to
   those with one of these canonical URLs, using the scan filter described below.
+- `naming` is `"id"` (the default) or `"name"`: where each CodeSystem's, profile's, extension's
+  and NamingSystem's constant name comes from. FHIR intends `name` to be usable as an identifier
+  by code generators (invariant `cnl-0`), so it often reads better: `IdentifierType` instead of
+  `V20203` for `v2-0203`. A resource without a `name` falls back to its `id`. The default stays
+  `"id"` because switching changes many existing names, e.g. 47 of the 69 profiles in MII ICU 2026.0.2. The
+  scanners take the same choice as a parameter (`ResourceNaming` in Java and C#, `naming=` in
+  Python).
 
-Generation fails on an unknown option key, on options for a package that isn't a dependency, and
-on an `include` URL that matches no resource (e.g. after an upstream rename), rather than silently
-generating the whole package.
+Generation fails on an unknown option key or `naming` value, on options for a package that isn't a
+dependency, and on an `include` URL that matches no resource (e.g. after an upstream rename),
+rather than silently generating the whole package. Independently of the options, a scan also fails
+if two resources of the same kind get the same constant name, which `naming: "name"` makes more
+likely: `hl7.terminology.r4` 7.5.0 has 25 such pairs, e.g. `Confidentiality` for both `v2-0907` and
+`v3-Confidentiality`.
 
 ### Generating only some of a package's resources
 

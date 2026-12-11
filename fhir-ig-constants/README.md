@@ -29,13 +29,16 @@ whose `coding()` accessor returns a `org.hl7.fhir.r4.model.Coding`.
 
    To generate only a few resources of a large package, or to give its class a better name, add
    an `igCodegen` section. This repository's own `package.json` uses one to generate only the
-   v2-0203 Identifier Type CodeSystem of `hl7.terminology.r4`, as the class `Terminology`:
+   v2-0203 Identifier Type CodeSystem of `hl7.terminology.r4`, as the class `Terminology`, with
+   constant names taken from each CodeSystem's `name` (`IdentifierType`) instead of its `id`
+   (`V20203`):
 
    ```json
    "igCodegen": {
      "hl7.terminology.r4": {
        "className": "Terminology",
-       "include": ["http://terminology.hl7.org/CodeSystem/v2-0203"]
+       "include": ["http://terminology.hl7.org/CodeSystem/v2-0203"],
+       "naming": "name"
      }
    }
    ```
@@ -61,7 +64,7 @@ String versionlessProfileUrl = Onkologie.Profiles.Versionless.miiPrOnkoOperation
 Coding intention = Onkologie.CodeSystems.MiiCsOnkoIntention.K.coding();
 
 // HL7 terminology (THO), as selected by igCodegen in package.json:
-Coding medicalRecordNumber = hl7.terminology.r4.Terminology.CodeSystems.V20203.MR.coding();
+Coding medicalRecordNumber = hl7.terminology.r4.Terminology.CodeSystems.IdentifierType.MR.coding();
 ```
 
 ## Updating an IG version

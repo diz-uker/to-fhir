@@ -76,6 +76,22 @@ public sealed class IgPackageScanner
         string packageName,
         string packageVersion,
         Func<FhirResourceSummary, bool> include
+    ) => Scan(packageContentDir, packageName, packageVersion, include, ResourceNaming.Id);
+
+    /// <summary>
+    /// Like <see cref="Scan(string, string, string, Func{FhirResourceSummary, bool})"/>, taking
+    /// each resource's constant name from the source <paramref name="naming"/> selects.
+    /// </summary>
+    /// <exception cref="ArgumentException">
+    /// Two CodeSystems, two profiles, two extensions or two NamingSystems get the same constant
+    /// name.
+    /// </exception>
+    public IgPackageModel Scan(
+        string packageContentDir,
+        string packageName,
+        string packageVersion,
+        Func<FhirResourceSummary, bool> include,
+        ResourceNaming naming
     )
     {
         ArgumentNullException.ThrowIfNull(include);
@@ -93,9 +109,11 @@ public sealed class IgPackageScanner
                 continue;
             if (resource.Id is null || resource.Url is null || !include(resource))
                 continue;
+            var codeSystemName = ConstantName(resource, resource.Id, naming);
+            RequireUnique("CodeSystem", codeSystems, codeSystemName, resource.Url);
             ClassifyCodeSystem(
                 resource,
-                NameUtils.ToConstantName(resource.Id),
+                codeSystemName,
                 resource.Url,
                 codeSystems,
                 codeSystemConcepts
@@ -112,7 +130,7 @@ public sealed class IgPackageScanner
                 continue;
             ClassifyStructureDefinition(
                 resource,
-                NameUtils.ToConstantName(resource.Id),
+                ConstantName(resource, resource.Id, naming),
                 resource.Url,
                 profiles,
                 extensions,
@@ -133,7 +151,11 @@ public sealed class IgPackageScanner
                 || !include(resource)
             )
                 continue;
-            var constantName = NameUtils.ToConstantName(resource.Id);
+            var constantName = ConstantName(resource, resource.Id, naming);
+            if (namingSystems.ContainsKey(constantName))
+                throw new ArgumentException(
+                    $"Two NamingSystem resources get the constant name {constantName}: an earlier one and {resource.Id}"
+                );
             var byTypeMutable = new SortedDictionary<string, List<string>>(StringComparer.Ordinal);
             foreach (var uid in resource.UniqueId)
             {
@@ -197,6 +219,7 @@ public sealed class IgPackageScanner
             && resource.Type == "Extension"
         )
         {
+            RequireUnique("extension", extensions, constantName, url);
             extensions[constantName] = url;
             extensionValueTypes[constantName] = ExtensionValueTypeFor(
                 resource,
@@ -207,6 +230,7 @@ public sealed class IgPackageScanner
 
         if (resource.Kind == "resource" && resource.Derivation == "constraint")
         {
+            RequireUnique("profile", profiles, constantName, url);
             profiles[constantName] = resource.Version is null ? url : $"{url}|{resource.Version}";
         }
     }
@@ -302,6 +326,34 @@ public sealed class IgPackageScanner
         if (only.ValueSet is { Count: > 0 })
             return null;
         return only.System;
+    }
+
+    private static string ConstantName(
+        FhirResourceSummary resource,
+        string id,
+        ResourceNaming naming
+    ) =>
+        NameUtils.ToConstantName(
+            naming == ResourceNaming.Name && !string.IsNullOrWhiteSpace(resource.Name)
+                ? resource.Name
+                : id
+        );
+
+    /// <summary>
+    /// Fails if <paramref name="constantName"/> is already taken in <paramref name="constants"/>,
+    /// rather than letting the second resource silently overwrite the first.
+    /// </summary>
+    private static void RequireUnique(
+        string what,
+        IReadOnlyDictionary<string, string> constants,
+        string constantName,
+        string newResource
+    )
+    {
+        if (constants.TryGetValue(constantName, out var existing))
+            throw new ArgumentException(
+                $"Two {what} resources get the constant name {constantName}: {existing} and {newResource}"
+            );
     }
 
     private static void ClassifyCodeSystem(

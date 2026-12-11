@@ -92,6 +92,63 @@ public sealed class IgCodegenToolOptionsTests : IDisposable
         Assert.Throws<JsonException>(() => Generate(packageJson));
     }
 
+    [Fact]
+    public void NamingNameTakesConstantNamesFromTheNameAndFallsBackToTheId()
+    {
+        var packageJson = Manifest(
+            $$$"""
+            "igCodegen": {"{{{Package}}}": {"naming": "name"}}
+            """
+        );
+
+        var source = File.ReadAllText(Generate(packageJson).Single());
+
+        Assert.Contains("WantedSystem =>", source);
+        // The "unwanted" fixture has no name.
+        Assert.Contains("Unwanted =>", source);
+    }
+
+    [Fact]
+    public void NamingIdIsTheDefault()
+    {
+        var source = File.ReadAllText(Generate(Manifest("")).Single());
+
+        Assert.Contains("Wanted =>", source);
+        Assert.DoesNotContain("WantedSystem", source);
+    }
+
+    [Fact]
+    public void RejectsTwoResourcesWithTheSameName()
+    {
+        var packageJson = Manifest(
+            $$$"""
+            "igCodegen": {"{{{Package}}}": {"naming": "name"}}
+            """
+        );
+        File.WriteAllText(
+            Path.Combine(_dir, "node_modules", Package, "CodeSystem-duplicate.json"),
+            """
+            {"resourceType": "CodeSystem", "id": "duplicate", "name": "WantedSystem", "url": "https://example.org/CodeSystem/duplicate", "content": "not-present"}
+            """
+        );
+
+        var e = Assert.Throws<ArgumentException>(() => Generate(packageJson));
+        Assert.Contains("WANTED_SYSTEM", e.Message);
+    }
+
+    [Fact]
+    public void RejectsUnknownNamingValues()
+    {
+        var packageJson = Manifest(
+            $$$"""
+            "igCodegen": {"{{{Package}}}": {"naming": "title"}}
+            """
+        );
+
+        var e = Assert.Throws<ArgumentException>(() => Generate(packageJson));
+        Assert.Contains("title", e.Message);
+    }
+
     private List<string> Generate(string packageJson) =>
         new IgCodegenTool().Generate(
             packageJson,
@@ -108,7 +165,7 @@ public sealed class IgCodegenToolOptionsTests : IDisposable
         File.WriteAllText(
             Path.Combine(packageDir, "CodeSystem-wanted.json"),
             $$"""
-            {"resourceType": "CodeSystem", "id": "wanted", "url": "{{WantedCs}}", "content": "not-present"}
+            {"resourceType": "CodeSystem", "id": "wanted", "name": "WantedSystem", "url": "{{WantedCs}}", "content": "not-present"}
             """
         );
         File.WriteAllText(

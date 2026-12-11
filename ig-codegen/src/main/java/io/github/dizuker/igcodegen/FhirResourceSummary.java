@@ -12,6 +12,7 @@ public record FhirResourceSummary(
     @Nullable String id,
     @Nullable String url,
     @Nullable String version,
+    @Nullable String name,
     @Nullable String kind,
     @Nullable String derivation,
     // StructureDefinition.type is a string, NamingSystem.type a CodeableConcept: keep only the

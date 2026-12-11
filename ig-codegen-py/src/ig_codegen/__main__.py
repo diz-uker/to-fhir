@@ -13,7 +13,7 @@ from .name_utils import to_pascal_case
 from .python_constants_generator import write_to
 
 _SKIPPED_PACKAGES: frozenset[str] = frozenset({"hl7.fhir.r4.core"})
-_OPTION_KEYS: frozenset[str] = frozenset({"className", "include"})
+_OPTION_KEYS: frozenset[str] = frozenset({"className", "include", "naming"})
 
 
 def main() -> None:
@@ -63,15 +63,17 @@ def generate(package_json: Path, fhir_packages_dir: Path, output_dir: Path) -> l
         "igCodegen": {
           "hl7.terminology.r4": {
             "className": "Terminology",
-            "include": ["http://terminology.hl7.org/CodeSystem/v2-0203"]
+            "include": ["http://terminology.hl7.org/CodeSystem/v2-0203"],
+            "naming": "name"
           }
         }
 
     ``className`` replaces the PascalCase last segment of the package name.
     ``include``, if set, limits the CodeSystems, StructureDefinitions and NamingSystems
     that get constants to those with one of these canonical URLs; every URL must match
-    a resource in the package. Unknown option keys, options for packages that aren't
-    dependencies, and unmatched URLs raise ``ValueError``.
+    a resource in the package. ``naming`` is ``"id"`` (the default) or ``"name"``, see
+    :func:`ig_codegen.ig_package_scanner.scan`. Unknown option keys, options for
+    packages that aren't dependencies, and unmatched URLs raise ``ValueError``.
     """
     manifest = json.loads(package_json.read_text(encoding="utf-8"))
     dependencies: dict[str, str] = manifest.get("dependencies", {})
@@ -102,17 +104,27 @@ def generate(package_json: Path, fhir_packages_dir: Path, output_dir: Path) -> l
             continue
 
         options = all_options.get(package_name, {})
-        model = _scan(content_dir, package_name, package_version, options.get("include"))
+        model = _scan(
+            content_dir,
+            package_name,
+            package_version,
+            options.get("include"),
+            options.get("naming", "id"),
+        )
         class_name = options.get("className") or to_pascal_case(package_name.split(".")[-1])
         generated.append(write_to(model, class_name, output_dir))
     return generated
 
 
 def _scan(
-    content_dir: Path, package_name: str, package_version: str, include: list[str] | None
+    content_dir: Path,
+    package_name: str,
+    package_version: str,
+    include: list[str] | None,
+    naming: str,
 ) -> IgPackageModel:
     if include is None:
-        return scan(content_dir, package_name, package_version)
+        return scan(content_dir, package_name, package_version, naming=naming)
     wanted = set(include)
     found: set[str] = set()
 
@@ -123,7 +135,7 @@ def _scan(
             return True
         return False
 
-    model = scan(content_dir, package_name, package_version, accept)
+    model = scan(content_dir, package_name, package_version, accept, naming)
     missing = sorted(wanted - found)
     if missing:
         raise ValueError(

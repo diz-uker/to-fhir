@@ -8,6 +8,7 @@ public sealed record FhirResourceSummary(
     [property: JsonPropertyName("id")] string? Id,
     [property: JsonPropertyName("url")] string? Url,
     [property: JsonPropertyName("version")] string? Version,
+    [property: JsonPropertyName("name")] string? Name,
     [property: JsonPropertyName("kind")] string? Kind,
     [property: JsonPropertyName("derivation")] string? Derivation,
     // StructureDefinition.type is a string, NamingSystem.type a CodeableConcept: keep only the former.
