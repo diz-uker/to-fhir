@@ -1,10 +1,12 @@
 package io.github.dizuker.igcodegen.smoke;
 
 import static org.junit.jupiter.api.Assertions.assertEquals;
+import static org.junit.jupiter.api.Assertions.assertNull;
 import static org.junit.jupiter.api.Assertions.assertThrows;
 import static org.junit.jupiter.api.Assertions.assertTrue;
 
 import de.medizininformatikinitiative.kerndatensatz.onkologie.Onkologie;
+import hl7.terminology.r4.Terminology;
 import org.hl7.fhir.r4.model.Coding;
 import org.junit.jupiter.api.Test;
 
@@ -18,6 +20,15 @@ class CodingSmokeTest {
         coding.getSystem());
     assertEquals("K", coding.getCode());
     assertEquals("kurativ", coding.getDisplay());
+  }
+
+  @Test
+  void terminologyCodingCarriesNoVersion() {
+    Coding coding = Terminology.CodeSystems.V20203.MR.coding();
+    assertEquals("http://terminology.hl7.org/CodeSystem/v2-0203", coding.getSystem());
+    assertEquals("MR", coding.getCode());
+    assertEquals("Medical record number", coding.getDisplay());
+    assertNull(coding.getVersion());
   }
 
   @Test

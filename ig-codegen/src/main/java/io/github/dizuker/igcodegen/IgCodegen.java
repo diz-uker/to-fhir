@@ -4,8 +4,11 @@ import java.io.IOException;
 import java.nio.file.Files;
 import java.nio.file.Path;
 import java.util.ArrayList;
+import java.util.HashSet;
 import java.util.List;
 import java.util.Map;
+import java.util.Set;
+import java.util.TreeSet;
 import tools.jackson.databind.ObjectMapper;
 
 /**
@@ -16,6 +19,19 @@ import tools.jackson.databind.ObjectMapper;
  * the FHIR package {@code de.medizininformatikinitiative.kerndatensatz.onkologie} produces the Java
  * package {@code de.medizininformatikinitiative.kerndatensatz.onkologie}), so canonical URLs don't
  * have to be hand-transcribed into application config.
+ *
+ * <p>A manifest's optional {@code igCodegen} section sets per-package options, see {@link
+ * PackageManifest.PackageOptions}, e.g. to generate a few CodeSystems of a large terminology
+ * package under a better class name:
+ *
+ * <pre>{@code
+ * "igCodegen": {
+ *   "hl7.terminology.r4": {
+ *     "className": "Terminology",
+ *     "include": ["http://terminology.hl7.org/CodeSystem/v2-0203"]
+ *   }
+ * }
+ * }</pre>
  */
 public final class IgCodegen {
 
@@ -36,6 +52,16 @@ public final class IgCodegen {
   public List<Path> generate(Path packageJsonFile, Path fhirPackagesDir, Path outputDir)
       throws IOException {
     PackageManifest manifest = PackageManifest.read(packageJsonFile, objectMapper);
+    if (manifest.igCodegen() != null) {
+      Set<String> unknown = new TreeSet<>(manifest.igCodegen().keySet());
+      unknown.removeAll(manifest.dependencies().keySet());
+      if (!unknown.isEmpty()) {
+        throw new IllegalArgumentException(
+            packageJsonFile
+                + ": igCodegen options for packages that aren't dependencies: "
+                + unknown);
+      }
+    }
 
     List<Path> generatedFiles = new ArrayList<>();
     for (Map.Entry<String, String> dependency : manifest.dependencies().entrySet()) {
@@ -47,12 +73,49 @@ public final class IgCodegen {
 
       Path packageContentDir =
           scanner.resolvePackageContentDir(fhirPackagesDir, packageName, packageVersion);
-      IgPackageModel model = scanner.scan(packageContentDir, packageName, packageVersion);
+      PackageManifest.PackageOptions options = manifest.optionsFor(packageName);
+      IgPackageModel model = scan(packageContentDir, packageName, packageVersion, options);
 
-      String className = NameUtils.toPascalCase(lastSegment(packageName));
+      String className =
+          options.className() != null
+              ? options.className()
+              : NameUtils.toPascalCase(lastSegment(packageName));
       generatedFiles.add(JavaConstantsGenerator.writeTo(model, packageName, className, outputDir));
     }
     return List.copyOf(generatedFiles);
+  }
+
+  private IgPackageModel scan(
+      Path packageContentDir,
+      String packageName,
+      String packageVersion,
+      PackageManifest.PackageOptions options) {
+    List<String> include = options.include();
+    if (include == null) {
+      return scanner.scan(packageContentDir, packageName, packageVersion);
+    }
+    Set<String> wanted = Set.copyOf(include);
+    Set<String> found = new HashSet<>();
+    IgPackageModel model =
+        scanner.scan(
+            packageContentDir,
+            packageName,
+            packageVersion,
+            resource -> {
+              String url = resource.url();
+              boolean match = url != null && wanted.contains(url);
+              if (match) {
+                found.add(url);
+              }
+              return match;
+            });
+    Set<String> missing = new TreeSet<>(wanted);
+    missing.removeAll(found);
+    if (!missing.isEmpty()) {
+      throw new IllegalArgumentException(
+          "igCodegen.include for " + packageName + " lists URLs not in the package: " + missing);
+    }
+    return model;
   }
 
   private static String lastSegment(String dotSeparatedName) {

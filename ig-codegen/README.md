@@ -151,6 +151,30 @@ Or run `IgCodegen.main(String[] args)` directly (`args[0]` = package.json, `args
 `~/.fhir/packages`, `args[2]` = output dir; all optional). If `args[1]` is omitted, it tries, in
 order: `~/.fhir/packages`, `./.fhir/packages`, `./node_modules`.
 
+### Per-package options in package.json
+
+The manifest can carry an optional `igCodegen` section with options per FHIR package. npm and
+Firely Terminal ignore it. The Java, C# and Python tools all read it.
+
+```json
+"igCodegen": {
+  "hl7.terminology.r4": {
+    "className": "Terminology",
+    "include": ["http://terminology.hl7.org/CodeSystem/v2-0203"]
+  }
+}
+```
+
+- `className` replaces the default class name, which is the PascalCase last segment of the
+  package name (`R4` for `hl7.terminology.r4`). The Java package, C# namespace and Python module
+  path still follow the package name.
+- `include` limits the CodeSystems, StructureDefinitions and NamingSystems that get constants to
+  those with one of these canonical URLs, using the scan filter described below.
+
+Generation fails on an unknown option key, on options for a package that isn't a dependency, and
+on an `include` URL that matches no resource (e.g. after an upstream rename), rather than silently
+generating the whole package.
+
 ### Generating only some of a package's resources
 
 `IgPackageScanner#scan` takes an optional filter on the package's resources, for packages where

@@ -27,6 +27,21 @@ whose `coding()` accessor returns a `org.hl7.fhir.r4.model.Coding`.
    }
    ```
 
+   To generate only a few resources of a large package, or to give its class a better name, add
+   an `igCodegen` section. This repository's own `package.json` uses one to generate only the
+   v2-0203 Identifier Type CodeSystem of `hl7.terminology.r4`, as the class `Terminology`:
+
+   ```json
+   "igCodegen": {
+     "hl7.terminology.r4": {
+       "className": "Terminology",
+       "include": ["http://terminology.hl7.org/CodeSystem/v2-0203"]
+     }
+   }
+   ```
+
+   See [`ig-codegen`](../ig-codegen#per-package-options-in-packagejson) for the options.
+
 2. Restore those packages locally, either with `fhir restore` (Firely Terminal CLI) or `npm
 install`, reading the same `package.json` — both work, `generateIgConstants` tries
    `~/.fhir/packages`, then `./.fhir/packages`, then `./node_modules`, in that order.
@@ -44,6 +59,9 @@ String versionlessProfileUrl = Onkologie.Profiles.Versionless.miiPrOnkoOperation
 
 // CodeSystems with inline concepts (content == "complete") also get an enum with a coding() accessor:
 Coding intention = Onkologie.CodeSystems.MiiCsOnkoIntention.K.coding();
+
+// HL7 terminology (THO), as selected by igCodegen in package.json:
+Coding medicalRecordNumber = hl7.terminology.r4.Terminology.CodeSystems.V20203.MR.coding();
 ```
 
 ## Updating an IG version

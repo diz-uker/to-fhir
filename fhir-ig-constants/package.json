@@ -10,7 +10,16 @@
     "de.medizininformatikinitiative.kerndatensatz.laborbefund": "2026.0.3",
     "de.medizininformatikinitiative.kerndatensatz.icu": "2026.0.2",
     "de.medizininformatikinitiative.kerndatensatz.studie": "2026.0.2",
-    "de.medizininformatikinitiative.kerndatensatz.molgen": "2026.0.4"
+    "de.medizininformatikinitiative.kerndatensatz.molgen": "2026.0.4",
+    "hl7.terminology.r4": "7.5.0"
+  },
+  "igCodegen": {
+    "hl7.terminology.r4": {
+      "className": "Terminology",
+      "include": [
+        "http://terminology.hl7.org/CodeSystem/v2-0203"
+      ]
+    }
   },
   "fhirVersions": [
     "4.0.1"

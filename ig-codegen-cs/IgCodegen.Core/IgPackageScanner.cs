@@ -37,8 +37,11 @@ public sealed class IgPackageScanner
     }
 
     /// <summary>Scans every CodeSystem, StructureDefinition and NamingSystem in the package.</summary>
-    public IgPackageModel Scan(string packageContentDir, string packageName, string packageVersion) =>
-        Scan(packageContentDir, packageName, packageVersion, _ => true);
+    public IgPackageModel Scan(
+        string packageContentDir,
+        string packageName,
+        string packageVersion
+    ) => Scan(packageContentDir, packageName, packageVersion, _ => true);
 
     /// <summary>
     /// Scans only the CodeSystems, StructureDefinitions and NamingSystems that

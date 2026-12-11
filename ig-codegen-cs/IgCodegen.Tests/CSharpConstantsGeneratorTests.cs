@@ -56,7 +56,10 @@ public class CSharpConstantsGeneratorTests
         );
         const string attribute =
             "[global::System.CodeDom.Compiler.GeneratedCode(\"IgCodegen.CSharpConstantsGenerator\", \"test.package 1.0.0\")]";
-        Assert.Contains($"{attribute}\npublic static class Onkologie\n", source.ReplaceLineEndings("\n"));
+        Assert.Contains(
+            $"{attribute}\npublic static class Onkologie\n",
+            source.ReplaceLineEndings("\n")
+        );
         Assert.Contains(
             $"{attribute}\npublic static class MiiCsOnkoIntentionExtensions\n",
             source.ReplaceLineEndings("\n")
