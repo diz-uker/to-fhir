@@ -23,6 +23,9 @@ public final class FhirSystems {
   /** The PZN system. */
   public static final String PZN = "http://fhir.de/CodeSystem/ifa/pzn";
 
+  /** The ASK (Arzneistoffkatalog) system. */
+  public static final String ASK = "http://fhir.de/CodeSystem/ask";
+
   private FhirSystems() {
     // Utility class, prevent instantiation
   }

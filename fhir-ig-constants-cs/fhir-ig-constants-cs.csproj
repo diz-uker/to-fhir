@@ -5,7 +5,7 @@
     <ImplicitUsings>enable</ImplicitUsings>
     <LangVersion>latest</LangVersion>
     <PackageId>DizUker.FhirIgConstants</PackageId>
-    <Description>Pre-generated FHIR IG constants for the MII Kerndatensatz — canonical CodeSystem/Profile/Extension URLs, coded concept enums with Firely SDK Coding/CodeableConcept helpers, and NamingSystem uniqueId accessors.</Description>
+    <Description>Pre-generated FHIR IG constants for the MII Kerndatensatz and selected HL7 Terminology (THO) CodeSystems — canonical CodeSystem/Profile/Extension URLs, coded concept enums with Firely SDK Coding/CodeableConcept helpers, and NamingSystem uniqueId accessors.</Description>
     <PackageTags>FHIR;HL7;MII;Kerndatensatz;constants;Firely</PackageTags>
     <!-- Generated code has no hand-written XML doc comments. -->
     <NoWarn>$(NoWarn);CS1591;CS1574</NoWarn>

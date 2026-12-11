@@ -3,6 +3,7 @@ package io.github.dizuker.igcodegen;
 import com.fasterxml.jackson.annotation.JsonIgnoreProperties;
 import java.util.List;
 import org.jspecify.annotations.Nullable;
+import tools.jackson.databind.annotation.JsonDeserialize;
 
 /** The subset of a FHIR resource JSON file's fields needed to classify it. */
 @JsonIgnoreProperties(ignoreUnknown = true)
@@ -11,9 +12,12 @@ public record FhirResourceSummary(
     @Nullable String id,
     @Nullable String url,
     @Nullable String version,
+    @Nullable String name,
     @Nullable String kind,
     @Nullable String derivation,
-    @Nullable String type,
+    // StructureDefinition.type is a string, NamingSystem.type a CodeableConcept: keep only the
+    // former.
+    @JsonDeserialize(using = StringOrNullDeserializer.class) @Nullable String type,
     @Nullable String content,
     @Nullable String description,
     @Nullable List<Concept> concept,

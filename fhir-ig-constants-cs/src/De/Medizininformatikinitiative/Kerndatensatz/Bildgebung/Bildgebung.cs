@@ -3,6 +3,10 @@ using Hl7.Fhir.Model;
 
 namespace De.Medizininformatikinitiative.Kerndatensatz.Bildgebung;
 
+[global::System.CodeDom.Compiler.GeneratedCode(
+    "IgCodegen.CSharpConstantsGenerator",
+    "de.medizininformatikinitiative.kerndatensatz.bildgebung 2026.0.0"
+)]
 public static class Bildgebung
 {
     public static class CodeSystems
@@ -664,6 +668,10 @@ public static class Bildgebung
 }
 
 /// <summary>Extension methods for <see cref="Bildgebung.CodeSystems.MiiCsBildgebungInstanceImageType"/>.</summary>
+[global::System.CodeDom.Compiler.GeneratedCode(
+    "IgCodegen.CSharpConstantsGenerator",
+    "de.medizininformatikinitiative.kerndatensatz.bildgebung 2026.0.0"
+)]
 public static class MiiCsBildgebungInstanceImageTypeExtensions
 {
     /// <returns>The CodeSystem URL <c>https://www.medizininformatik-initiative.de/fhir/ext/modul-bildgebung/CodeSystem/mii-cs-bildgebung-instance-image-type</c>.</returns>
@@ -994,6 +1002,10 @@ public static class MiiCsBildgebungInstanceImageTypeExtensions
 }
 
 /// <summary>Extension methods for <see cref="Bildgebung.CodeSystems.MiiCsBildgebungScanningSequence"/>.</summary>
+[global::System.CodeDom.Compiler.GeneratedCode(
+    "IgCodegen.CSharpConstantsGenerator",
+    "de.medizininformatikinitiative.kerndatensatz.bildgebung 2026.0.0"
+)]
 public static class MiiCsBildgebungScanningSequenceExtensions
 {
     /// <returns>The CodeSystem URL <c>https://www.medizininformatik-initiative.de/fhir/ext/modul-bildgebung/CodeSystem/mii-cs-bildgebung-scanning-sequence</c>.</returns>
@@ -1053,6 +1065,10 @@ public static class MiiCsBildgebungScanningSequenceExtensions
 }
 
 /// <summary>Extension methods for <see cref="Bildgebung.CodeSystems.MiiCsBildgebungScanningSequenceVariant"/>.</summary>
+[global::System.CodeDom.Compiler.GeneratedCode(
+    "IgCodegen.CSharpConstantsGenerator",
+    "de.medizininformatikinitiative.kerndatensatz.bildgebung 2026.0.0"
+)]
 public static class MiiCsBildgebungScanningSequenceVariantExtensions
 {
     /// <returns>The CodeSystem URL <c>https://www.medizininformatik-initiative.de/fhir/ext/modul-bildgebung/CodeSystem/mii-cs-bildgebung-scanning-sequence-variant</c>.</returns>
@@ -1131,6 +1147,10 @@ public static class MiiCsBildgebungScanningSequenceVariantExtensions
 }
 
 /// <summary>Extension methods for <see cref="Bildgebung.CodeSystems.MiiCsBildgebungSeriesType"/>.</summary>
+[global::System.CodeDom.Compiler.GeneratedCode(
+    "IgCodegen.CSharpConstantsGenerator",
+    "de.medizininformatikinitiative.kerndatensatz.bildgebung 2026.0.0"
+)]
 public static class MiiCsBildgebungSeriesTypeExtensions
 {
     /// <returns>The CodeSystem URL <c>https://www.medizininformatik-initiative.de/fhir/ext/modul-bildgebung/CodeSystem/mii-cs-bildgebung-series-type</c>.</returns>
@@ -1194,6 +1214,10 @@ public static class MiiCsBildgebungSeriesTypeExtensions
 }
 
 /// <summary>Extension methods for <see cref="Bildgebung.CodeSystems.MiiCsBildgebungTransducerType"/>.</summary>
+[global::System.CodeDom.Compiler.GeneratedCode(
+    "IgCodegen.CSharpConstantsGenerator",
+    "de.medizininformatikinitiative.kerndatensatz.bildgebung 2026.0.0"
+)]
 public static class MiiCsBildgebungTransducerTypeExtensions
 {
     /// <returns>The CodeSystem URL <c>https://www.medizininformatik-initiative.de/fhir/ext/modul-bildgebung/CodeSystem/mii-cs-bildgebung-transducer-type</c>.</returns>
@@ -1285,6 +1309,10 @@ public static class MiiCsBildgebungTransducerTypeExtensions
 }
 
 /// <summary>Extension methods for reading <see cref="Bildgebung.Extensions"/> from FHIR resources.</summary>
+[global::System.CodeDom.Compiler.GeneratedCode(
+    "IgCodegen.CSharpConstantsGenerator",
+    "de.medizininformatikinitiative.kerndatensatz.bildgebung 2026.0.0"
+)]
 public static class BildgebungFhirExtensions
 {
     /// <summary>Gets the value of extension <c>https://www.medizininformatik-initiative.de/fhir/ext/modul-bildgebung/StructureDefinition/mii-ex-bildgebung-bildgebungsgrund</c> from <paramref name="resource"/>, or <c>null</c> if absent.</summary>

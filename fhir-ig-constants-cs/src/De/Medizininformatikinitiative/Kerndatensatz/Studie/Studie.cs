@@ -3,6 +3,10 @@ using Hl7.Fhir.Model;
 
 namespace De.Medizininformatikinitiative.Kerndatensatz.Studie;
 
+[global::System.CodeDom.Compiler.GeneratedCode(
+    "IgCodegen.CSharpConstantsGenerator",
+    "de.medizininformatikinitiative.kerndatensatz.studie 2026.0.2"
+)]
 public static class Studie
 {
     public static class CodeSystems
@@ -369,6 +373,10 @@ public static class Studie
 }
 
 /// <summary>Extension methods for <see cref="Studie.CodeSystems.AssociatedPartyRoleCs"/>.</summary>
+[global::System.CodeDom.Compiler.GeneratedCode(
+    "IgCodegen.CSharpConstantsGenerator",
+    "de.medizininformatikinitiative.kerndatensatz.studie 2026.0.2"
+)]
 public static class AssociatedPartyRoleCsExtensions
 {
     /// <returns>The CodeSystem URL <c>http://example.org/fhir/CodeSystem/associated-party-role</c>.</returns>
@@ -435,6 +443,10 @@ public static class AssociatedPartyRoleCsExtensions
 }
 
 /// <summary>Extension methods for <see cref="Studie.CodeSystems.ResearchStudyCategoryCs"/>.</summary>
+[global::System.CodeDom.Compiler.GeneratedCode(
+    "IgCodegen.CSharpConstantsGenerator",
+    "de.medizininformatikinitiative.kerndatensatz.studie 2026.0.2"
+)]
 public static class ResearchStudyCategoryCsExtensions
 {
     /// <returns>The CodeSystem URL <c>http://example.org/fhir/CodeSystem/research-study-category</c>.</returns>
@@ -487,6 +499,10 @@ public static class ResearchStudyCategoryCsExtensions
 }
 
 /// <summary>Extension methods for reading <see cref="Studie.Extensions"/> from FHIR resources.</summary>
+[global::System.CodeDom.Compiler.GeneratedCode(
+    "IgCodegen.CSharpConstantsGenerator",
+    "de.medizininformatikinitiative.kerndatensatz.studie 2026.0.2"
+)]
 public static class StudieFhirExtensions
 {
     /// <summary>Gets the value of extension <c>https://www.medizininformatik-initiative.de/fhir/modul-studie/StructureDefinition/mii-ex-studie-akronym</c> from <paramref name="resource"/>, or <c>null</c> if absent.</summary>

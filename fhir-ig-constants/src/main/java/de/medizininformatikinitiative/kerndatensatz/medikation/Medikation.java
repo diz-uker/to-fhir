@@ -2,6 +2,7 @@
 // not edit directly.
 package de.medizininformatikinitiative.kerndatensatz.medikation;
 
+import jakarta.annotation.Generated;
 import java.util.Optional;
 import org.hl7.fhir.instance.model.api.IBaseHasExtensions;
 import org.hl7.fhir.r4.model.Coding;
@@ -9,6 +10,9 @@ import org.hl7.fhir.r4.model.Extension;
 import org.jspecify.annotations.NonNull;
 import org.jspecify.annotations.Nullable;
 
+@Generated(
+    value = "io.github.dizuker.igcodegen.JavaConstantsGenerator",
+    comments = "from de.medizininformatikinitiative.kerndatensatz.medikation 2026.0.1")
 public final class Medikation {
   private Medikation() {}
 

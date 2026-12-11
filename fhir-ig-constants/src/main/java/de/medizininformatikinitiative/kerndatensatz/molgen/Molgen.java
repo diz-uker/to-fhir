@@ -2,6 +2,7 @@
 // edit directly.
 package de.medizininformatikinitiative.kerndatensatz.molgen;
 
+import jakarta.annotation.Generated;
 import org.hl7.fhir.instance.model.api.IBaseHasExtensions;
 import org.hl7.fhir.r4.model.CodeableConcept;
 import org.hl7.fhir.r4.model.Coding;
@@ -10,6 +11,9 @@ import org.hl7.fhir.r4.model.Reference;
 import org.jspecify.annotations.NonNull;
 import org.jspecify.annotations.Nullable;
 
+@Generated(
+    value = "io.github.dizuker.igcodegen.JavaConstantsGenerator",
+    comments = "from de.medizininformatikinitiative.kerndatensatz.molgen 2026.0.4")
 public final class Molgen {
   private Molgen() {}
 

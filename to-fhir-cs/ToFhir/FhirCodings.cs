@@ -31,4 +31,7 @@ public static class FhirCodings
 
     /// <summary>Returns a fresh PZN coding template.</summary>
     public static Coding Pzn() => new() { System = FhirSystems.Pzn };
+
+    /// <summary>Returns a fresh ASK coding template.</summary>
+    public static Coding Ask() => new() { System = FhirSystems.Ask };
 }

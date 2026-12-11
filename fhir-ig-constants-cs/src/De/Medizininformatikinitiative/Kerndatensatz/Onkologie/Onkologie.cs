@@ -3,6 +3,10 @@ using Hl7.Fhir.Model;
 
 namespace De.Medizininformatikinitiative.Kerndatensatz.Onkologie;
 
+[global::System.CodeDom.Compiler.GeneratedCode(
+    "IgCodegen.CSharpConstantsGenerator",
+    "de.medizininformatikinitiative.kerndatensatz.onkologie 2026.0.3"
+)]
 public static class Onkologie
 {
     public static class CodeSystems
@@ -4367,6 +4371,10 @@ public static class Onkologie
 }
 
 /// <summary>Extension methods for <see cref="Onkologie.CodeSystems.MiiCsOnkoAllgemeinerLeistungszustandEcog"/>.</summary>
+[global::System.CodeDom.Compiler.GeneratedCode(
+    "IgCodegen.CSharpConstantsGenerator",
+    "de.medizininformatikinitiative.kerndatensatz.onkologie 2026.0.3"
+)]
 public static class MiiCsOnkoAllgemeinerLeistungszustandEcogExtensions
 {
     /// <returns>The CodeSystem URL <c>https://www.medizininformatik-initiative.de/fhir/ext/modul-onko/CodeSystem/mii-cs-onko-allgemeiner-leistungszustand-ecog</c>.</returns>
@@ -4440,6 +4448,10 @@ public static class MiiCsOnkoAllgemeinerLeistungszustandEcogExtensions
 }
 
 /// <summary>Extension methods for <see cref="Onkologie.CodeSystems.MiiCsOnkoAllgemeinerLeistungszustandKarnofsky"/>.</summary>
+[global::System.CodeDom.Compiler.GeneratedCode(
+    "IgCodegen.CSharpConstantsGenerator",
+    "de.medizininformatikinitiative.kerndatensatz.onkologie 2026.0.3"
+)]
 public static class MiiCsOnkoAllgemeinerLeistungszustandKarnofskyExtensions
 {
     /// <returns>The CodeSystem URL <c>https://www.medizininformatik-initiative.de/fhir/ext/modul-onko/CodeSystem/mii-cs-onko-allgemeiner-leistungszustand-karnofsky</c>.</returns>
@@ -4523,6 +4535,10 @@ public static class MiiCsOnkoAllgemeinerLeistungszustandKarnofskyExtensions
 }
 
 /// <summary>Extension methods for <see cref="Onkologie.CodeSystems.MiiCsOnkoAsaObds"/>.</summary>
+[global::System.CodeDom.Compiler.GeneratedCode(
+    "IgCodegen.CSharpConstantsGenerator",
+    "de.medizininformatikinitiative.kerndatensatz.onkologie 2026.0.3"
+)]
 public static class MiiCsOnkoAsaObdsExtensions
 {
     /// <returns>The CodeSystem URL <c>https://www.medizininformatik-initiative.de/fhir/ext/modul-onko/CodeSystem/mii-cs-onko-asa-obds</c>.</returns>
@@ -4584,6 +4600,10 @@ public static class MiiCsOnkoAsaObdsExtensions
 }
 
 /// <summary>Extension methods for <see cref="Onkologie.CodeSystems.MiiCsOnkoFernmetastasen"/>.</summary>
+[global::System.CodeDom.Compiler.GeneratedCode(
+    "IgCodegen.CSharpConstantsGenerator",
+    "de.medizininformatikinitiative.kerndatensatz.onkologie 2026.0.3"
+)]
 public static class MiiCsOnkoFernmetastasenExtensions
 {
     /// <returns>The CodeSystem URL <c>https://www.medizininformatik-initiative.de/fhir/ext/modul-onko/CodeSystem/mii-cs-onko-fernmetastasen</c>.</returns>
@@ -4660,6 +4680,10 @@ public static class MiiCsOnkoFernmetastasenExtensions
 }
 
 /// <summary>Extension methods for <see cref="Onkologie.CodeSystems.MiiCsOnkoGenetischeVarianteAuspraegung"/>.</summary>
+[global::System.CodeDom.Compiler.GeneratedCode(
+    "IgCodegen.CSharpConstantsGenerator",
+    "de.medizininformatikinitiative.kerndatensatz.onkologie 2026.0.3"
+)]
 public static class MiiCsOnkoGenetischeVarianteAuspraegungExtensions
 {
     /// <returns>The CodeSystem URL <c>https://www.medizininformatik-initiative.de/fhir/ext/modul-onko/CodeSystem/mii-cs-onko-genetische-variante-auspraegung</c>.</returns>
@@ -4727,6 +4751,10 @@ public static class MiiCsOnkoGenetischeVarianteAuspraegungExtensions
 }
 
 /// <summary>Extension methods for <see cref="Onkologie.CodeSystems.MiiCsOnkoGrading"/>.</summary>
+[global::System.CodeDom.Compiler.GeneratedCode(
+    "IgCodegen.CSharpConstantsGenerator",
+    "de.medizininformatikinitiative.kerndatensatz.onkologie 2026.0.3"
+)]
 public static class MiiCsOnkoGradingExtensions
 {
     /// <returns>The CodeSystem URL <c>https://www.medizininformatik-initiative.de/fhir/ext/modul-onko/CodeSystem/mii-cs-onko-grading</c>.</returns>
@@ -4807,6 +4835,10 @@ public static class MiiCsOnkoGradingExtensions
 }
 
 /// <summary>Extension methods for <see cref="Onkologie.CodeSystems.MiiCsOnkoIntention"/>.</summary>
+[global::System.CodeDom.Compiler.GeneratedCode(
+    "IgCodegen.CSharpConstantsGenerator",
+    "de.medizininformatikinitiative.kerndatensatz.onkologie 2026.0.3"
+)]
 public static class MiiCsOnkoIntentionExtensions
 {
     /// <returns>The CodeSystem URL <c>https://www.medizininformatik-initiative.de/fhir/ext/modul-onko/CodeSystem/mii-cs-onko-intention</c>.</returns>
@@ -4868,6 +4900,10 @@ public static class MiiCsOnkoIntentionExtensions
 }
 
 /// <summary>Extension methods for <see cref="Onkologie.CodeSystems.MiiCsOnkoKrkAnastomoseninsuffizienz"/>.</summary>
+[global::System.CodeDom.Compiler.GeneratedCode(
+    "IgCodegen.CSharpConstantsGenerator",
+    "de.medizininformatikinitiative.kerndatensatz.onkologie 2026.0.3"
+)]
 public static class MiiCsOnkoKrkAnastomoseninsuffizienzExtensions
 {
     /// <returns>The CodeSystem URL <c>https://www.medizininformatik-initiative.de/fhir/ext/modul-onko/CodeSystem/mii-cs-onko-krk-anastomoseninsuffizienz</c>.</returns>
@@ -4931,6 +4967,10 @@ public static class MiiCsOnkoKrkAnastomoseninsuffizienzExtensions
 }
 
 /// <summary>Extension methods for <see cref="Onkologie.CodeSystems.MiiCsOnkoKrkMrtMesorektaleFaszieStatus"/>.</summary>
+[global::System.CodeDom.Compiler.GeneratedCode(
+    "IgCodegen.CSharpConstantsGenerator",
+    "de.medizininformatikinitiative.kerndatensatz.onkologie 2026.0.3"
+)]
 public static class MiiCsOnkoKrkMrtMesorektaleFaszieStatusExtensions
 {
     /// <returns>The CodeSystem URL <c>https://www.medizininformatik-initiative.de/fhir/ext/modul-onko/CodeSystem/mii-cs-onko-krk-mrt-mesorektale-faszie-status</c>.</returns>
@@ -4990,6 +5030,10 @@ public static class MiiCsOnkoKrkMrtMesorektaleFaszieStatusExtensions
 }
 
 /// <summary>Extension methods for <see cref="Onkologie.CodeSystems.MiiCsOnkoKrkStomaAnzeichnung"/>.</summary>
+[global::System.CodeDom.Compiler.GeneratedCode(
+    "IgCodegen.CSharpConstantsGenerator",
+    "de.medizininformatikinitiative.kerndatensatz.onkologie 2026.0.3"
+)]
 public static class MiiCsOnkoKrkStomaAnzeichnungExtensions
 {
     /// <returns>The CodeSystem URL <c>https://www.medizininformatik-initiative.de/fhir/ext/modul-onko/CodeSystem/mii-cs-onko-krk-stoma-anzeichnung</c>.</returns>
@@ -5048,6 +5092,10 @@ public static class MiiCsOnkoKrkStomaAnzeichnungExtensions
 }
 
 /// <summary>Extension methods for <see cref="Onkologie.CodeSystems.MiiCsOnkoKrkTmeQualitaet"/>.</summary>
+[global::System.CodeDom.Compiler.GeneratedCode(
+    "IgCodegen.CSharpConstantsGenerator",
+    "de.medizininformatikinitiative.kerndatensatz.onkologie 2026.0.3"
+)]
 public static class MiiCsOnkoKrkTmeQualitaetExtensions
 {
     /// <returns>The CodeSystem URL <c>https://www.medizininformatik-initiative.de/fhir/ext/modul-onko/CodeSystem/mii-cs-onko-krk-tme-qualitaet</c>.</returns>
@@ -5097,6 +5145,10 @@ public static class MiiCsOnkoKrkTmeQualitaetExtensions
 }
 
 /// <summary>Extension methods for <see cref="Onkologie.CodeSystems.MiiCsOnkoMammaHer2NeuStatusLeitlinie"/>.</summary>
+[global::System.CodeDom.Compiler.GeneratedCode(
+    "IgCodegen.CSharpConstantsGenerator",
+    "de.medizininformatikinitiative.kerndatensatz.onkologie 2026.0.3"
+)]
 public static class MiiCsOnkoMammaHer2NeuStatusLeitlinieExtensions
 {
     /// <returns>The CodeSystem URL <c>https://www.medizininformatik-initiative.de/fhir/ext/modul-onko/CodeSystem/mii-cs-onko-mamma-her2neu-status-leitlinie</c>.</returns>
@@ -5160,6 +5212,10 @@ public static class MiiCsOnkoMammaHer2NeuStatusLeitlinieExtensions
 }
 
 /// <summary>Extension methods for <see cref="Onkologie.CodeSystems.MiiCsOnkoMammaHer2NeuStatusObds"/>.</summary>
+[global::System.CodeDom.Compiler.GeneratedCode(
+    "IgCodegen.CSharpConstantsGenerator",
+    "de.medizininformatikinitiative.kerndatensatz.onkologie 2026.0.3"
+)]
 public static class MiiCsOnkoMammaHer2NeuStatusObdsExtensions
 {
     /// <returns>The CodeSystem URL <c>https://www.medizininformatik-initiative.de/fhir/ext/modul-onko/CodeSystem/mii-cs-onko-mamma-her2neu-status-obds</c>.</returns>
@@ -5212,6 +5268,10 @@ public static class MiiCsOnkoMammaHer2NeuStatusObdsExtensions
 }
 
 /// <summary>Extension methods for <see cref="Onkologie.CodeSystems.MiiCsOnkoMammaRezeptorstatusLeitlinie"/>.</summary>
+[global::System.CodeDom.Compiler.GeneratedCode(
+    "IgCodegen.CSharpConstantsGenerator",
+    "de.medizininformatikinitiative.kerndatensatz.onkologie 2026.0.3"
+)]
 public static class MiiCsOnkoMammaRezeptorstatusLeitlinieExtensions
 {
     /// <returns>The CodeSystem URL <c>https://www.medizininformatik-initiative.de/fhir/ext/modul-onko/CodeSystem/mii-cs-onko-mamma-rezeptorstatus-leitlinie</c>.</returns>
@@ -5274,6 +5334,10 @@ public static class MiiCsOnkoMammaRezeptorstatusLeitlinieExtensions
 }
 
 /// <summary>Extension methods for <see cref="Onkologie.CodeSystems.MiiCsOnkoMelanomUlzeration"/>.</summary>
+[global::System.CodeDom.Compiler.GeneratedCode(
+    "IgCodegen.CSharpConstantsGenerator",
+    "de.medizininformatikinitiative.kerndatensatz.onkologie 2026.0.3"
+)]
 public static class MiiCsOnkoMelanomUlzerationExtensions
 {
     /// <returns>The CodeSystem URL <c>https://www.medizininformatik-initiative.de/fhir/ext/modul-onko/CodeSystem/mii-cs-onko-melanom-ulzeration</c>.</returns>
@@ -5323,6 +5387,10 @@ public static class MiiCsOnkoMelanomUlzerationExtensions
 }
 
 /// <summary>Extension methods for <see cref="Onkologie.CodeSystems.MiiCsOnkoNebenwirkungCtcaeGrad"/>.</summary>
+[global::System.CodeDom.Compiler.GeneratedCode(
+    "IgCodegen.CSharpConstantsGenerator",
+    "de.medizininformatikinitiative.kerndatensatz.onkologie 2026.0.3"
+)]
 public static class MiiCsOnkoNebenwirkungCtcaeGradExtensions
 {
     /// <returns>The CodeSystem URL <c>https://www.medizininformatik-initiative.de/fhir/ext/modul-onko/CodeSystem/mii-cs-onko-nebenwirkung-ctcae-grad</c>.</returns>
@@ -5387,6 +5455,10 @@ public static class MiiCsOnkoNebenwirkungCtcaeGradExtensions
 }
 
 /// <summary>Extension methods for <see cref="Onkologie.CodeSystems.MiiCsOnkoOperationKomplikation"/>.</summary>
+[global::System.CodeDom.Compiler.GeneratedCode(
+    "IgCodegen.CSharpConstantsGenerator",
+    "de.medizininformatikinitiative.kerndatensatz.onkologie 2026.0.3"
+)]
 public static class MiiCsOnkoOperationKomplikationExtensions
 {
     /// <returns>The CodeSystem URL <c>https://www.medizininformatik-initiative.de/fhir/ext/modul-onko/CodeSystem/mii-cs-onko-operation-komplikation</c>.</returns>
@@ -5697,6 +5769,10 @@ public static class MiiCsOnkoOperationKomplikationExtensions
 }
 
 /// <summary>Extension methods for <see cref="Onkologie.CodeSystems.MiiCsOnkoOperationUrgency"/>.</summary>
+[global::System.CodeDom.Compiler.GeneratedCode(
+    "IgCodegen.CSharpConstantsGenerator",
+    "de.medizininformatikinitiative.kerndatensatz.onkologie 2026.0.3"
+)]
 public static class MiiCsOnkoOperationUrgencyExtensions
 {
     /// <returns>The CodeSystem URL <c>https://www.medizininformatik-initiative.de/fhir/ext/modul-onko/CodeSystem/mii-cs-onko-operation-urgency</c>.</returns>
@@ -5746,6 +5822,10 @@ public static class MiiCsOnkoOperationUrgencyExtensions
 }
 
 /// <summary>Extension methods for <see cref="Onkologie.CodeSystems.MiiCsOnkoPrimaertumorDiagnosesicherung"/>.</summary>
+[global::System.CodeDom.Compiler.GeneratedCode(
+    "IgCodegen.CSharpConstantsGenerator",
+    "de.medizininformatikinitiative.kerndatensatz.onkologie 2026.0.3"
+)]
 public static class MiiCsOnkoPrimaertumorDiagnosesicherungExtensions
 {
     /// <returns>The CodeSystem URL <c>https://www.medizininformatik-initiative.de/fhir/ext/modul-onko/CodeSystem/mii-cs-onko-primaertumor-diagnosesicherung</c>.</returns>
@@ -5838,6 +5918,10 @@ public static class MiiCsOnkoPrimaertumorDiagnosesicherungExtensions
 }
 
 /// <summary>Extension methods for <see cref="Onkologie.CodeSystems.MiiCsOnkoProstataPostsurgicalComplications"/>.</summary>
+[global::System.CodeDom.Compiler.GeneratedCode(
+    "IgCodegen.CSharpConstantsGenerator",
+    "de.medizininformatikinitiative.kerndatensatz.onkologie 2026.0.3"
+)]
 public static class MiiCsOnkoProstataPostsurgicalComplicationsExtensions
 {
     /// <returns>The CodeSystem URL <c>https://www.medizininformatik-initiative.de/fhir/ext/modul-onko/CodeSystem/mii-cs-onko-prostata-postsurgical-complications</c>.</returns>
@@ -5898,6 +5982,10 @@ public static class MiiCsOnkoProstataPostsurgicalComplicationsExtensions
 }
 
 /// <summary>Extension methods for <see cref="Onkologie.CodeSystems.MiiCsOnkoResidualstatus"/>.</summary>
+[global::System.CodeDom.Compiler.GeneratedCode(
+    "IgCodegen.CSharpConstantsGenerator",
+    "de.medizininformatikinitiative.kerndatensatz.onkologie 2026.0.3"
+)]
 public static class MiiCsOnkoResidualstatusExtensions
 {
     /// <returns>The CodeSystem URL <c>https://www.medizininformatik-initiative.de/fhir/ext/modul-onko/CodeSystem/mii-cs-onko-residualstatus</c>.</returns>
@@ -5961,6 +6049,10 @@ public static class MiiCsOnkoResidualstatusExtensions
 }
 
 /// <summary>Extension methods for <see cref="Onkologie.CodeSystems.MiiCsOnkoSeitenlokalisation"/>.</summary>
+[global::System.CodeDom.Compiler.GeneratedCode(
+    "IgCodegen.CSharpConstantsGenerator",
+    "de.medizininformatikinitiative.kerndatensatz.onkologie 2026.0.3"
+)]
 public static class MiiCsOnkoSeitenlokalisationExtensions
 {
     /// <returns>The CodeSystem URL <c>https://www.medizininformatik-initiative.de/fhir/ext/modul-onko/CodeSystem/mii-cs-onko-seitenlokalisation</c>.</returns>
@@ -6019,6 +6111,10 @@ public static class MiiCsOnkoSeitenlokalisationExtensions
 }
 
 /// <summary>Extension methods for <see cref="Onkologie.CodeSystems.MiiCsOnkoStrahlentherapieApplikationsart"/>.</summary>
+[global::System.CodeDom.Compiler.GeneratedCode(
+    "IgCodegen.CSharpConstantsGenerator",
+    "de.medizininformatikinitiative.kerndatensatz.onkologie 2026.0.3"
+)]
 public static class MiiCsOnkoStrahlentherapieApplikationsartExtensions
 {
     /// <returns>The CodeSystem URL <c>https://www.medizininformatik-initiative.de/fhir/ext/modul-onko/CodeSystem/mii-cs-onko-strahlentherapie-applikationsart</c>.</returns>
@@ -6175,6 +6271,10 @@ public static class MiiCsOnkoStrahlentherapieApplikationsartExtensions
 }
 
 /// <summary>Extension methods for <see cref="Onkologie.CodeSystems.MiiCsOnkoStrahlentherapieBoost"/>.</summary>
+[global::System.CodeDom.Compiler.GeneratedCode(
+    "IgCodegen.CSharpConstantsGenerator",
+    "de.medizininformatikinitiative.kerndatensatz.onkologie 2026.0.3"
+)]
 public static class MiiCsOnkoStrahlentherapieBoostExtensions
 {
     /// <returns>The CodeSystem URL <c>https://www.medizininformatik-initiative.de/fhir/ext/modul-onko/CodeSystem/mii-cs-onko-strahlentherapie-boost</c>.</returns>
@@ -6234,6 +6334,10 @@ public static class MiiCsOnkoStrahlentherapieBoostExtensions
 }
 
 /// <summary>Extension methods for <see cref="Onkologie.CodeSystems.MiiCsOnkoStrahlentherapieStrahlenart"/>.</summary>
+[global::System.CodeDom.Compiler.GeneratedCode(
+    "IgCodegen.CSharpConstantsGenerator",
+    "de.medizininformatikinitiative.kerndatensatz.onkologie 2026.0.3"
+)]
 public static class MiiCsOnkoStrahlentherapieStrahlenartExtensions
 {
     /// <returns>The CodeSystem URL <c>https://www.medizininformatik-initiative.de/fhir/ext/modul-onko/CodeSystem/mii-cs-onko-strahlentherapie-strahlenart</c>.</returns>
@@ -6340,6 +6444,10 @@ public static class MiiCsOnkoStrahlentherapieStrahlenartExtensions
 }
 
 /// <summary>Extension methods for <see cref="Onkologie.CodeSystems.MiiCsOnkoStrahlentherapieZielgebiet"/>.</summary>
+[global::System.CodeDom.Compiler.GeneratedCode(
+    "IgCodegen.CSharpConstantsGenerator",
+    "de.medizininformatikinitiative.kerndatensatz.onkologie 2026.0.3"
+)]
 public static class MiiCsOnkoStrahlentherapieZielgebietExtensions
 {
     /// <returns>The CodeSystem URL <c>https://www.medizininformatik-initiative.de/fhir/ext/modul-onko/CodeSystem/mii-cs-onko-strahlentherapie-zielgebiet</c>.</returns>
@@ -6712,6 +6820,10 @@ public static class MiiCsOnkoStrahlentherapieZielgebietExtensions
 }
 
 /// <summary>Extension methods for <see cref="Onkologie.CodeSystems.MiiCsOnkoStrahlentherapieZielgebiet2014"/>.</summary>
+[global::System.CodeDom.Compiler.GeneratedCode(
+    "IgCodegen.CSharpConstantsGenerator",
+    "de.medizininformatikinitiative.kerndatensatz.onkologie 2026.0.3"
+)]
 public static class MiiCsOnkoStrahlentherapieZielgebiet2014Extensions
 {
     /// <returns>The CodeSystem URL <c>https://www.medizininformatik-initiative.de/fhir/ext/modul-onko/CodeSystem/mii-cs-onko-strahlentherapie-zielgebiet-2014</c>.</returns>
@@ -7287,6 +7399,10 @@ public static class MiiCsOnkoStrahlentherapieZielgebiet2014Extensions
 }
 
 /// <summary>Extension methods for <see cref="Onkologie.CodeSystems.MiiCsOnkoStudienteilnahme"/>.</summary>
+[global::System.CodeDom.Compiler.GeneratedCode(
+    "IgCodegen.CSharpConstantsGenerator",
+    "de.medizininformatikinitiative.kerndatensatz.onkologie 2026.0.3"
+)]
 public static class MiiCsOnkoStudienteilnahmeExtensions
 {
     /// <returns>The CodeSystem URL <c>https://www.medizininformatik-initiative.de/fhir/ext/modul-onko/CodeSystem/mii-cs-onko-studienteilnahme</c>.</returns>
@@ -7336,6 +7452,10 @@ public static class MiiCsOnkoStudienteilnahmeExtensions
 }
 
 /// <summary>Extension methods for <see cref="Onkologie.CodeSystems.MiiCsOnkoSystemischeTherapieProtokolle"/>.</summary>
+[global::System.CodeDom.Compiler.GeneratedCode(
+    "IgCodegen.CSharpConstantsGenerator",
+    "de.medizininformatikinitiative.kerndatensatz.onkologie 2026.0.3"
+)]
 public static class MiiCsOnkoSystemischeTherapieProtokolleExtensions
 {
     /// <returns>The CodeSystem URL <c>https://www.medizininformatik-initiative.de/fhir/ext/modul-onko/CodeSystem/mii-cs-onko-systemische-therapie-protokolle</c>.</returns>
@@ -8112,6 +8232,10 @@ public static class MiiCsOnkoSystemischeTherapieProtokolleExtensions
 }
 
 /// <summary>Extension methods for <see cref="Onkologie.CodeSystems.MiiCsOnkoTherapieabweichung"/>.</summary>
+[global::System.CodeDom.Compiler.GeneratedCode(
+    "IgCodegen.CSharpConstantsGenerator",
+    "de.medizininformatikinitiative.kerndatensatz.onkologie 2026.0.3"
+)]
 public static class MiiCsOnkoTherapieabweichungExtensions
 {
     /// <returns>The CodeSystem URL <c>https://www.medizininformatik-initiative.de/fhir/ext/modul-onko/CodeSystem/mii-cs-onko-therapieabweichung</c>.</returns>
@@ -8161,6 +8285,10 @@ public static class MiiCsOnkoTherapieabweichungExtensions
 }
 
 /// <summary>Extension methods for <see cref="Onkologie.CodeSystems.MiiCsOnkoTherapieplanungTyp"/>.</summary>
+[global::System.CodeDom.Compiler.GeneratedCode(
+    "IgCodegen.CSharpConstantsGenerator",
+    "de.medizininformatikinitiative.kerndatensatz.onkologie 2026.0.3"
+)]
 public static class MiiCsOnkoTherapieplanungTypExtensions
 {
     /// <returns>The CodeSystem URL <c>https://www.medizininformatik-initiative.de/fhir/ext/modul-onko/CodeSystem/mii-cs-onko-therapieplanung-typ</c>.</returns>
@@ -8217,6 +8345,10 @@ public static class MiiCsOnkoTherapieplanungTypExtensions
 }
 
 /// <summary>Extension methods for <see cref="Onkologie.CodeSystems.MiiCsOnkoTherapieEndeGrund"/>.</summary>
+[global::System.CodeDom.Compiler.GeneratedCode(
+    "IgCodegen.CSharpConstantsGenerator",
+    "de.medizininformatikinitiative.kerndatensatz.onkologie 2026.0.3"
+)]
 public static class MiiCsOnkoTherapieEndeGrundExtensions
 {
     /// <returns>The CodeSystem URL <c>https://www.medizininformatik-initiative.de/fhir/ext/modul-onko/CodeSystem/mii-cs-onko-therapie-ende-grund</c>.</returns>
@@ -8291,6 +8423,10 @@ public static class MiiCsOnkoTherapieEndeGrundExtensions
 }
 
 /// <summary>Extension methods for <see cref="Onkologie.CodeSystems.MiiCsOnkoTherapieStellungzurop"/>.</summary>
+[global::System.CodeDom.Compiler.GeneratedCode(
+    "IgCodegen.CSharpConstantsGenerator",
+    "de.medizininformatikinitiative.kerndatensatz.onkologie 2026.0.3"
+)]
 public static class MiiCsOnkoTherapieStellungzuropExtensions
 {
     /// <returns>The CodeSystem URL <c>https://www.medizininformatik-initiative.de/fhir/ext/modul-onko/CodeSystem/mii-cs-onko-therapie-stellungzurop</c>.</returns>
@@ -8353,6 +8489,10 @@ public static class MiiCsOnkoTherapieStellungzuropExtensions
 }
 
 /// <summary>Extension methods for <see cref="Onkologie.CodeSystems.MiiCsOnkoTherapieTyp"/>.</summary>
+[global::System.CodeDom.Compiler.GeneratedCode(
+    "IgCodegen.CSharpConstantsGenerator",
+    "de.medizininformatikinitiative.kerndatensatz.onkologie 2026.0.3"
+)]
 public static class MiiCsOnkoTherapieTypExtensions
 {
     /// <returns>The CodeSystem URL <c>https://www.medizininformatik-initiative.de/fhir/ext/modul-onko/CodeSystem/mii-cs-onko-therapie-typ</c>.</returns>
@@ -8446,6 +8586,10 @@ public static class MiiCsOnkoTherapieTypExtensions
 }
 
 /// <summary>Extension methods for <see cref="Onkologie.CodeSystems.MiiCsOnkoTnmUicc"/>.</summary>
+[global::System.CodeDom.Compiler.GeneratedCode(
+    "IgCodegen.CSharpConstantsGenerator",
+    "de.medizininformatikinitiative.kerndatensatz.onkologie 2026.0.3"
+)]
 public static class MiiCsOnkoTnmUiccExtensions
 {
     /// <returns>The CodeSystem URL <c>https://www.uicc.org/resources/tnm</c>.</returns>
@@ -8891,6 +9035,10 @@ public static class MiiCsOnkoTnmUiccExtensions
 }
 
 /// <summary>Extension methods for <see cref="Onkologie.CodeSystems.MiiCsOnkoTnmVersion"/>.</summary>
+[global::System.CodeDom.Compiler.GeneratedCode(
+    "IgCodegen.CSharpConstantsGenerator",
+    "de.medizininformatikinitiative.kerndatensatz.onkologie 2026.0.3"
+)]
 public static class MiiCsOnkoTnmVersionExtensions
 {
     /// <returns>The CodeSystem URL <c>https://www.medizininformatik-initiative.de/fhir/ext/modul-onko/CodeSystem/mii-cs-onko-tnm-version</c>.</returns>
@@ -8958,6 +9106,10 @@ public static class MiiCsOnkoTnmVersionExtensions
 }
 
 /// <summary>Extension methods for <see cref="Onkologie.CodeSystems.MiiCsOnkoTod"/>.</summary>
+[global::System.CodeDom.Compiler.GeneratedCode(
+    "IgCodegen.CSharpConstantsGenerator",
+    "de.medizininformatikinitiative.kerndatensatz.onkologie 2026.0.3"
+)]
 public static class MiiCsOnkoTodExtensions
 {
     /// <returns>The CodeSystem URL <c>https://www.medizininformatik-initiative.de/fhir/ext/modul-onko/CodeSystem/mii-cs-onko-tod</c>.</returns>
@@ -9009,6 +9161,10 @@ public static class MiiCsOnkoTodExtensions
 }
 
 /// <summary>Extension methods for <see cref="Onkologie.CodeSystems.MiiCsOnkoVerlaufFernmetastasen"/>.</summary>
+[global::System.CodeDom.Compiler.GeneratedCode(
+    "IgCodegen.CSharpConstantsGenerator",
+    "de.medizininformatikinitiative.kerndatensatz.onkologie 2026.0.3"
+)]
 public static class MiiCsOnkoVerlaufFernmetastasenExtensions
 {
     /// <returns>The CodeSystem URL <c>https://www.medizininformatik-initiative.de/fhir/ext/modul-onko/CodeSystem/mii-cs-onko-verlauf-fernmetastasen</c>.</returns>
@@ -9078,6 +9234,10 @@ public static class MiiCsOnkoVerlaufFernmetastasenExtensions
 }
 
 /// <summary>Extension methods for <see cref="Onkologie.CodeSystems.MiiCsOnkoVerlaufGesamtbeurteilung"/>.</summary>
+[global::System.CodeDom.Compiler.GeneratedCode(
+    "IgCodegen.CSharpConstantsGenerator",
+    "de.medizininformatikinitiative.kerndatensatz.onkologie 2026.0.3"
+)]
 public static class MiiCsOnkoVerlaufGesamtbeurteilungExtensions
 {
     /// <returns>The CodeSystem URL <c>https://www.medizininformatik-initiative.de/fhir/ext/modul-onko/CodeSystem/mii-cs-onko-verlauf-gesamtbeurteilung</c>.</returns>
@@ -9157,6 +9317,10 @@ public static class MiiCsOnkoVerlaufGesamtbeurteilungExtensions
 }
 
 /// <summary>Extension methods for <see cref="Onkologie.CodeSystems.MiiCsOnkoVerlaufLymphknoten"/>.</summary>
+[global::System.CodeDom.Compiler.GeneratedCode(
+    "IgCodegen.CSharpConstantsGenerator",
+    "de.medizininformatikinitiative.kerndatensatz.onkologie 2026.0.3"
+)]
 public static class MiiCsOnkoVerlaufLymphknotenExtensions
 {
     /// <returns>The CodeSystem URL <c>https://www.medizininformatik-initiative.de/fhir/ext/modul-onko/CodeSystem/mii-cs-onko-verlauf-lymphknoten</c>.</returns>
@@ -9226,6 +9390,10 @@ public static class MiiCsOnkoVerlaufLymphknotenExtensions
 }
 
 /// <summary>Extension methods for <see cref="Onkologie.CodeSystems.MiiCsOnkoVerlaufPrimaertumor"/>.</summary>
+[global::System.CodeDom.Compiler.GeneratedCode(
+    "IgCodegen.CSharpConstantsGenerator",
+    "de.medizininformatikinitiative.kerndatensatz.onkologie 2026.0.3"
+)]
 public static class MiiCsOnkoVerlaufPrimaertumorExtensions
 {
     /// <returns>The CodeSystem URL <c>https://www.medizininformatik-initiative.de/fhir/ext/modul-onko/CodeSystem/mii-cs-onko-verlauf-primaertumor</c>.</returns>
@@ -9293,6 +9461,10 @@ public static class MiiCsOnkoVerlaufPrimaertumorExtensions
 }
 
 /// <summary>Extension methods for <see cref="Onkologie.CodeSystems.MiiCsOnkoWeitereKlassifikationenObds"/>.</summary>
+[global::System.CodeDom.Compiler.GeneratedCode(
+    "IgCodegen.CSharpConstantsGenerator",
+    "de.medizininformatikinitiative.kerndatensatz.onkologie 2026.0.3"
+)]
 public static class MiiCsOnkoWeitereKlassifikationenObdsExtensions
 {
     /// <returns>The CodeSystem URL <c>https://www.medizininformatik-initiative.de/fhir/ext/modul-onko/CodeSystem/mii-cs-onko-weitere-klassifikationen-obds</c>.</returns>
@@ -10348,6 +10520,10 @@ public static class MiiCsOnkoWeitereKlassifikationenObdsExtensions
 }
 
 /// <summary>Extension methods for reading <see cref="Onkologie.Extensions"/> from FHIR resources.</summary>
+[global::System.CodeDom.Compiler.GeneratedCode(
+    "IgCodegen.CSharpConstantsGenerator",
+    "de.medizininformatikinitiative.kerndatensatz.onkologie 2026.0.3"
+)]
 public static class OnkologieFhirExtensions
 {
     /// <summary>Gets the value of extension <c>https://www.medizininformatik-initiative.de/fhir/ext/modul-onko/StructureDefinition/mii-ex-onko-histology-morphology-behavior-icdo3</c> from <paramref name="resource"/>, or <c>null</c> if absent.</summary>

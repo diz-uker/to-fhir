@@ -46,7 +46,8 @@ class FhirPropertiesTest {
             "fhir.codings.ops.version=test",
             "fhir.codings.atc.version=test",
             "fhir.codings.icd10gm.version=test",
-            "fhir.codings.pzn.version=test")
+            "fhir.codings.pzn.version=test",
+            "fhir.codings.ask.version=test")
         .run(
             context -> {
               var codings = context.getBean(FhirProperties.class).codings();
@@ -56,6 +57,7 @@ class FhirPropertiesTest {
               assertSystemAndTestVersion(FhirSystems.ATC, codings.atc());
               assertSystemAndTestVersion(FhirSystems.ICD10GM, codings.icd10gm());
               assertSystemAndTestVersion(FhirSystems.PZN, codings.pzn());
+              assertSystemAndTestVersion(FhirSystems.ASK, codings.ask());
             });
   }
 

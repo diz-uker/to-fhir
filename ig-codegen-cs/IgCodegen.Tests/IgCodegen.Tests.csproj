@@ -15,5 +15,7 @@
 
   <ItemGroup>
     <ProjectReference Include="../IgCodegen.Core/IgCodegen.Core.csproj" />
+    <!-- IgCodegenTool, the package.json-driven entry point. -->
+    <ProjectReference Include="../IgCodegen/IgCodegen.csproj" />
   </ItemGroup>
 </Project>

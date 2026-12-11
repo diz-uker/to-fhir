@@ -40,6 +40,11 @@ public final class FhirCodings {
     return new Coding().setSystem(FhirSystems.PZN);
   }
 
+  /** Returns a fresh ASK coding template. */
+  public static Coding ask() {
+    return new Coding().setSystem(FhirSystems.ASK);
+  }
+
   private FhirCodings() {
     // Utility class, prevent instantiation
   }

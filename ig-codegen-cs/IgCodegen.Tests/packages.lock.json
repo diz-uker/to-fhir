@@ -129,6 +129,12 @@
           "xunit.v3.runner.common": "[4.0.2]"
         }
       },
+      "DizUker.IgCodegen": {
+        "type": "Project",
+        "dependencies": {
+          "DizUker.IgCodegen.Core": "[0.2.23, )"
+        }
+      },
       "DizUker.IgCodegen.Core": {
         "type": "Project"
       }

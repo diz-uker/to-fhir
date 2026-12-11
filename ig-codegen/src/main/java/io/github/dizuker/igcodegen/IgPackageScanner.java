@@ -12,6 +12,7 @@ import java.util.List;
 import java.util.Map;
 import java.util.Set;
 import java.util.TreeMap;
+import java.util.function.Predicate;
 import org.jspecify.annotations.Nullable;
 import tools.jackson.databind.ObjectMapper;
 
@@ -45,7 +46,55 @@ public final class IgPackageScanner {
     return fhirPackagesDir.resolve(packageName);
   }
 
+  /** Scans every CodeSystem, StructureDefinition and NamingSystem in the package. */
   public IgPackageModel scan(Path packageContentDir, String packageName, String packageVersion) {
+    return scan(packageContentDir, packageName, packageVersion, resource -> true);
+  }
+
+  /**
+   * Scans only the CodeSystems, StructureDefinitions and NamingSystems that {@code include}
+   * accepts, e.g. to generate constants for a few CodeSystems of a large terminology package
+   * instead of all of them:
+   *
+   * <pre>{@code
+   * Set<String> wanted = Set.of(
+   *     "http://terminology.hl7.org/CodeSystem/v2-0203",
+   *     "http://terminology.hl7.org/CodeSystem/medicationrequest-category");
+   * scanner.scan(dir, "hl7.terminology.r4", "7.5.0",
+   *     resource -> "CodeSystem".equals(resource.resourceType()) && wanted.contains(resource.url()));
+   * }</pre>
+   *
+   * <p>{@code include} only sees resources that have an {@code id}, and for CodeSystems and
+   * StructureDefinitions also a {@code url}. NamingSystems have no {@code url}, so a filter on
+   * {@link FhirResourceSummary#url()} must allow for {@code null}, e.g. by checking {@link
+   * FhirResourceSummary#resourceType()} first as above ({@code Set.of(...).contains(null)} throws).
+   *
+   * <p>ValueSets are never generated, and {@code include} doesn't apply to them: every ValueSet in
+   * the package is still used to resolve extension bindings. An extension bound to a CodeSystem
+   * that {@code include} rejects falls back to the generic {@code CodeableConcept}/{@code Coding}
+   * parameter, since that CodeSystem gets no enum.
+   */
+  public IgPackageModel scan(
+      Path packageContentDir,
+      String packageName,
+      String packageVersion,
+      Predicate<? super FhirResourceSummary> include) {
+    return scan(packageContentDir, packageName, packageVersion, include, ResourceNaming.ID);
+  }
+
+  /**
+   * Like {@link #scan(Path, String, String, Predicate)}, taking each resource's constant name from
+   * the source {@code naming} selects.
+   *
+   * @throws IllegalArgumentException if two CodeSystems, two profiles, two extensions or two
+   *     NamingSystems get the same constant name
+   */
+  public IgPackageModel scan(
+      Path packageContentDir,
+      String packageName,
+      String packageVersion,
+      Predicate<? super FhirResourceSummary> include,
+      ResourceNaming naming) {
     List<FhirResourceSummary> resources = readResources(packageContentDir);
 
     TreeMap<String, String> codeSystems = new TreeMap<>();
@@ -60,11 +109,12 @@ public final class IgPackageScanner {
       }
       String id = resource.id();
       String url = resource.url();
-      if (id == null || url == null) {
+      if (id == null || url == null || !include.test(resource)) {
         continue;
       }
-      classifyCodeSystem(
-          resource, NameUtils.toConstantName(id), url, codeSystems, codeSystemConcepts);
+      String constantName = constantName(resource, id, naming);
+      requireUnique("CodeSystem", codeSystems, constantName, url);
+      classifyCodeSystem(resource, constantName, url, codeSystems, codeSystemConcepts);
     }
 
     // Built up front (a second pass over `resources`) so an extension's `binding.valueSet` can be
@@ -77,12 +127,12 @@ public final class IgPackageScanner {
       }
       String id = resource.id();
       String url = resource.url();
-      if (id == null || url == null) {
+      if (id == null || url == null || !include.test(resource)) {
         continue;
       }
       classifyStructureDefinition(
           resource,
-          NameUtils.toConstantName(id),
+          constantName(resource, id, naming),
           url,
           profiles,
           extensions,
@@ -97,7 +147,7 @@ public final class IgPackageScanner {
       }
       String id = resource.id();
       List<FhirResourceSummary.UniqueId> uniqueIds = resource.uniqueId();
-      if (id == null || uniqueIds == null || uniqueIds.isEmpty()) {
+      if (id == null || uniqueIds == null || uniqueIds.isEmpty() || !include.test(resource)) {
         continue;
       }
       TreeMap<String, List<String>> byType = new TreeMap<>();
@@ -108,9 +158,9 @@ public final class IgPackageScanner {
         byType.computeIfAbsent(uid.type(), k -> new ArrayList<>()).add(uid.value());
       }
       if (!byType.isEmpty()) {
-        namingSystems.put(
-            NameUtils.toConstantName(id),
-            new NamingSystemUniqueIds(resource.description(), byType));
+        String constantName = constantName(resource, id, naming);
+        requireUnique("NamingSystem", namingSystems, constantName, id);
+        namingSystems.put(constantName, new NamingSystemUniqueIds(resource.description(), byType));
       }
     }
 
@@ -155,6 +205,7 @@ public final class IgPackageScanner {
     if ("complex-type".equals(kind)
         && "constraint".equals(derivation)
         && "Extension".equals(resource.type())) {
+      requireUnique("extension", extensions, constantName, url);
       extensions.put(constantName, url);
       extensionValueTypes.put(
           constantName, extensionValueType(resource, codeSystemUrlByValueSetUrl));
@@ -163,6 +214,7 @@ public final class IgPackageScanner {
 
     if ("resource".equals(kind) && "constraint".equals(derivation)) {
       String version = resource.version();
+      requireUnique("profile", profiles, constantName, url);
       profiles.put(constantName, version == null ? url : url + "|" + version);
     }
   }
@@ -284,6 +336,35 @@ public final class IgPackageScanner {
       return null;
     }
     return onlyInclude.system();
+  }
+
+  private static String constantName(
+      FhirResourceSummary resource, String id, ResourceNaming naming) {
+    String name = resource.name();
+    if (naming == ResourceNaming.NAME && name != null && !name.isBlank()) {
+      return NameUtils.toConstantName(name);
+    }
+    return NameUtils.toConstantName(id);
+  }
+
+  /**
+   * Fails if {@code constantName} is already taken in {@code constants}, rather than letting the
+   * second resource silently overwrite the first.
+   */
+  private static void requireUnique(
+      String what, Map<String, ?> constants, String constantName, String newResource) {
+    Object existing = constants.get(constantName);
+    if (existing != null) {
+      throw new IllegalArgumentException(
+          "Two "
+              + what
+              + " resources get the constant name "
+              + constantName
+              + ": "
+              + (existing instanceof NamingSystemUniqueIds ? "an earlier one" : existing)
+              + " and "
+              + newResource);
+    }
   }
 
   private static void classifyCodeSystem(

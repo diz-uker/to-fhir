@@ -163,6 +163,7 @@ public class FhirProperties {
     private Coding atc = FhirCodings.atc();
     private Coding icd10gm = FhirCodings.icd10gm();
     private Coding pzn = FhirCodings.pzn();
+    private Coding ask = FhirCodings.ask();
 
     /** Returns a fresh copy of the LOINC coding. */
     public Coding loinc() {
@@ -253,6 +254,21 @@ public class FhirProperties {
     /** Used by Spring Boot for property binding. */
     public void setPzn(Coding pzn) {
       this.pzn = pzn;
+    }
+
+    /** Returns a fresh copy of the ASK coding. */
+    public Coding ask() {
+      return ask.copy();
+    }
+
+    /** Used by Spring Boot for property binding, keeps defaults on partial overrides. */
+    public Coding getAsk() {
+      return ask();
+    }
+
+    /** Used by Spring Boot for property binding. */
+    public void setAsk(Coding ask) {
+      this.ask = ask;
     }
   }
 

@@ -23,4 +23,7 @@ public static class FhirSystems
 
     /// <summary>The PZN system.</summary>
     public const string Pzn = "http://fhir.de/CodeSystem/ifa/pzn";
+
+    /// <summary>The ASK (Arzneistoffkatalog) system.</summary>
+    public const string Ask = "http://fhir.de/CodeSystem/ask";
 }
