@@ -1,5 +1,12 @@
 # Changelog
 
+## [0.2.24](https://github.com/diz-uker/to-fhir/compare/v0.2.23...v0.2.24) (2026-12-11)
+
+
+### Bug Fixes
+
+* improvements and new systems ([#120](https://github.com/diz-uker/to-fhir/issues/120)) ([16b4b11](https://github.com/diz-uker/to-fhir/commit/16b4b114ba9cd021c603313a384f6f709c06d0db))
+
 ## [0.2.23](https://github.com/diz-uker/to-fhir/compare/v0.2.22...v0.2.23) (2026-11-07)
 
 
