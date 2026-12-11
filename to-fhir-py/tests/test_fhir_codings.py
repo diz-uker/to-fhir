@@ -42,7 +42,7 @@ class TestTemplates:
         assert second.system == expected_system
 
     def test_loinc_carries_version(self) -> None:
-        assert fhir_codings.loinc().version == "2.82"
+        assert fhir_codings.loinc().version == "2.83"
 
     def test_pzn_has_no_version(self) -> None:
         assert fhir_codings.pzn().version is None

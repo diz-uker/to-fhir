@@ -9,12 +9,12 @@ from fhir.resources.R4B.coding import Coding
 
 from to_fhir import fhir_systems
 
-_SNOMED_VERSION = "http://snomed.info/sct/900000000000207008/version/20260701"
+_SNOMED_VERSION = "http://snomed.info/sct/11000274103/version/20261115"
 
 
 def loinc() -> Coding:
     """Return a fresh LOINC coding template."""
-    return Coding(system=fhir_systems.LOINC, version="2.82")
+    return Coding(system=fhir_systems.LOINC, version="2.83")
 
 
 def snomed() -> Coding:
