@@ -42,7 +42,7 @@ public class FhirCodingsTests
     [Fact]
     public void LoincTemplateCarriesVersion()
     {
-        Assert.Equal("2.82", FhirCodings.Loinc().Version);
+        Assert.Equal("2.83", FhirCodings.Loinc().Version);
     }
 
     [Fact]

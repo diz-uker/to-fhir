@@ -10,14 +10,14 @@ public final class FhirCodings {
 
   /** Returns a fresh LOINC coding template. */
   public static Coding loinc() {
-    return new Coding().setSystem(FhirSystems.LOINC).setVersion("2.82");
+    return new Coding().setSystem(FhirSystems.LOINC).setVersion("2.83");
   }
 
   /** Returns a fresh SNOMED CT coding template. */
   public static Coding snomed() {
     return new Coding()
         .setSystem(FhirSystems.SNOMED)
-        .setVersion("http://snomed.info/sct/900000000000207008/version/20250701");
+        .setVersion("http://snomed.info/sct/11000274103/version/20261115");
   }
 
   /** Returns a fresh OPS coding template. */
