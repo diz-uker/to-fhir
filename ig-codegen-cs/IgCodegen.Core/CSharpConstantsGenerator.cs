@@ -51,6 +51,8 @@ public static class CSharpConstantsGenerator
         ["base64Binary"] = "Base64Binary",
         // Complex types that Firely renames
         ["Reference"] = "ResourceReference",
+        // Fully qualified: ambiguous with System.Range, which implicit usings bring into scope
+        ["Range"] = "global::Hl7.Fhir.Model.Range",
     };
 
     public static string Generate(IgPackageModel model, string csharpNamespace, string className)
