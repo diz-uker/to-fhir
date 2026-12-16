@@ -1,5 +1,13 @@
 # Changelog
 
+## [0.2.24](https://github.com/diz-uker/to-fhir/compare/v0.2.23...v0.2.24) (2026-12-16)
+
+
+### Bug Fixes
+
+* **deps:** update dependency tools.jackson.core:jackson-databind to v3.2.3 [security] ([#116](https://github.com/diz-uker/to-fhir/issues/116)) ([4585bc4](https://github.com/diz-uker/to-fhir/commit/4585bc41954a456bf7794db8ff9f34226b1a40f7))
+* improvements and new systems ([#120](https://github.com/diz-uker/to-fhir/issues/120)) ([16b4b11](https://github.com/diz-uker/to-fhir/commit/16b4b114ba9cd021c603313a384f6f709c06d0db))
+
 ## [0.2.23](https://github.com/diz-uker/to-fhir/compare/v0.2.22...v0.2.23) (2026-11-07)
 
 
