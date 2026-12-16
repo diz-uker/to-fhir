@@ -9,7 +9,7 @@ import org.junit.jupiter.api.Test;
 import org.springframework.boot.autoconfigure.context.ConfigurationPropertiesAutoConfiguration;
 import org.springframework.boot.test.context.runner.ApplicationContextRunner;
 
-class FhirPropertiesTest {
+class ToFhirPropertiesTest {
   private final ApplicationContextRunner contextRunner =
       new ApplicationContextRunner()
           .withConfiguration(
@@ -20,7 +20,7 @@ class FhirPropertiesTest {
   void testDefaults() {
     contextRunner.run(
         context -> {
-          var props = context.getBean(FhirProperties.class);
+          var props = context.getBean(ToFhirProperties.class);
           assertEquals(FhirSystems.LOINC, props.systems().loinc());
           assertEquals(FhirSystems.LOINC, props.codings().loinc().getSystem());
         });
@@ -32,7 +32,7 @@ class FhirPropertiesTest {
         .withPropertyValues("fhir.systems.loinc=https://example.com/loinc")
         .run(
             context -> {
-              var props = context.getBean(FhirProperties.class);
+              var props = context.getBean(ToFhirProperties.class);
               assertEquals("https://example.com/loinc", props.systems().loinc());
             });
   }
@@ -50,7 +50,7 @@ class FhirPropertiesTest {
             "fhir.codings.ask.version=test")
         .run(
             context -> {
-              var codings = context.getBean(FhirProperties.class).codings();
+              var codings = context.getBean(ToFhirProperties.class).codings();
               assertSystemAndTestVersion(FhirSystems.LOINC, codings.loinc());
               assertSystemAndTestVersion(FhirSystems.SNOMED, codings.snomed());
               assertSystemAndTestVersion(FhirSystems.OPS, codings.ops());
@@ -67,7 +67,7 @@ class FhirPropertiesTest {
         .withPropertyValues("fhir.codings.snomed.system=https://example.com/snomed")
         .run(
             context -> {
-              var snomed = context.getBean(FhirProperties.class).codings().snomed();
+              var snomed = context.getBean(ToFhirProperties.class).codings().snomed();
               assertEquals("https://example.com/snomed", snomed.getSystem());
               assertEquals(FhirCodings.snomed().getVersion(), snomed.getVersion());
             });
