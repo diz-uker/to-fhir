@@ -1,5 +1,22 @@
 # Changelog
 
+## [0.3.0](https://github.com/diz-uker/to-fhir/compare/v0.2.23...v0.3.0) (2026-12-29)
+
+
+### ⚠ BREAKING CHANGES
+
+* bumped all but the ICU package to their 2027 release versions
+
+### Features
+
+* updated the kds packages to their v2027 release version (icu coming later) ([#100](https://github.com/diz-uker/to-fhir/issues/100)) ([6f87a8f](https://github.com/diz-uker/to-fhir/commit/6f87a8f706acf6b7f2bf93615cbb9c8faa8cdf69))
+
+
+### Bug Fixes
+
+* **deps:** update dependency tools.jackson.core:jackson-databind to v3.2.3 [security] ([#116](https://github.com/diz-uker/to-fhir/issues/116)) ([4585bc4](https://github.com/diz-uker/to-fhir/commit/4585bc41954a456bf7794db8ff9f34226b1a40f7))
+* improvements and new systems ([#120](https://github.com/diz-uker/to-fhir/issues/120)) ([16b4b11](https://github.com/diz-uker/to-fhir/commit/16b4b114ba9cd021c603313a384f6f709c06d0db))
+
 ## [0.2.23](https://github.com/diz-uker/to-fhir/compare/v0.2.22...v0.2.23) (2026-11-07)
 
 
