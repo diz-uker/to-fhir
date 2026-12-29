@@ -471,10 +471,12 @@ public static class Terminology
 )]
 public static class IdentifierTypeExtensions
 {
+    /// <summary>Gets the canonical URL of the CodeSystem this concept belongs to.</summary>
     /// <returns>The CodeSystem URL <c>http://terminology.hl7.org/CodeSystem/v2-0203</c>.</returns>
     public static string Url(this Terminology.CodeSystems.IdentifierType _) =>
         "http://terminology.hl7.org/CodeSystem/v2-0203";
 
+    /// <summary>Gets the FHIR code of this concept.</summary>
     /// <returns>The FHIR code for this concept.</returns>
     public static string Code(this Terminology.CodeSystems.IdentifierType value) =>
         value switch
@@ -629,6 +631,7 @@ public static class IdentifierTypeExtensions
             _ => throw new ArgumentOutOfRangeException(nameof(value), value, null),
         };
 
+    /// <summary>Gets the display label of this concept.</summary>
     /// <returns>The display label for this concept, or <c>null</c> if none.</returns>
     public static string? Display(this Terminology.CodeSystems.IdentifierType value) =>
         value switch
@@ -798,10 +801,12 @@ public static class IdentifierTypeExtensions
             _ => throw new ArgumentOutOfRangeException(nameof(value), value, null),
         };
 
+    /// <summary>Creates a <see cref="Coding"/> with the system, code, and display of this concept.</summary>
     /// <returns>A new <see cref="Coding"/> for this concept.</returns>
     public static Coding Coding(this Terminology.CodeSystems.IdentifierType value) =>
         new(value.Url(), value.Code(), value.Display());
 
+    /// <summary>Looks up a concept by its FHIR code.</summary>
     /// <param name="code">The FHIR code to look up.</param>
     /// <returns>The matching <see cref="Terminology.CodeSystems.IdentifierType"/>, or <c>null</c> if none matches.</returns>
     public static Terminology.CodeSystems.IdentifierType? FromValue(string code) =>
@@ -957,6 +962,7 @@ public static class IdentifierTypeExtensions
             _ => null,
         };
 
+    /// <summary>Looks up a concept by its FHIR code, throwing if there is none.</summary>
     /// <param name="code">The FHIR code to look up.</param>
     /// <returns>The matching <see cref="Terminology.CodeSystems.IdentifierType"/>.</returns>
     /// <exception cref="ArgumentException">If no constant has that code.</exception>

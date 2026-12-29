@@ -10,14 +10,14 @@ namespace ToFhir;
 public static class FhirCodings
 {
     /// <summary>Returns a fresh LOINC coding template.</summary>
-    public static Coding Loinc() => new() { System = FhirSystems.Loinc, Version = "2.82" };
+    public static Coding Loinc() => new() { System = FhirSystems.Loinc, Version = "2.83" };
 
     /// <summary>Returns a fresh SNOMED CT coding template.</summary>
     public static Coding Snomed() =>
         new()
         {
             System = FhirSystems.Snomed,
-            Version = "http://snomed.info/sct/900000000000207008/version/20250701",
+            Version = "http://snomed.info/sct/11000274103/version/20261115",
         };
 
     /// <summary>Returns a fresh OPS coding template.</summary>

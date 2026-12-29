@@ -51,6 +51,8 @@ public static class CSharpConstantsGenerator
         ["base64Binary"] = "Base64Binary",
         // Complex types that Firely renames
         ["Reference"] = "ResourceReference",
+        // Fully qualified: ambiguous with System.Range, which implicit usings bring into scope
+        ["Range"] = "global::Hl7.Fhir.Model.Range",
     };
 
     public static string Generate(IgPackageModel model, string csharpNamespace, string className)
@@ -381,12 +383,16 @@ public static class CSharpConstantsGenerator
         w.Block(() =>
         {
             // Url()
+            w.Line(
+                "/// <summary>Gets the canonical URL of the CodeSystem this concept belongs to.</summary>"
+            );
             w.Line($"/// <returns>The CodeSystem URL <c>{systemUrl}</c>.</returns>");
             w.Line($"public static string Url(this {qualifiedEnum} _) =>");
             w.Indent(() => w.Line($"\"{systemUrl}\";"));
             w.Line();
 
             // Code()
+            w.Line("/// <summary>Gets the FHIR code of this concept.</summary>");
             w.Line("/// <returns>The FHIR code for this concept.</returns>");
             w.Line($"public static string Code(this {qualifiedEnum} value) => value switch");
             w.Block(
@@ -405,6 +411,7 @@ public static class CSharpConstantsGenerator
             w.Line();
 
             // Display()
+            w.Line("/// <summary>Gets the display label of this concept.</summary>");
             w.Line(
                 "/// <returns>The display label for this concept, or <c>null</c> if none.</returns>"
             );
@@ -428,12 +435,16 @@ public static class CSharpConstantsGenerator
             w.Line();
 
             // Coding()
+            w.Line(
+                "/// <summary>Creates a <see cref=\"Coding\"/> with the system, code, and display of this concept.</summary>"
+            );
             w.Line("/// <returns>A new <see cref=\"Coding\"/> for this concept.</returns>");
             w.Line($"public static Coding Coding(this {qualifiedEnum} value) =>");
             w.Indent(() => w.Line("new(value.Url(), value.Code(), value.Display());"));
             w.Line();
 
             // FromValue()
+            w.Line("/// <summary>Looks up a concept by its FHIR code.</summary>");
             w.Line("/// <param name=\"code\">The FHIR code to look up.</param>");
             w.Line(
                 $"/// <returns>The matching <see cref=\"{qualifiedEnum}\"/>, or <c>null</c> if none matches.</returns>"
@@ -453,6 +464,9 @@ public static class CSharpConstantsGenerator
             w.Line();
 
             // FromValueOrThrow()
+            w.Line(
+                "/// <summary>Looks up a concept by its FHIR code, throwing if there is none.</summary>"
+            );
             w.Line("/// <param name=\"code\">The FHIR code to look up.</param>");
             w.Line($"/// <returns>The matching <see cref=\"{qualifiedEnum}\"/>.</returns>");
             w.Line(

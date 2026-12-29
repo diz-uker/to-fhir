@@ -67,6 +67,25 @@ public class CSharpConstantsGeneratorTests
     }
 
     [Fact]
+    public void EveryDocCommentStartsWithASummary()
+    {
+        var model = ModelWithCodeSystem(
+            "MII_CS_ONKO_INTENTION",
+            "https://example.org/cs",
+            [new ConceptConstant("K", "K", "kurativ")]
+        );
+        var source = CSharpConstantsGenerator.Generate(model, "De.Example.Onkologie", "Onkologie");
+
+        var lines = source.ReplaceLineEndings("\n").Split('\n').Select(l => l.Trim()).ToList();
+        var docCommentStarts = lines
+            .Where((l, i) => l.StartsWith("///") && (i == 0 || !lines[i - 1].StartsWith("///")))
+            .ToList();
+
+        Assert.NotEmpty(docCommentStarts);
+        Assert.All(docCommentStarts, l => Assert.StartsWith("/// <summary>", l));
+    }
+
+    [Fact]
     public void GeneratesUrlAccessorInsideUrlsNestedClass()
     {
         var model = ModelWithCodeSystem("MII_CS_ONKO_INTENTION", "https://example.org/cs");
@@ -479,6 +498,34 @@ public class CSharpConstantsGeneratorTests
             "resource.GetExtensionValue<FhirDecimal>(\"https://example.org/StructureDefinition/mii-ex-onko-einzeldosis\");",
             source
         );
+    }
+
+    [Fact]
+    public void FullyQualifiesRangeToAvoidAmbiguityWithSystemRange()
+    {
+        const string constantName = "MII_EX_BIOBANK_TEMPERATURBEDINGUNGEN";
+        var model = new IgPackageModel(
+            "test.package",
+            "1.0.0",
+            new SortedDictionary<string, string>(),
+            new SortedDictionary<string, string>(),
+            new SortedDictionary<string, string>(StringComparer.Ordinal)
+            {
+                [constantName] = "https://example.org/StructureDefinition/Temperaturbedingungen",
+            },
+            new Dictionary<string, IReadOnlyList<ConceptConstant>>(),
+            new Dictionary<string, ExtensionValueType>
+            {
+                [constantName] = ExtensionValueType.Fixed("Range"),
+            },
+            new Dictionary<string, NamingSystemEntry>()
+        );
+
+        var source = CSharpConstantsGenerator.Generate(model, "De.Example.Biobank", "Biobank");
+
+        Assert.Contains("(global::Hl7.Fhir.Model.Range value) =>", source);
+        Assert.Contains("public static global::Hl7.Fhir.Model.Range? Get", source);
+        Assert.Contains("GetExtensionValue<global::Hl7.Fhir.Model.Range>(", source);
     }
 
     [Fact]
