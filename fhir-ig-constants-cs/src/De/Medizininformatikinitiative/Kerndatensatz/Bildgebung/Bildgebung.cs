@@ -708,10 +708,12 @@ public static class Bildgebung
 )]
 public static class MiiCsBildgebungInstanceImageTypeExtensions
 {
+    /// <summary>Gets the canonical URL of the CodeSystem this concept belongs to.</summary>
     /// <returns>The CodeSystem URL <c>https://www.medizininformatik-initiative.de/fhir/ext/modul-bildgebung/CodeSystem/mii-cs-bildgebung-instance-image-type</c>.</returns>
     public static string Url(this Bildgebung.CodeSystems.MiiCsBildgebungInstanceImageType _) =>
         "https://www.medizininformatik-initiative.de/fhir/ext/modul-bildgebung/CodeSystem/mii-cs-bildgebung-instance-image-type";
 
+    /// <summary>Gets the FHIR code of this concept.</summary>
     /// <returns>The FHIR code for this concept.</returns>
     public static string Code(this Bildgebung.CodeSystems.MiiCsBildgebungInstanceImageType value) =>
         value switch
@@ -803,6 +805,7 @@ public static class MiiCsBildgebungInstanceImageTypeExtensions
             _ => throw new ArgumentOutOfRangeException(nameof(value), value, null),
         };
 
+    /// <summary>Gets the display label of this concept.</summary>
     /// <returns>The display label for this concept, or <c>null</c> if none.</returns>
     public static string? Display(
         this Bildgebung.CodeSystems.MiiCsBildgebungInstanceImageType value
@@ -912,11 +915,13 @@ public static class MiiCsBildgebungInstanceImageTypeExtensions
             _ => throw new ArgumentOutOfRangeException(nameof(value), value, null),
         };
 
+    /// <summary>Creates a <see cref="Coding"/> with the system, code, and display of this concept.</summary>
     /// <returns>A new <see cref="Coding"/> for this concept.</returns>
     public static Coding Coding(
         this Bildgebung.CodeSystems.MiiCsBildgebungInstanceImageType value
     ) => new(value.Url(), value.Code(), value.Display());
 
+    /// <summary>Looks up a concept by its FHIR code.</summary>
     /// <param name="code">The FHIR code to look up.</param>
     /// <returns>The matching <see cref="Bildgebung.CodeSystems.MiiCsBildgebungInstanceImageType"/>, or <c>null</c> if none matches.</returns>
     public static Bildgebung.CodeSystems.MiiCsBildgebungInstanceImageType? FromValue(string code) =>
@@ -1027,6 +1032,7 @@ public static class MiiCsBildgebungInstanceImageTypeExtensions
             _ => null,
         };
 
+    /// <summary>Looks up a concept by its FHIR code, throwing if there is none.</summary>
     /// <param name="code">The FHIR code to look up.</param>
     /// <returns>The matching <see cref="Bildgebung.CodeSystems.MiiCsBildgebungInstanceImageType"/>.</returns>
     /// <exception cref="ArgumentException">If no constant has that code.</exception>
@@ -1042,10 +1048,12 @@ public static class MiiCsBildgebungInstanceImageTypeExtensions
 )]
 public static class MiiCsBildgebungScanningSequenceExtensions
 {
+    /// <summary>Gets the canonical URL of the CodeSystem this concept belongs to.</summary>
     /// <returns>The CodeSystem URL <c>https://www.medizininformatik-initiative.de/fhir/ext/modul-bildgebung/CodeSystem/mii-cs-bildgebung-scanning-sequence</c>.</returns>
     public static string Url(this Bildgebung.CodeSystems.MiiCsBildgebungScanningSequence _) =>
         "https://www.medizininformatik-initiative.de/fhir/ext/modul-bildgebung/CodeSystem/mii-cs-bildgebung-scanning-sequence";
 
+    /// <summary>Gets the FHIR code of this concept.</summary>
     /// <returns>The FHIR code for this concept.</returns>
     public static string Code(this Bildgebung.CodeSystems.MiiCsBildgebungScanningSequence value) =>
         value switch
@@ -1058,6 +1066,7 @@ public static class MiiCsBildgebungScanningSequenceExtensions
             _ => throw new ArgumentOutOfRangeException(nameof(value), value, null),
         };
 
+    /// <summary>Gets the display label of this concept.</summary>
     /// <returns>The display label for this concept, or <c>null</c> if none.</returns>
     public static string? Display(
         this Bildgebung.CodeSystems.MiiCsBildgebungScanningSequence value
@@ -1072,11 +1081,13 @@ public static class MiiCsBildgebungScanningSequenceExtensions
             _ => throw new ArgumentOutOfRangeException(nameof(value), value, null),
         };
 
+    /// <summary>Creates a <see cref="Coding"/> with the system, code, and display of this concept.</summary>
     /// <returns>A new <see cref="Coding"/> for this concept.</returns>
     public static Coding Coding(
         this Bildgebung.CodeSystems.MiiCsBildgebungScanningSequence value
     ) => new(value.Url(), value.Code(), value.Display());
 
+    /// <summary>Looks up a concept by its FHIR code.</summary>
     /// <param name="code">The FHIR code to look up.</param>
     /// <returns>The matching <see cref="Bildgebung.CodeSystems.MiiCsBildgebungScanningSequence"/>, or <c>null</c> if none matches.</returns>
     public static Bildgebung.CodeSystems.MiiCsBildgebungScanningSequence? FromValue(string code) =>
@@ -1090,6 +1101,7 @@ public static class MiiCsBildgebungScanningSequenceExtensions
             _ => null,
         };
 
+    /// <summary>Looks up a concept by its FHIR code, throwing if there is none.</summary>
     /// <param name="code">The FHIR code to look up.</param>
     /// <returns>The matching <see cref="Bildgebung.CodeSystems.MiiCsBildgebungScanningSequence"/>.</returns>
     /// <exception cref="ArgumentException">If no constant has that code.</exception>
@@ -1105,12 +1117,14 @@ public static class MiiCsBildgebungScanningSequenceExtensions
 )]
 public static class MiiCsBildgebungScanningSequenceVariantExtensions
 {
+    /// <summary>Gets the canonical URL of the CodeSystem this concept belongs to.</summary>
     /// <returns>The CodeSystem URL <c>https://www.medizininformatik-initiative.de/fhir/ext/modul-bildgebung/CodeSystem/mii-cs-bildgebung-scanning-sequence-variant</c>.</returns>
     public static string Url(
         this Bildgebung.CodeSystems.MiiCsBildgebungScanningSequenceVariant _
     ) =>
         "https://www.medizininformatik-initiative.de/fhir/ext/modul-bildgebung/CodeSystem/mii-cs-bildgebung-scanning-sequence-variant";
 
+    /// <summary>Gets the FHIR code of this concept.</summary>
     /// <returns>The FHIR code for this concept.</returns>
     public static string Code(
         this Bildgebung.CodeSystems.MiiCsBildgebungScanningSequenceVariant value
@@ -1128,6 +1142,7 @@ public static class MiiCsBildgebungScanningSequenceVariantExtensions
             _ => throw new ArgumentOutOfRangeException(nameof(value), value, null),
         };
 
+    /// <summary>Gets the display label of this concept.</summary>
     /// <returns>The display label for this concept, or <c>null</c> if none.</returns>
     public static string? Display(
         this Bildgebung.CodeSystems.MiiCsBildgebungScanningSequenceVariant value
@@ -1149,11 +1164,13 @@ public static class MiiCsBildgebungScanningSequenceVariantExtensions
             _ => throw new ArgumentOutOfRangeException(nameof(value), value, null),
         };
 
+    /// <summary>Creates a <see cref="Coding"/> with the system, code, and display of this concept.</summary>
     /// <returns>A new <see cref="Coding"/> for this concept.</returns>
     public static Coding Coding(
         this Bildgebung.CodeSystems.MiiCsBildgebungScanningSequenceVariant value
     ) => new(value.Url(), value.Code(), value.Display());
 
+    /// <summary>Looks up a concept by its FHIR code.</summary>
     /// <param name="code">The FHIR code to look up.</param>
     /// <returns>The matching <see cref="Bildgebung.CodeSystems.MiiCsBildgebungScanningSequenceVariant"/>, or <c>null</c> if none matches.</returns>
     public static Bildgebung.CodeSystems.MiiCsBildgebungScanningSequenceVariant? FromValue(
@@ -1172,6 +1189,7 @@ public static class MiiCsBildgebungScanningSequenceVariantExtensions
             _ => null,
         };
 
+    /// <summary>Looks up a concept by its FHIR code, throwing if there is none.</summary>
     /// <param name="code">The FHIR code to look up.</param>
     /// <returns>The matching <see cref="Bildgebung.CodeSystems.MiiCsBildgebungScanningSequenceVariant"/>.</returns>
     /// <exception cref="ArgumentException">If no constant has that code.</exception>
@@ -1187,10 +1205,12 @@ public static class MiiCsBildgebungScanningSequenceVariantExtensions
 )]
 public static class MiiCsBildgebungSeriesTypeExtensions
 {
+    /// <summary>Gets the canonical URL of the CodeSystem this concept belongs to.</summary>
     /// <returns>The CodeSystem URL <c>https://www.medizininformatik-initiative.de/fhir/ext/modul-bildgebung/CodeSystem/mii-cs-bildgebung-series-type</c>.</returns>
     public static string Url(this Bildgebung.CodeSystems.MiiCsBildgebungSeriesType _) =>
         "https://www.medizininformatik-initiative.de/fhir/ext/modul-bildgebung/CodeSystem/mii-cs-bildgebung-series-type";
 
+    /// <summary>Gets the FHIR code of this concept.</summary>
     /// <returns>The FHIR code for this concept.</returns>
     public static string Code(this Bildgebung.CodeSystems.MiiCsBildgebungSeriesType value) =>
         value switch
@@ -1204,6 +1224,7 @@ public static class MiiCsBildgebungSeriesTypeExtensions
             _ => throw new ArgumentOutOfRangeException(nameof(value), value, null),
         };
 
+    /// <summary>Gets the display label of this concept.</summary>
     /// <returns>The display label for this concept, or <c>null</c> if none.</returns>
     public static string? Display(this Bildgebung.CodeSystems.MiiCsBildgebungSeriesType value) =>
         value switch
@@ -1222,10 +1243,12 @@ public static class MiiCsBildgebungSeriesTypeExtensions
             _ => throw new ArgumentOutOfRangeException(nameof(value), value, null),
         };
 
+    /// <summary>Creates a <see cref="Coding"/> with the system, code, and display of this concept.</summary>
     /// <returns>A new <see cref="Coding"/> for this concept.</returns>
     public static Coding Coding(this Bildgebung.CodeSystems.MiiCsBildgebungSeriesType value) =>
         new(value.Url(), value.Code(), value.Display());
 
+    /// <summary>Looks up a concept by its FHIR code.</summary>
     /// <param name="code">The FHIR code to look up.</param>
     /// <returns>The matching <see cref="Bildgebung.CodeSystems.MiiCsBildgebungSeriesType"/>, or <c>null</c> if none matches.</returns>
     public static Bildgebung.CodeSystems.MiiCsBildgebungSeriesType? FromValue(string code) =>
@@ -1240,6 +1263,7 @@ public static class MiiCsBildgebungSeriesTypeExtensions
             _ => null,
         };
 
+    /// <summary>Looks up a concept by its FHIR code, throwing if there is none.</summary>
     /// <param name="code">The FHIR code to look up.</param>
     /// <returns>The matching <see cref="Bildgebung.CodeSystems.MiiCsBildgebungSeriesType"/>.</returns>
     /// <exception cref="ArgumentException">If no constant has that code.</exception>
@@ -1254,10 +1278,12 @@ public static class MiiCsBildgebungSeriesTypeExtensions
 )]
 public static class MiiCsBildgebungTransducerTypeExtensions
 {
+    /// <summary>Gets the canonical URL of the CodeSystem this concept belongs to.</summary>
     /// <returns>The CodeSystem URL <c>https://www.medizininformatik-initiative.de/fhir/ext/modul-bildgebung/CodeSystem/mii-cs-bildgebung-transducer-type</c>.</returns>
     public static string Url(this Bildgebung.CodeSystems.MiiCsBildgebungTransducerType _) =>
         "https://www.medizininformatik-initiative.de/fhir/ext/modul-bildgebung/CodeSystem/mii-cs-bildgebung-transducer-type";
 
+    /// <summary>Gets the FHIR code of this concept.</summary>
     /// <returns>The FHIR code for this concept.</returns>
     public static string Code(this Bildgebung.CodeSystems.MiiCsBildgebungTransducerType value) =>
         value switch
@@ -1281,6 +1307,7 @@ public static class MiiCsBildgebungTransducerTypeExtensions
             _ => throw new ArgumentOutOfRangeException(nameof(value), value, null),
         };
 
+    /// <summary>Gets the display label of this concept.</summary>
     /// <returns>The display label for this concept, or <c>null</c> if none.</returns>
     public static string? Display(
         this Bildgebung.CodeSystems.MiiCsBildgebungTransducerType value
@@ -1306,10 +1333,12 @@ public static class MiiCsBildgebungTransducerTypeExtensions
             _ => throw new ArgumentOutOfRangeException(nameof(value), value, null),
         };
 
+    /// <summary>Creates a <see cref="Coding"/> with the system, code, and display of this concept.</summary>
     /// <returns>A new <see cref="Coding"/> for this concept.</returns>
     public static Coding Coding(this Bildgebung.CodeSystems.MiiCsBildgebungTransducerType value) =>
         new(value.Url(), value.Code(), value.Display());
 
+    /// <summary>Looks up a concept by its FHIR code.</summary>
     /// <param name="code">The FHIR code to look up.</param>
     /// <returns>The matching <see cref="Bildgebung.CodeSystems.MiiCsBildgebungTransducerType"/>, or <c>null</c> if none matches.</returns>
     public static Bildgebung.CodeSystems.MiiCsBildgebungTransducerType? FromValue(string code) =>
@@ -1334,6 +1363,7 @@ public static class MiiCsBildgebungTransducerTypeExtensions
             _ => null,
         };
 
+    /// <summary>Looks up a concept by its FHIR code, throwing if there is none.</summary>
     /// <param name="code">The FHIR code to look up.</param>
     /// <returns>The matching <see cref="Bildgebung.CodeSystems.MiiCsBildgebungTransducerType"/>.</returns>
     /// <exception cref="ArgumentException">If no constant has that code.</exception>

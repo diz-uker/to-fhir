@@ -241,10 +241,12 @@ public static class Base
 )]
 public static class MiiCsBiobankProbenebeneExtensions
 {
+    /// <summary>Gets the canonical URL of the CodeSystem this concept belongs to.</summary>
     /// <returns>The CodeSystem URL <c>https://www.medizininformatik-initiative.de/fhir/ext/modul-biobank/CodeSystem/mii-cs-biobank-probenebene</c>.</returns>
     public static string Url(this Base.CodeSystems.MiiCsBiobankProbenebene _) =>
         "https://www.medizininformatik-initiative.de/fhir/ext/modul-biobank/CodeSystem/mii-cs-biobank-probenebene";
 
+    /// <summary>Gets the FHIR code of this concept.</summary>
     /// <returns>The FHIR code for this concept.</returns>
     public static string Code(this Base.CodeSystems.MiiCsBiobankProbenebene value) =>
         value switch
@@ -255,6 +257,7 @@ public static class MiiCsBiobankProbenebeneExtensions
             _ => throw new ArgumentOutOfRangeException(nameof(value), value, null),
         };
 
+    /// <summary>Gets the display label of this concept.</summary>
     /// <returns>The display label for this concept, or <c>null</c> if none.</returns>
     public static string? Display(this Base.CodeSystems.MiiCsBiobankProbenebene value) =>
         value switch
@@ -265,10 +268,12 @@ public static class MiiCsBiobankProbenebeneExtensions
             _ => throw new ArgumentOutOfRangeException(nameof(value), value, null),
         };
 
+    /// <summary>Creates a <see cref="Coding"/> with the system, code, and display of this concept.</summary>
     /// <returns>A new <see cref="Coding"/> for this concept.</returns>
     public static Coding Coding(this Base.CodeSystems.MiiCsBiobankProbenebene value) =>
         new(value.Url(), value.Code(), value.Display());
 
+    /// <summary>Looks up a concept by its FHIR code.</summary>
     /// <param name="code">The FHIR code to look up.</param>
     /// <returns>The matching <see cref="Base.CodeSystems.MiiCsBiobankProbenebene"/>, or <c>null</c> if none matches.</returns>
     public static Base.CodeSystems.MiiCsBiobankProbenebene? FromValue(string code) =>
@@ -280,6 +285,7 @@ public static class MiiCsBiobankProbenebeneExtensions
             _ => null,
         };
 
+    /// <summary>Looks up a concept by its FHIR code, throwing if there is none.</summary>
     /// <param name="code">The FHIR code to look up.</param>
     /// <returns>The matching <see cref="Base.CodeSystems.MiiCsBiobankProbenebene"/>.</returns>
     /// <exception cref="ArgumentException">If no constant has that code.</exception>
@@ -294,10 +300,12 @@ public static class MiiCsBiobankProbenebeneExtensions
 )]
 public static class MiiCsPersonVitalstatusExtensions
 {
+    /// <summary>Gets the canonical URL of the CodeSystem this concept belongs to.</summary>
     /// <returns>The CodeSystem URL <c>https://www.medizininformatik-initiative.de/fhir/core/modul-person/CodeSystem/Vitalstatus</c>.</returns>
     public static string Url(this Base.CodeSystems.MiiCsPersonVitalstatus _) =>
         "https://www.medizininformatik-initiative.de/fhir/core/modul-person/CodeSystem/Vitalstatus";
 
+    /// <summary>Gets the FHIR code of this concept.</summary>
     /// <returns>The FHIR code for this concept.</returns>
     public static string Code(this Base.CodeSystems.MiiCsPersonVitalstatus value) =>
         value switch
@@ -312,6 +320,7 @@ public static class MiiCsPersonVitalstatusExtensions
             _ => throw new ArgumentOutOfRangeException(nameof(value), value, null),
         };
 
+    /// <summary>Gets the display label of this concept.</summary>
     /// <returns>The display label for this concept, or <c>null</c> if none.</returns>
     public static string? Display(this Base.CodeSystems.MiiCsPersonVitalstatus value) =>
         value switch
@@ -330,10 +339,12 @@ public static class MiiCsPersonVitalstatusExtensions
             _ => throw new ArgumentOutOfRangeException(nameof(value), value, null),
         };
 
+    /// <summary>Creates a <see cref="Coding"/> with the system, code, and display of this concept.</summary>
     /// <returns>A new <see cref="Coding"/> for this concept.</returns>
     public static Coding Coding(this Base.CodeSystems.MiiCsPersonVitalstatus value) =>
         new(value.Url(), value.Code(), value.Display());
 
+    /// <summary>Looks up a concept by its FHIR code.</summary>
     /// <param name="code">The FHIR code to look up.</param>
     /// <returns>The matching <see cref="Base.CodeSystems.MiiCsPersonVitalstatus"/>, or <c>null</c> if none matches.</returns>
     public static Base.CodeSystems.MiiCsPersonVitalstatus? FromValue(string code) =>
@@ -349,6 +360,7 @@ public static class MiiCsPersonVitalstatusExtensions
             _ => null,
         };
 
+    /// <summary>Looks up a concept by its FHIR code, throwing if there is none.</summary>
     /// <param name="code">The FHIR code to look up.</param>
     /// <returns>The matching <see cref="Base.CodeSystems.MiiCsPersonVitalstatus"/>.</returns>
     /// <exception cref="ArgumentException">If no constant has that code.</exception>

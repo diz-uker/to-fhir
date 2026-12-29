@@ -147,10 +147,12 @@ public static class Medikation
 )]
 public static class MiiCsMedikationPznSalesStatusCodeExtensions
 {
+    /// <summary>Gets the canonical URL of the CodeSystem this concept belongs to.</summary>
     /// <returns>The CodeSystem URL <c>https://www.medizininformatik-initiative.de/fhir/core/modul-medikation/CodeSystem/mii-cs-medikation-pzn-sales-status-code</c>.</returns>
     public static string Url(this Medikation.CodeSystems.MiiCsMedikationPznSalesStatusCode _) =>
         "https://www.medizininformatik-initiative.de/fhir/core/modul-medikation/CodeSystem/mii-cs-medikation-pzn-sales-status-code";
 
+    /// <summary>Gets the FHIR code of this concept.</summary>
     /// <returns>The FHIR code for this concept.</returns>
     public static string Code(
         this Medikation.CodeSystems.MiiCsMedikationPznSalesStatusCode value
@@ -165,6 +167,7 @@ public static class MiiCsMedikationPznSalesStatusCodeExtensions
             _ => throw new ArgumentOutOfRangeException(nameof(value), value, null),
         };
 
+    /// <summary>Gets the display label of this concept.</summary>
     /// <returns>The display label for this concept, or <c>null</c> if none.</returns>
     public static string? Display(
         this Medikation.CodeSystems.MiiCsMedikationPznSalesStatusCode value
@@ -179,11 +182,13 @@ public static class MiiCsMedikationPznSalesStatusCodeExtensions
             _ => throw new ArgumentOutOfRangeException(nameof(value), value, null),
         };
 
+    /// <summary>Creates a <see cref="Coding"/> with the system, code, and display of this concept.</summary>
     /// <returns>A new <see cref="Coding"/> for this concept.</returns>
     public static Coding Coding(
         this Medikation.CodeSystems.MiiCsMedikationPznSalesStatusCode value
     ) => new(value.Url(), value.Code(), value.Display());
 
+    /// <summary>Looks up a concept by its FHIR code.</summary>
     /// <param name="code">The FHIR code to look up.</param>
     /// <returns>The matching <see cref="Medikation.CodeSystems.MiiCsMedikationPznSalesStatusCode"/>, or <c>null</c> if none matches.</returns>
     public static Medikation.CodeSystems.MiiCsMedikationPznSalesStatusCode? FromValue(
@@ -199,6 +204,7 @@ public static class MiiCsMedikationPznSalesStatusCodeExtensions
             _ => null,
         };
 
+    /// <summary>Looks up a concept by its FHIR code, throwing if there is none.</summary>
     /// <param name="code">The FHIR code to look up.</param>
     /// <returns>The matching <see cref="Medikation.CodeSystems.MiiCsMedikationPznSalesStatusCode"/>.</returns>
     /// <exception cref="ArgumentException">If no constant has that code.</exception>
@@ -214,10 +220,12 @@ public static class MiiCsMedikationPznSalesStatusCodeExtensions
 )]
 public static class MiiCsMedikationWirkstofftypExtensions
 {
+    /// <summary>Gets the canonical URL of the CodeSystem this concept belongs to.</summary>
     /// <returns>The CodeSystem URL <c>https://www.medizininformatik-initiative.de/fhir/core/modul-medikation/CodeSystem/wirkstofftyp</c>.</returns>
     public static string Url(this Medikation.CodeSystems.MiiCsMedikationWirkstofftyp _) =>
         "https://www.medizininformatik-initiative.de/fhir/core/modul-medikation/CodeSystem/wirkstofftyp";
 
+    /// <summary>Gets the FHIR code of this concept.</summary>
     /// <returns>The FHIR code for this concept.</returns>
     public static string Code(this Medikation.CodeSystems.MiiCsMedikationWirkstofftyp value) =>
         value switch
@@ -228,6 +236,7 @@ public static class MiiCsMedikationWirkstofftypExtensions
             _ => throw new ArgumentOutOfRangeException(nameof(value), value, null),
         };
 
+    /// <summary>Gets the display label of this concept.</summary>
     /// <returns>The display label for this concept, or <c>null</c> if none.</returns>
     public static string? Display(this Medikation.CodeSystems.MiiCsMedikationWirkstofftyp value) =>
         value switch
@@ -238,10 +247,12 @@ public static class MiiCsMedikationWirkstofftypExtensions
             _ => throw new ArgumentOutOfRangeException(nameof(value), value, null),
         };
 
+    /// <summary>Creates a <see cref="Coding"/> with the system, code, and display of this concept.</summary>
     /// <returns>A new <see cref="Coding"/> for this concept.</returns>
     public static Coding Coding(this Medikation.CodeSystems.MiiCsMedikationWirkstofftyp value) =>
         new(value.Url(), value.Code(), value.Display());
 
+    /// <summary>Looks up a concept by its FHIR code.</summary>
     /// <param name="code">The FHIR code to look up.</param>
     /// <returns>The matching <see cref="Medikation.CodeSystems.MiiCsMedikationWirkstofftyp"/>, or <c>null</c> if none matches.</returns>
     public static Medikation.CodeSystems.MiiCsMedikationWirkstofftyp? FromValue(string code) =>
@@ -253,6 +264,7 @@ public static class MiiCsMedikationWirkstofftypExtensions
             _ => null,
         };
 
+    /// <summary>Looks up a concept by its FHIR code, throwing if there is none.</summary>
     /// <param name="code">The FHIR code to look up.</param>
     /// <returns>The matching <see cref="Medikation.CodeSystems.MiiCsMedikationWirkstofftyp"/>.</returns>
     /// <exception cref="ArgumentException">If no constant has that code.</exception>

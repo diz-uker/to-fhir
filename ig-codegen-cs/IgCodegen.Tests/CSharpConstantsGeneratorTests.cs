@@ -67,6 +67,25 @@ public class CSharpConstantsGeneratorTests
     }
 
     [Fact]
+    public void EveryDocCommentStartsWithASummary()
+    {
+        var model = ModelWithCodeSystem(
+            "MII_CS_ONKO_INTENTION",
+            "https://example.org/cs",
+            [new ConceptConstant("K", "K", "kurativ")]
+        );
+        var source = CSharpConstantsGenerator.Generate(model, "De.Example.Onkologie", "Onkologie");
+
+        var lines = source.ReplaceLineEndings("\n").Split('\n').Select(l => l.Trim()).ToList();
+        var docCommentStarts = lines
+            .Where((l, i) => l.StartsWith("///") && (i == 0 || !lines[i - 1].StartsWith("///")))
+            .ToList();
+
+        Assert.NotEmpty(docCommentStarts);
+        Assert.All(docCommentStarts, l => Assert.StartsWith("/// <summary>", l));
+    }
+
+    [Fact]
     public void GeneratesUrlAccessorInsideUrlsNestedClass()
     {
         var model = ModelWithCodeSystem("MII_CS_ONKO_INTENTION", "https://example.org/cs");

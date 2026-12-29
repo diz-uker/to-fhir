@@ -382,10 +382,12 @@ public static class Studie
 )]
 public static class AssociatedPartyRoleCsExtensions
 {
+    /// <summary>Gets the canonical URL of the CodeSystem this concept belongs to.</summary>
     /// <returns>The CodeSystem URL <c>http://example.org/fhir/CodeSystem/associated-party-role</c>.</returns>
     public static string Url(this Studie.CodeSystems.AssociatedPartyRoleCs _) =>
         "http://example.org/fhir/CodeSystem/associated-party-role";
 
+    /// <summary>Gets the FHIR code of this concept.</summary>
     /// <returns>The FHIR code for this concept.</returns>
     public static string Code(this Studie.CodeSystems.AssociatedPartyRoleCs value) =>
         value switch
@@ -401,6 +403,7 @@ public static class AssociatedPartyRoleCsExtensions
             _ => throw new ArgumentOutOfRangeException(nameof(value), value, null),
         };
 
+    /// <summary>Gets the display label of this concept.</summary>
     /// <returns>The display label for this concept, or <c>null</c> if none.</returns>
     public static string? Display(this Studie.CodeSystems.AssociatedPartyRoleCs value) =>
         value switch
@@ -416,10 +419,12 @@ public static class AssociatedPartyRoleCsExtensions
             _ => throw new ArgumentOutOfRangeException(nameof(value), value, null),
         };
 
+    /// <summary>Creates a <see cref="Coding"/> with the system, code, and display of this concept.</summary>
     /// <returns>A new <see cref="Coding"/> for this concept.</returns>
     public static Coding Coding(this Studie.CodeSystems.AssociatedPartyRoleCs value) =>
         new(value.Url(), value.Code(), value.Display());
 
+    /// <summary>Looks up a concept by its FHIR code.</summary>
     /// <param name="code">The FHIR code to look up.</param>
     /// <returns>The matching <see cref="Studie.CodeSystems.AssociatedPartyRoleCs"/>, or <c>null</c> if none matches.</returns>
     public static Studie.CodeSystems.AssociatedPartyRoleCs? FromValue(string code) =>
@@ -438,6 +443,7 @@ public static class AssociatedPartyRoleCsExtensions
             _ => null,
         };
 
+    /// <summary>Looks up a concept by its FHIR code, throwing if there is none.</summary>
     /// <param name="code">The FHIR code to look up.</param>
     /// <returns>The matching <see cref="Studie.CodeSystems.AssociatedPartyRoleCs"/>.</returns>
     /// <exception cref="ArgumentException">If no constant has that code.</exception>
@@ -452,10 +458,12 @@ public static class AssociatedPartyRoleCsExtensions
 )]
 public static class ResearchStudyCategoryCsExtensions
 {
+    /// <summary>Gets the canonical URL of the CodeSystem this concept belongs to.</summary>
     /// <returns>The CodeSystem URL <c>http://example.org/fhir/CodeSystem/research-study-category</c>.</returns>
     public static string Url(this Studie.CodeSystems.ResearchStudyCategoryCs _) =>
         "http://example.org/fhir/CodeSystem/research-study-category";
 
+    /// <summary>Gets the FHIR code of this concept.</summary>
     /// <returns>The FHIR code for this concept.</returns>
     public static string Code(this Studie.CodeSystems.ResearchStudyCategoryCs value) =>
         value switch
@@ -467,6 +475,7 @@ public static class ResearchStudyCategoryCsExtensions
             _ => throw new ArgumentOutOfRangeException(nameof(value), value, null),
         };
 
+    /// <summary>Gets the display label of this concept.</summary>
     /// <returns>The display label for this concept, or <c>null</c> if none.</returns>
     public static string? Display(this Studie.CodeSystems.ResearchStudyCategoryCs value) =>
         value switch
@@ -478,10 +487,12 @@ public static class ResearchStudyCategoryCsExtensions
             _ => throw new ArgumentOutOfRangeException(nameof(value), value, null),
         };
 
+    /// <summary>Creates a <see cref="Coding"/> with the system, code, and display of this concept.</summary>
     /// <returns>A new <see cref="Coding"/> for this concept.</returns>
     public static Coding Coding(this Studie.CodeSystems.ResearchStudyCategoryCs value) =>
         new(value.Url(), value.Code(), value.Display());
 
+    /// <summary>Looks up a concept by its FHIR code.</summary>
     /// <param name="code">The FHIR code to look up.</param>
     /// <returns>The matching <see cref="Studie.CodeSystems.ResearchStudyCategoryCs"/>, or <c>null</c> if none matches.</returns>
     public static Studie.CodeSystems.ResearchStudyCategoryCs? FromValue(string code) =>
@@ -494,6 +505,7 @@ public static class ResearchStudyCategoryCsExtensions
             _ => null,
         };
 
+    /// <summary>Looks up a concept by its FHIR code, throwing if there is none.</summary>
     /// <param name="code">The FHIR code to look up.</param>
     /// <returns>The matching <see cref="Studie.CodeSystems.ResearchStudyCategoryCs"/>.</returns>
     /// <exception cref="ArgumentException">If no constant has that code.</exception>

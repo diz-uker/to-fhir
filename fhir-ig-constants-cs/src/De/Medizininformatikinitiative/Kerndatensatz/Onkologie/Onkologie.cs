@@ -4646,12 +4646,14 @@ public static class Onkologie
 )]
 public static class MiiCsOnkoAllgemeinerLeistungszustandEcogExtensions
 {
+    /// <summary>Gets the canonical URL of the CodeSystem this concept belongs to.</summary>
     /// <returns>The CodeSystem URL <c>https://www.medizininformatik-initiative.de/fhir/ext/modul-onko/CodeSystem/mii-cs-onko-allgemeiner-leistungszustand-ecog</c>.</returns>
     public static string Url(
         this Onkologie.CodeSystems.MiiCsOnkoAllgemeinerLeistungszustandEcog _
     ) =>
         "https://www.medizininformatik-initiative.de/fhir/ext/modul-onko/CodeSystem/mii-cs-onko-allgemeiner-leistungszustand-ecog";
 
+    /// <summary>Gets the FHIR code of this concept.</summary>
     /// <returns>The FHIR code for this concept.</returns>
     public static string Code(
         this Onkologie.CodeSystems.MiiCsOnkoAllgemeinerLeistungszustandEcog value
@@ -4667,6 +4669,7 @@ public static class MiiCsOnkoAllgemeinerLeistungszustandEcogExtensions
             _ => throw new ArgumentOutOfRangeException(nameof(value), value, null),
         };
 
+    /// <summary>Gets the display label of this concept.</summary>
     /// <returns>The display label for this concept, or <c>null</c> if none.</returns>
     public static string? Display(
         this Onkologie.CodeSystems.MiiCsOnkoAllgemeinerLeistungszustandEcog value
@@ -4687,11 +4690,13 @@ public static class MiiCsOnkoAllgemeinerLeistungszustandEcogExtensions
             _ => throw new ArgumentOutOfRangeException(nameof(value), value, null),
         };
 
+    /// <summary>Creates a <see cref="Coding"/> with the system, code, and display of this concept.</summary>
     /// <returns>A new <see cref="Coding"/> for this concept.</returns>
     public static Coding Coding(
         this Onkologie.CodeSystems.MiiCsOnkoAllgemeinerLeistungszustandEcog value
     ) => new(value.Url(), value.Code(), value.Display());
 
+    /// <summary>Looks up a concept by its FHIR code.</summary>
     /// <param name="code">The FHIR code to look up.</param>
     /// <returns>The matching <see cref="Onkologie.CodeSystems.MiiCsOnkoAllgemeinerLeistungszustandEcog"/>, or <c>null</c> if none matches.</returns>
     public static Onkologie.CodeSystems.MiiCsOnkoAllgemeinerLeistungszustandEcog? FromValue(
@@ -4708,6 +4713,7 @@ public static class MiiCsOnkoAllgemeinerLeistungszustandEcogExtensions
             _ => null,
         };
 
+    /// <summary>Looks up a concept by its FHIR code, throwing if there is none.</summary>
     /// <param name="code">The FHIR code to look up.</param>
     /// <returns>The matching <see cref="Onkologie.CodeSystems.MiiCsOnkoAllgemeinerLeistungszustandEcog"/>.</returns>
     /// <exception cref="ArgumentException">If no constant has that code.</exception>
@@ -4723,12 +4729,14 @@ public static class MiiCsOnkoAllgemeinerLeistungszustandEcogExtensions
 )]
 public static class MiiCsOnkoAllgemeinerLeistungszustandKarnofskyExtensions
 {
+    /// <summary>Gets the canonical URL of the CodeSystem this concept belongs to.</summary>
     /// <returns>The CodeSystem URL <c>https://www.medizininformatik-initiative.de/fhir/ext/modul-onko/CodeSystem/mii-cs-onko-allgemeiner-leistungszustand-karnofsky</c>.</returns>
     public static string Url(
         this Onkologie.CodeSystems.MiiCsOnkoAllgemeinerLeistungszustandKarnofsky _
     ) =>
         "https://www.medizininformatik-initiative.de/fhir/ext/modul-onko/CodeSystem/mii-cs-onko-allgemeiner-leistungszustand-karnofsky";
 
+    /// <summary>Gets the FHIR code of this concept.</summary>
     /// <returns>The FHIR code for this concept.</returns>
     public static string Code(
         this Onkologie.CodeSystems.MiiCsOnkoAllgemeinerLeistungszustandKarnofsky value
@@ -4749,6 +4757,7 @@ public static class MiiCsOnkoAllgemeinerLeistungszustandKarnofskyExtensions
             _ => throw new ArgumentOutOfRangeException(nameof(value), value, null),
         };
 
+    /// <summary>Gets the display label of this concept.</summary>
     /// <returns>The display label for this concept, or <c>null</c> if none.</returns>
     public static string? Display(
         this Onkologie.CodeSystems.MiiCsOnkoAllgemeinerLeistungszustandKarnofsky value
@@ -4769,11 +4778,13 @@ public static class MiiCsOnkoAllgemeinerLeistungszustandKarnofskyExtensions
             _ => throw new ArgumentOutOfRangeException(nameof(value), value, null),
         };
 
+    /// <summary>Creates a <see cref="Coding"/> with the system, code, and display of this concept.</summary>
     /// <returns>A new <see cref="Coding"/> for this concept.</returns>
     public static Coding Coding(
         this Onkologie.CodeSystems.MiiCsOnkoAllgemeinerLeistungszustandKarnofsky value
     ) => new(value.Url(), value.Code(), value.Display());
 
+    /// <summary>Looks up a concept by its FHIR code.</summary>
     /// <param name="code">The FHIR code to look up.</param>
     /// <returns>The matching <see cref="Onkologie.CodeSystems.MiiCsOnkoAllgemeinerLeistungszustandKarnofsky"/>, or <c>null</c> if none matches.</returns>
     public static Onkologie.CodeSystems.MiiCsOnkoAllgemeinerLeistungszustandKarnofsky? FromValue(
@@ -4795,6 +4806,7 @@ public static class MiiCsOnkoAllgemeinerLeistungszustandKarnofskyExtensions
             _ => null,
         };
 
+    /// <summary>Looks up a concept by its FHIR code, throwing if there is none.</summary>
     /// <param name="code">The FHIR code to look up.</param>
     /// <returns>The matching <see cref="Onkologie.CodeSystems.MiiCsOnkoAllgemeinerLeistungszustandKarnofsky"/>.</returns>
     /// <exception cref="ArgumentException">If no constant has that code.</exception>
@@ -4810,10 +4822,12 @@ public static class MiiCsOnkoAllgemeinerLeistungszustandKarnofskyExtensions
 )]
 public static class MiiCsOnkoAsaObdsExtensions
 {
+    /// <summary>Gets the canonical URL of the CodeSystem this concept belongs to.</summary>
     /// <returns>The CodeSystem URL <c>https://www.medizininformatik-initiative.de/fhir/ext/modul-onko/CodeSystem/mii-cs-onko-asa-obds</c>.</returns>
     public static string Url(this Onkologie.CodeSystems.MiiCsOnkoAsaObds _) =>
         "https://www.medizininformatik-initiative.de/fhir/ext/modul-onko/CodeSystem/mii-cs-onko-asa-obds";
 
+    /// <summary>Gets the FHIR code of this concept.</summary>
     /// <returns>The FHIR code for this concept.</returns>
     public static string Code(this Onkologie.CodeSystems.MiiCsOnkoAsaObds value) =>
         value switch
@@ -4828,6 +4842,7 @@ public static class MiiCsOnkoAsaObdsExtensions
             _ => throw new ArgumentOutOfRangeException(nameof(value), value, null),
         };
 
+    /// <summary>Gets the display label of this concept.</summary>
     /// <returns>The display label for this concept, or <c>null</c> if none.</returns>
     public static string? Display(this Onkologie.CodeSystems.MiiCsOnkoAsaObds value) =>
         value switch
@@ -4842,10 +4857,12 @@ public static class MiiCsOnkoAsaObdsExtensions
             _ => throw new ArgumentOutOfRangeException(nameof(value), value, null),
         };
 
+    /// <summary>Creates a <see cref="Coding"/> with the system, code, and display of this concept.</summary>
     /// <returns>A new <see cref="Coding"/> for this concept.</returns>
     public static Coding Coding(this Onkologie.CodeSystems.MiiCsOnkoAsaObds value) =>
         new(value.Url(), value.Code(), value.Display());
 
+    /// <summary>Looks up a concept by its FHIR code.</summary>
     /// <param name="code">The FHIR code to look up.</param>
     /// <returns>The matching <see cref="Onkologie.CodeSystems.MiiCsOnkoAsaObds"/>, or <c>null</c> if none matches.</returns>
     public static Onkologie.CodeSystems.MiiCsOnkoAsaObds? FromValue(string code) =>
@@ -4861,6 +4878,7 @@ public static class MiiCsOnkoAsaObdsExtensions
             _ => null,
         };
 
+    /// <summary>Looks up a concept by its FHIR code, throwing if there is none.</summary>
     /// <param name="code">The FHIR code to look up.</param>
     /// <returns>The matching <see cref="Onkologie.CodeSystems.MiiCsOnkoAsaObds"/>.</returns>
     /// <exception cref="ArgumentException">If no constant has that code.</exception>
@@ -4875,10 +4893,12 @@ public static class MiiCsOnkoAsaObdsExtensions
 )]
 public static class MiiCsOnkoFernmetastasenExtensions
 {
+    /// <summary>Gets the canonical URL of the CodeSystem this concept belongs to.</summary>
     /// <returns>The CodeSystem URL <c>https://www.medizininformatik-initiative.de/fhir/ext/modul-onko/CodeSystem/mii-cs-onko-fernmetastasen</c>.</returns>
     public static string Url(this Onkologie.CodeSystems.MiiCsOnkoFernmetastasen _) =>
         "https://www.medizininformatik-initiative.de/fhir/ext/modul-onko/CodeSystem/mii-cs-onko-fernmetastasen";
 
+    /// <summary>Gets the FHIR code of this concept.</summary>
     /// <returns>The FHIR code for this concept.</returns>
     public static string Code(this Onkologie.CodeSystems.MiiCsOnkoFernmetastasen value) =>
         value switch
@@ -4898,6 +4918,7 @@ public static class MiiCsOnkoFernmetastasenExtensions
             _ => throw new ArgumentOutOfRangeException(nameof(value), value, null),
         };
 
+    /// <summary>Gets the display label of this concept.</summary>
     /// <returns>The display label for this concept, or <c>null</c> if none.</returns>
     public static string? Display(this Onkologie.CodeSystems.MiiCsOnkoFernmetastasen value) =>
         value switch
@@ -4917,10 +4938,12 @@ public static class MiiCsOnkoFernmetastasenExtensions
             _ => throw new ArgumentOutOfRangeException(nameof(value), value, null),
         };
 
+    /// <summary>Creates a <see cref="Coding"/> with the system, code, and display of this concept.</summary>
     /// <returns>A new <see cref="Coding"/> for this concept.</returns>
     public static Coding Coding(this Onkologie.CodeSystems.MiiCsOnkoFernmetastasen value) =>
         new(value.Url(), value.Code(), value.Display());
 
+    /// <summary>Looks up a concept by its FHIR code.</summary>
     /// <param name="code">The FHIR code to look up.</param>
     /// <returns>The matching <see cref="Onkologie.CodeSystems.MiiCsOnkoFernmetastasen"/>, or <c>null</c> if none matches.</returns>
     public static Onkologie.CodeSystems.MiiCsOnkoFernmetastasen? FromValue(string code) =>
@@ -4941,6 +4964,7 @@ public static class MiiCsOnkoFernmetastasenExtensions
             _ => null,
         };
 
+    /// <summary>Looks up a concept by its FHIR code, throwing if there is none.</summary>
     /// <param name="code">The FHIR code to look up.</param>
     /// <returns>The matching <see cref="Onkologie.CodeSystems.MiiCsOnkoFernmetastasen"/>.</returns>
     /// <exception cref="ArgumentException">If no constant has that code.</exception>
@@ -4955,10 +4979,12 @@ public static class MiiCsOnkoFernmetastasenExtensions
 )]
 public static class MiiCsOnkoGenetischeVarianteAuspraegungExtensions
 {
+    /// <summary>Gets the canonical URL of the CodeSystem this concept belongs to.</summary>
     /// <returns>The CodeSystem URL <c>https://www.medizininformatik-initiative.de/fhir/ext/modul-onko/CodeSystem/mii-cs-onko-genetische-variante-auspraegung</c>.</returns>
     public static string Url(this Onkologie.CodeSystems.MiiCsOnkoGenetischeVarianteAuspraegung _) =>
         "https://www.medizininformatik-initiative.de/fhir/ext/modul-onko/CodeSystem/mii-cs-onko-genetische-variante-auspraegung";
 
+    /// <summary>Gets the FHIR code of this concept.</summary>
     /// <returns>The FHIR code for this concept.</returns>
     public static string Code(
         this Onkologie.CodeSystems.MiiCsOnkoGenetischeVarianteAuspraegung value
@@ -4974,6 +5000,7 @@ public static class MiiCsOnkoGenetischeVarianteAuspraegungExtensions
             _ => throw new ArgumentOutOfRangeException(nameof(value), value, null),
         };
 
+    /// <summary>Gets the display label of this concept.</summary>
     /// <returns>The display label for this concept, or <c>null</c> if none.</returns>
     public static string? Display(
         this Onkologie.CodeSystems.MiiCsOnkoGenetischeVarianteAuspraegung value
@@ -4990,11 +5017,13 @@ public static class MiiCsOnkoGenetischeVarianteAuspraegungExtensions
             _ => throw new ArgumentOutOfRangeException(nameof(value), value, null),
         };
 
+    /// <summary>Creates a <see cref="Coding"/> with the system, code, and display of this concept.</summary>
     /// <returns>A new <see cref="Coding"/> for this concept.</returns>
     public static Coding Coding(
         this Onkologie.CodeSystems.MiiCsOnkoGenetischeVarianteAuspraegung value
     ) => new(value.Url(), value.Code(), value.Display());
 
+    /// <summary>Looks up a concept by its FHIR code.</summary>
     /// <param name="code">The FHIR code to look up.</param>
     /// <returns>The matching <see cref="Onkologie.CodeSystems.MiiCsOnkoGenetischeVarianteAuspraegung"/>, or <c>null</c> if none matches.</returns>
     public static Onkologie.CodeSystems.MiiCsOnkoGenetischeVarianteAuspraegung? FromValue(
@@ -5011,6 +5040,7 @@ public static class MiiCsOnkoGenetischeVarianteAuspraegungExtensions
             _ => null,
         };
 
+    /// <summary>Looks up a concept by its FHIR code, throwing if there is none.</summary>
     /// <param name="code">The FHIR code to look up.</param>
     /// <returns>The matching <see cref="Onkologie.CodeSystems.MiiCsOnkoGenetischeVarianteAuspraegung"/>.</returns>
     /// <exception cref="ArgumentException">If no constant has that code.</exception>
@@ -5026,10 +5056,12 @@ public static class MiiCsOnkoGenetischeVarianteAuspraegungExtensions
 )]
 public static class MiiCsOnkoGradingExtensions
 {
+    /// <summary>Gets the canonical URL of the CodeSystem this concept belongs to.</summary>
     /// <returns>The CodeSystem URL <c>https://www.medizininformatik-initiative.de/fhir/ext/modul-onko/CodeSystem/mii-cs-onko-grading</c>.</returns>
     public static string Url(this Onkologie.CodeSystems.MiiCsOnkoGrading _) =>
         "https://www.medizininformatik-initiative.de/fhir/ext/modul-onko/CodeSystem/mii-cs-onko-grading";
 
+    /// <summary>Gets the FHIR code of this concept.</summary>
     /// <returns>The FHIR code for this concept.</returns>
     public static string Code(this Onkologie.CodeSystems.MiiCsOnkoGrading value) =>
         value switch
@@ -5050,6 +5082,7 @@ public static class MiiCsOnkoGradingExtensions
             _ => throw new ArgumentOutOfRangeException(nameof(value), value, null),
         };
 
+    /// <summary>Gets the display label of this concept.</summary>
     /// <returns>The display label for this concept, or <c>null</c> if none.</returns>
     public static string? Display(this Onkologie.CodeSystems.MiiCsOnkoGrading value) =>
         value switch
@@ -5071,10 +5104,12 @@ public static class MiiCsOnkoGradingExtensions
             _ => throw new ArgumentOutOfRangeException(nameof(value), value, null),
         };
 
+    /// <summary>Creates a <see cref="Coding"/> with the system, code, and display of this concept.</summary>
     /// <returns>A new <see cref="Coding"/> for this concept.</returns>
     public static Coding Coding(this Onkologie.CodeSystems.MiiCsOnkoGrading value) =>
         new(value.Url(), value.Code(), value.Display());
 
+    /// <summary>Looks up a concept by its FHIR code.</summary>
     /// <param name="code">The FHIR code to look up.</param>
     /// <returns>The matching <see cref="Onkologie.CodeSystems.MiiCsOnkoGrading"/>, or <c>null</c> if none matches.</returns>
     public static Onkologie.CodeSystems.MiiCsOnkoGrading? FromValue(string code) =>
@@ -5096,6 +5131,7 @@ public static class MiiCsOnkoGradingExtensions
             _ => null,
         };
 
+    /// <summary>Looks up a concept by its FHIR code, throwing if there is none.</summary>
     /// <param name="code">The FHIR code to look up.</param>
     /// <returns>The matching <see cref="Onkologie.CodeSystems.MiiCsOnkoGrading"/>.</returns>
     /// <exception cref="ArgumentException">If no constant has that code.</exception>
@@ -5110,10 +5146,12 @@ public static class MiiCsOnkoGradingExtensions
 )]
 public static class MiiCsOnkoIntentionExtensions
 {
+    /// <summary>Gets the canonical URL of the CodeSystem this concept belongs to.</summary>
     /// <returns>The CodeSystem URL <c>https://www.medizininformatik-initiative.de/fhir/ext/modul-onko/CodeSystem/mii-cs-onko-intention</c>.</returns>
     public static string Url(this Onkologie.CodeSystems.MiiCsOnkoIntention _) =>
         "https://www.medizininformatik-initiative.de/fhir/ext/modul-onko/CodeSystem/mii-cs-onko-intention";
 
+    /// <summary>Gets the FHIR code of this concept.</summary>
     /// <returns>The FHIR code for this concept.</returns>
     public static string Code(this Onkologie.CodeSystems.MiiCsOnkoIntention value) =>
         value switch
@@ -5128,6 +5166,7 @@ public static class MiiCsOnkoIntentionExtensions
             _ => throw new ArgumentOutOfRangeException(nameof(value), value, null),
         };
 
+    /// <summary>Gets the display label of this concept.</summary>
     /// <returns>The display label for this concept, or <c>null</c> if none.</returns>
     public static string? Display(this Onkologie.CodeSystems.MiiCsOnkoIntention value) =>
         value switch
@@ -5142,10 +5181,12 @@ public static class MiiCsOnkoIntentionExtensions
             _ => throw new ArgumentOutOfRangeException(nameof(value), value, null),
         };
 
+    /// <summary>Creates a <see cref="Coding"/> with the system, code, and display of this concept.</summary>
     /// <returns>A new <see cref="Coding"/> for this concept.</returns>
     public static Coding Coding(this Onkologie.CodeSystems.MiiCsOnkoIntention value) =>
         new(value.Url(), value.Code(), value.Display());
 
+    /// <summary>Looks up a concept by its FHIR code.</summary>
     /// <param name="code">The FHIR code to look up.</param>
     /// <returns>The matching <see cref="Onkologie.CodeSystems.MiiCsOnkoIntention"/>, or <c>null</c> if none matches.</returns>
     public static Onkologie.CodeSystems.MiiCsOnkoIntention? FromValue(string code) =>
@@ -5161,6 +5202,7 @@ public static class MiiCsOnkoIntentionExtensions
             _ => null,
         };
 
+    /// <summary>Looks up a concept by its FHIR code, throwing if there is none.</summary>
     /// <param name="code">The FHIR code to look up.</param>
     /// <returns>The matching <see cref="Onkologie.CodeSystems.MiiCsOnkoIntention"/>.</returns>
     /// <exception cref="ArgumentException">If no constant has that code.</exception>
@@ -5175,10 +5217,12 @@ public static class MiiCsOnkoIntentionExtensions
 )]
 public static class MiiCsOnkoKrkAnastomoseninsuffizienzExtensions
 {
+    /// <summary>Gets the canonical URL of the CodeSystem this concept belongs to.</summary>
     /// <returns>The CodeSystem URL <c>https://www.medizininformatik-initiative.de/fhir/ext/modul-onko/CodeSystem/mii-cs-onko-krk-anastomoseninsuffizienz</c>.</returns>
     public static string Url(this Onkologie.CodeSystems.MiiCsOnkoKrkAnastomoseninsuffizienz _) =>
         "https://www.medizininformatik-initiative.de/fhir/ext/modul-onko/CodeSystem/mii-cs-onko-krk-anastomoseninsuffizienz";
 
+    /// <summary>Gets the FHIR code of this concept.</summary>
     /// <returns>The FHIR code for this concept.</returns>
     public static string Code(
         this Onkologie.CodeSystems.MiiCsOnkoKrkAnastomoseninsuffizienz value
@@ -5192,6 +5236,7 @@ public static class MiiCsOnkoKrkAnastomoseninsuffizienzExtensions
             _ => throw new ArgumentOutOfRangeException(nameof(value), value, null),
         };
 
+    /// <summary>Gets the display label of this concept.</summary>
     /// <returns>The display label for this concept, or <c>null</c> if none.</returns>
     public static string? Display(
         this Onkologie.CodeSystems.MiiCsOnkoKrkAnastomoseninsuffizienz value
@@ -5208,11 +5253,13 @@ public static class MiiCsOnkoKrkAnastomoseninsuffizienzExtensions
             _ => throw new ArgumentOutOfRangeException(nameof(value), value, null),
         };
 
+    /// <summary>Creates a <see cref="Coding"/> with the system, code, and display of this concept.</summary>
     /// <returns>A new <see cref="Coding"/> for this concept.</returns>
     public static Coding Coding(
         this Onkologie.CodeSystems.MiiCsOnkoKrkAnastomoseninsuffizienz value
     ) => new(value.Url(), value.Code(), value.Display());
 
+    /// <summary>Looks up a concept by its FHIR code.</summary>
     /// <param name="code">The FHIR code to look up.</param>
     /// <returns>The matching <see cref="Onkologie.CodeSystems.MiiCsOnkoKrkAnastomoseninsuffizienz"/>, or <c>null</c> if none matches.</returns>
     public static Onkologie.CodeSystems.MiiCsOnkoKrkAnastomoseninsuffizienz? FromValue(
@@ -5227,6 +5274,7 @@ public static class MiiCsOnkoKrkAnastomoseninsuffizienzExtensions
             _ => null,
         };
 
+    /// <summary>Looks up a concept by its FHIR code, throwing if there is none.</summary>
     /// <param name="code">The FHIR code to look up.</param>
     /// <returns>The matching <see cref="Onkologie.CodeSystems.MiiCsOnkoKrkAnastomoseninsuffizienz"/>.</returns>
     /// <exception cref="ArgumentException">If no constant has that code.</exception>
@@ -5242,10 +5290,12 @@ public static class MiiCsOnkoKrkAnastomoseninsuffizienzExtensions
 )]
 public static class MiiCsOnkoKrkMrtMesorektaleFaszieStatusExtensions
 {
+    /// <summary>Gets the canonical URL of the CodeSystem this concept belongs to.</summary>
     /// <returns>The CodeSystem URL <c>https://www.medizininformatik-initiative.de/fhir/ext/modul-onko/CodeSystem/mii-cs-onko-krk-mrt-mesorektale-faszie-status</c>.</returns>
     public static string Url(this Onkologie.CodeSystems.MiiCsOnkoKrkMrtMesorektaleFaszieStatus _) =>
         "https://www.medizininformatik-initiative.de/fhir/ext/modul-onko/CodeSystem/mii-cs-onko-krk-mrt-mesorektale-faszie-status";
 
+    /// <summary>Gets the FHIR code of this concept.</summary>
     /// <returns>The FHIR code for this concept.</returns>
     public static string Code(
         this Onkologie.CodeSystems.MiiCsOnkoKrkMrtMesorektaleFaszieStatus value
@@ -5258,6 +5308,7 @@ public static class MiiCsOnkoKrkMrtMesorektaleFaszieStatusExtensions
             _ => throw new ArgumentOutOfRangeException(nameof(value), value, null),
         };
 
+    /// <summary>Gets the display label of this concept.</summary>
     /// <returns>The display label for this concept, or <c>null</c> if none.</returns>
     public static string? Display(
         this Onkologie.CodeSystems.MiiCsOnkoKrkMrtMesorektaleFaszieStatus value
@@ -5272,11 +5323,13 @@ public static class MiiCsOnkoKrkMrtMesorektaleFaszieStatusExtensions
             _ => throw new ArgumentOutOfRangeException(nameof(value), value, null),
         };
 
+    /// <summary>Creates a <see cref="Coding"/> with the system, code, and display of this concept.</summary>
     /// <returns>A new <see cref="Coding"/> for this concept.</returns>
     public static Coding Coding(
         this Onkologie.CodeSystems.MiiCsOnkoKrkMrtMesorektaleFaszieStatus value
     ) => new(value.Url(), value.Code(), value.Display());
 
+    /// <summary>Looks up a concept by its FHIR code.</summary>
     /// <param name="code">The FHIR code to look up.</param>
     /// <returns>The matching <see cref="Onkologie.CodeSystems.MiiCsOnkoKrkMrtMesorektaleFaszieStatus"/>, or <c>null</c> if none matches.</returns>
     public static Onkologie.CodeSystems.MiiCsOnkoKrkMrtMesorektaleFaszieStatus? FromValue(
@@ -5290,6 +5343,7 @@ public static class MiiCsOnkoKrkMrtMesorektaleFaszieStatusExtensions
             _ => null,
         };
 
+    /// <summary>Looks up a concept by its FHIR code, throwing if there is none.</summary>
     /// <param name="code">The FHIR code to look up.</param>
     /// <returns>The matching <see cref="Onkologie.CodeSystems.MiiCsOnkoKrkMrtMesorektaleFaszieStatus"/>.</returns>
     /// <exception cref="ArgumentException">If no constant has that code.</exception>
@@ -5305,10 +5359,12 @@ public static class MiiCsOnkoKrkMrtMesorektaleFaszieStatusExtensions
 )]
 public static class MiiCsOnkoKrkStomaAnzeichnungExtensions
 {
+    /// <summary>Gets the canonical URL of the CodeSystem this concept belongs to.</summary>
     /// <returns>The CodeSystem URL <c>https://www.medizininformatik-initiative.de/fhir/ext/modul-onko/CodeSystem/mii-cs-onko-krk-stoma-anzeichnung</c>.</returns>
     public static string Url(this Onkologie.CodeSystems.MiiCsOnkoKrkStomaAnzeichnung _) =>
         "https://www.medizininformatik-initiative.de/fhir/ext/modul-onko/CodeSystem/mii-cs-onko-krk-stoma-anzeichnung";
 
+    /// <summary>Gets the FHIR code of this concept.</summary>
     /// <returns>The FHIR code for this concept.</returns>
     public static string Code(this Onkologie.CodeSystems.MiiCsOnkoKrkStomaAnzeichnung value) =>
         value switch
@@ -5321,6 +5377,7 @@ public static class MiiCsOnkoKrkStomaAnzeichnungExtensions
             _ => throw new ArgumentOutOfRangeException(nameof(value), value, null),
         };
 
+    /// <summary>Gets the display label of this concept.</summary>
     /// <returns>The display label for this concept, or <c>null</c> if none.</returns>
     public static string? Display(this Onkologie.CodeSystems.MiiCsOnkoKrkStomaAnzeichnung value) =>
         value switch
@@ -5335,10 +5392,12 @@ public static class MiiCsOnkoKrkStomaAnzeichnungExtensions
             _ => throw new ArgumentOutOfRangeException(nameof(value), value, null),
         };
 
+    /// <summary>Creates a <see cref="Coding"/> with the system, code, and display of this concept.</summary>
     /// <returns>A new <see cref="Coding"/> for this concept.</returns>
     public static Coding Coding(this Onkologie.CodeSystems.MiiCsOnkoKrkStomaAnzeichnung value) =>
         new(value.Url(), value.Code(), value.Display());
 
+    /// <summary>Looks up a concept by its FHIR code.</summary>
     /// <param name="code">The FHIR code to look up.</param>
     /// <returns>The matching <see cref="Onkologie.CodeSystems.MiiCsOnkoKrkStomaAnzeichnung"/>, or <c>null</c> if none matches.</returns>
     public static Onkologie.CodeSystems.MiiCsOnkoKrkStomaAnzeichnung? FromValue(string code) =>
@@ -5352,6 +5411,7 @@ public static class MiiCsOnkoKrkStomaAnzeichnungExtensions
             _ => null,
         };
 
+    /// <summary>Looks up a concept by its FHIR code, throwing if there is none.</summary>
     /// <param name="code">The FHIR code to look up.</param>
     /// <returns>The matching <see cref="Onkologie.CodeSystems.MiiCsOnkoKrkStomaAnzeichnung"/>.</returns>
     /// <exception cref="ArgumentException">If no constant has that code.</exception>
@@ -5367,10 +5427,12 @@ public static class MiiCsOnkoKrkStomaAnzeichnungExtensions
 )]
 public static class MiiCsOnkoKrkTmeQualitaetExtensions
 {
+    /// <summary>Gets the canonical URL of the CodeSystem this concept belongs to.</summary>
     /// <returns>The CodeSystem URL <c>https://www.medizininformatik-initiative.de/fhir/ext/modul-onko/CodeSystem/mii-cs-onko-krk-tme-qualitaet</c>.</returns>
     public static string Url(this Onkologie.CodeSystems.MiiCsOnkoKrkTmeQualitaet _) =>
         "https://www.medizininformatik-initiative.de/fhir/ext/modul-onko/CodeSystem/mii-cs-onko-krk-tme-qualitaet";
 
+    /// <summary>Gets the FHIR code of this concept.</summary>
     /// <returns>The FHIR code for this concept.</returns>
     public static string Code(this Onkologie.CodeSystems.MiiCsOnkoKrkTmeQualitaet value) =>
         value switch
@@ -5381,6 +5443,7 @@ public static class MiiCsOnkoKrkTmeQualitaetExtensions
             _ => throw new ArgumentOutOfRangeException(nameof(value), value, null),
         };
 
+    /// <summary>Gets the display label of this concept.</summary>
     /// <returns>The display label for this concept, or <c>null</c> if none.</returns>
     public static string? Display(this Onkologie.CodeSystems.MiiCsOnkoKrkTmeQualitaet value) =>
         value switch
@@ -5391,10 +5454,12 @@ public static class MiiCsOnkoKrkTmeQualitaetExtensions
             _ => throw new ArgumentOutOfRangeException(nameof(value), value, null),
         };
 
+    /// <summary>Creates a <see cref="Coding"/> with the system, code, and display of this concept.</summary>
     /// <returns>A new <see cref="Coding"/> for this concept.</returns>
     public static Coding Coding(this Onkologie.CodeSystems.MiiCsOnkoKrkTmeQualitaet value) =>
         new(value.Url(), value.Code(), value.Display());
 
+    /// <summary>Looks up a concept by its FHIR code.</summary>
     /// <param name="code">The FHIR code to look up.</param>
     /// <returns>The matching <see cref="Onkologie.CodeSystems.MiiCsOnkoKrkTmeQualitaet"/>, or <c>null</c> if none matches.</returns>
     public static Onkologie.CodeSystems.MiiCsOnkoKrkTmeQualitaet? FromValue(string code) =>
@@ -5406,6 +5471,7 @@ public static class MiiCsOnkoKrkTmeQualitaetExtensions
             _ => null,
         };
 
+    /// <summary>Looks up a concept by its FHIR code, throwing if there is none.</summary>
     /// <param name="code">The FHIR code to look up.</param>
     /// <returns>The matching <see cref="Onkologie.CodeSystems.MiiCsOnkoKrkTmeQualitaet"/>.</returns>
     /// <exception cref="ArgumentException">If no constant has that code.</exception>
@@ -5420,10 +5486,12 @@ public static class MiiCsOnkoKrkTmeQualitaetExtensions
 )]
 public static class MiiCsOnkoMammaHer2NeuStatusLeitlinieExtensions
 {
+    /// <summary>Gets the canonical URL of the CodeSystem this concept belongs to.</summary>
     /// <returns>The CodeSystem URL <c>https://www.medizininformatik-initiative.de/fhir/ext/modul-onko/CodeSystem/mii-cs-onko-mamma-her2neu-status-leitlinie</c>.</returns>
     public static string Url(this Onkologie.CodeSystems.MiiCsOnkoMammaHer2NeuStatusLeitlinie _) =>
         "https://www.medizininformatik-initiative.de/fhir/ext/modul-onko/CodeSystem/mii-cs-onko-mamma-her2neu-status-leitlinie";
 
+    /// <summary>Gets the FHIR code of this concept.</summary>
     /// <returns>The FHIR code for this concept.</returns>
     public static string Code(
         this Onkologie.CodeSystems.MiiCsOnkoMammaHer2NeuStatusLeitlinie value
@@ -5438,6 +5506,7 @@ public static class MiiCsOnkoMammaHer2NeuStatusLeitlinieExtensions
             _ => throw new ArgumentOutOfRangeException(nameof(value), value, null),
         };
 
+    /// <summary>Gets the display label of this concept.</summary>
     /// <returns>The display label for this concept, or <c>null</c> if none.</returns>
     public static string? Display(
         this Onkologie.CodeSystems.MiiCsOnkoMammaHer2NeuStatusLeitlinie value
@@ -5452,11 +5521,13 @@ public static class MiiCsOnkoMammaHer2NeuStatusLeitlinieExtensions
             _ => throw new ArgumentOutOfRangeException(nameof(value), value, null),
         };
 
+    /// <summary>Creates a <see cref="Coding"/> with the system, code, and display of this concept.</summary>
     /// <returns>A new <see cref="Coding"/> for this concept.</returns>
     public static Coding Coding(
         this Onkologie.CodeSystems.MiiCsOnkoMammaHer2NeuStatusLeitlinie value
     ) => new(value.Url(), value.Code(), value.Display());
 
+    /// <summary>Looks up a concept by its FHIR code.</summary>
     /// <param name="code">The FHIR code to look up.</param>
     /// <returns>The matching <see cref="Onkologie.CodeSystems.MiiCsOnkoMammaHer2NeuStatusLeitlinie"/>, or <c>null</c> if none matches.</returns>
     public static Onkologie.CodeSystems.MiiCsOnkoMammaHer2NeuStatusLeitlinie? FromValue(
@@ -5472,6 +5543,7 @@ public static class MiiCsOnkoMammaHer2NeuStatusLeitlinieExtensions
             _ => null,
         };
 
+    /// <summary>Looks up a concept by its FHIR code, throwing if there is none.</summary>
     /// <param name="code">The FHIR code to look up.</param>
     /// <returns>The matching <see cref="Onkologie.CodeSystems.MiiCsOnkoMammaHer2NeuStatusLeitlinie"/>.</returns>
     /// <exception cref="ArgumentException">If no constant has that code.</exception>
@@ -5487,10 +5559,12 @@ public static class MiiCsOnkoMammaHer2NeuStatusLeitlinieExtensions
 )]
 public static class MiiCsOnkoMammaHer2NeuStatusObdsExtensions
 {
+    /// <summary>Gets the canonical URL of the CodeSystem this concept belongs to.</summary>
     /// <returns>The CodeSystem URL <c>https://www.medizininformatik-initiative.de/fhir/ext/modul-onko/CodeSystem/mii-cs-onko-mamma-her2neu-status-obds</c>.</returns>
     public static string Url(this Onkologie.CodeSystems.MiiCsOnkoMammaHer2NeuStatusObds _) =>
         "https://www.medizininformatik-initiative.de/fhir/ext/modul-onko/CodeSystem/mii-cs-onko-mamma-her2neu-status-obds";
 
+    /// <summary>Gets the FHIR code of this concept.</summary>
     /// <returns>The FHIR code for this concept.</returns>
     public static string Code(this Onkologie.CodeSystems.MiiCsOnkoMammaHer2NeuStatusObds value) =>
         value switch
@@ -5501,6 +5575,7 @@ public static class MiiCsOnkoMammaHer2NeuStatusObdsExtensions
             _ => throw new ArgumentOutOfRangeException(nameof(value), value, null),
         };
 
+    /// <summary>Gets the display label of this concept.</summary>
     /// <returns>The display label for this concept, or <c>null</c> if none.</returns>
     public static string? Display(
         this Onkologie.CodeSystems.MiiCsOnkoMammaHer2NeuStatusObds value
@@ -5513,10 +5588,12 @@ public static class MiiCsOnkoMammaHer2NeuStatusObdsExtensions
             _ => throw new ArgumentOutOfRangeException(nameof(value), value, null),
         };
 
+    /// <summary>Creates a <see cref="Coding"/> with the system, code, and display of this concept.</summary>
     /// <returns>A new <see cref="Coding"/> for this concept.</returns>
     public static Coding Coding(this Onkologie.CodeSystems.MiiCsOnkoMammaHer2NeuStatusObds value) =>
         new(value.Url(), value.Code(), value.Display());
 
+    /// <summary>Looks up a concept by its FHIR code.</summary>
     /// <param name="code">The FHIR code to look up.</param>
     /// <returns>The matching <see cref="Onkologie.CodeSystems.MiiCsOnkoMammaHer2NeuStatusObds"/>, or <c>null</c> if none matches.</returns>
     public static Onkologie.CodeSystems.MiiCsOnkoMammaHer2NeuStatusObds? FromValue(string code) =>
@@ -5528,6 +5605,7 @@ public static class MiiCsOnkoMammaHer2NeuStatusObdsExtensions
             _ => null,
         };
 
+    /// <summary>Looks up a concept by its FHIR code, throwing if there is none.</summary>
     /// <param name="code">The FHIR code to look up.</param>
     /// <returns>The matching <see cref="Onkologie.CodeSystems.MiiCsOnkoMammaHer2NeuStatusObds"/>.</returns>
     /// <exception cref="ArgumentException">If no constant has that code.</exception>
@@ -5543,10 +5621,12 @@ public static class MiiCsOnkoMammaHer2NeuStatusObdsExtensions
 )]
 public static class MiiCsOnkoMammaRezeptorstatusLeitlinieExtensions
 {
+    /// <summary>Gets the canonical URL of the CodeSystem this concept belongs to.</summary>
     /// <returns>The CodeSystem URL <c>https://www.medizininformatik-initiative.de/fhir/ext/modul-onko/CodeSystem/mii-cs-onko-mamma-rezeptorstatus-leitlinie</c>.</returns>
     public static string Url(this Onkologie.CodeSystems.MiiCsOnkoMammaRezeptorstatusLeitlinie _) =>
         "https://www.medizininformatik-initiative.de/fhir/ext/modul-onko/CodeSystem/mii-cs-onko-mamma-rezeptorstatus-leitlinie";
 
+    /// <summary>Gets the FHIR code of this concept.</summary>
     /// <returns>The FHIR code for this concept.</returns>
     public static string Code(
         this Onkologie.CodeSystems.MiiCsOnkoMammaRezeptorstatusLeitlinie value
@@ -5560,6 +5640,7 @@ public static class MiiCsOnkoMammaRezeptorstatusLeitlinieExtensions
             _ => throw new ArgumentOutOfRangeException(nameof(value), value, null),
         };
 
+    /// <summary>Gets the display label of this concept.</summary>
     /// <returns>The display label for this concept, or <c>null</c> if none.</returns>
     public static string? Display(
         this Onkologie.CodeSystems.MiiCsOnkoMammaRezeptorstatusLeitlinie value
@@ -5573,11 +5654,13 @@ public static class MiiCsOnkoMammaRezeptorstatusLeitlinieExtensions
             _ => throw new ArgumentOutOfRangeException(nameof(value), value, null),
         };
 
+    /// <summary>Creates a <see cref="Coding"/> with the system, code, and display of this concept.</summary>
     /// <returns>A new <see cref="Coding"/> for this concept.</returns>
     public static Coding Coding(
         this Onkologie.CodeSystems.MiiCsOnkoMammaRezeptorstatusLeitlinie value
     ) => new(value.Url(), value.Code(), value.Display());
 
+    /// <summary>Looks up a concept by its FHIR code.</summary>
     /// <param name="code">The FHIR code to look up.</param>
     /// <returns>The matching <see cref="Onkologie.CodeSystems.MiiCsOnkoMammaRezeptorstatusLeitlinie"/>, or <c>null</c> if none matches.</returns>
     public static Onkologie.CodeSystems.MiiCsOnkoMammaRezeptorstatusLeitlinie? FromValue(
@@ -5594,6 +5677,7 @@ public static class MiiCsOnkoMammaRezeptorstatusLeitlinieExtensions
             _ => null,
         };
 
+    /// <summary>Looks up a concept by its FHIR code, throwing if there is none.</summary>
     /// <param name="code">The FHIR code to look up.</param>
     /// <returns>The matching <see cref="Onkologie.CodeSystems.MiiCsOnkoMammaRezeptorstatusLeitlinie"/>.</returns>
     /// <exception cref="ArgumentException">If no constant has that code.</exception>
@@ -5609,10 +5693,12 @@ public static class MiiCsOnkoMammaRezeptorstatusLeitlinieExtensions
 )]
 public static class MiiCsOnkoMelanomUlzerationExtensions
 {
+    /// <summary>Gets the canonical URL of the CodeSystem this concept belongs to.</summary>
     /// <returns>The CodeSystem URL <c>https://www.medizininformatik-initiative.de/fhir/ext/modul-onko/CodeSystem/mii-cs-onko-melanom-ulzeration</c>.</returns>
     public static string Url(this Onkologie.CodeSystems.MiiCsOnkoMelanomUlzeration _) =>
         "https://www.medizininformatik-initiative.de/fhir/ext/modul-onko/CodeSystem/mii-cs-onko-melanom-ulzeration";
 
+    /// <summary>Gets the FHIR code of this concept.</summary>
     /// <returns>The FHIR code for this concept.</returns>
     public static string Code(this Onkologie.CodeSystems.MiiCsOnkoMelanomUlzeration value) =>
         value switch
@@ -5623,6 +5709,7 @@ public static class MiiCsOnkoMelanomUlzerationExtensions
             _ => throw new ArgumentOutOfRangeException(nameof(value), value, null),
         };
 
+    /// <summary>Gets the display label of this concept.</summary>
     /// <returns>The display label for this concept, or <c>null</c> if none.</returns>
     public static string? Display(this Onkologie.CodeSystems.MiiCsOnkoMelanomUlzeration value) =>
         value switch
@@ -5633,10 +5720,12 @@ public static class MiiCsOnkoMelanomUlzerationExtensions
             _ => throw new ArgumentOutOfRangeException(nameof(value), value, null),
         };
 
+    /// <summary>Creates a <see cref="Coding"/> with the system, code, and display of this concept.</summary>
     /// <returns>A new <see cref="Coding"/> for this concept.</returns>
     public static Coding Coding(this Onkologie.CodeSystems.MiiCsOnkoMelanomUlzeration value) =>
         new(value.Url(), value.Code(), value.Display());
 
+    /// <summary>Looks up a concept by its FHIR code.</summary>
     /// <param name="code">The FHIR code to look up.</param>
     /// <returns>The matching <see cref="Onkologie.CodeSystems.MiiCsOnkoMelanomUlzeration"/>, or <c>null</c> if none matches.</returns>
     public static Onkologie.CodeSystems.MiiCsOnkoMelanomUlzeration? FromValue(string code) =>
@@ -5648,6 +5737,7 @@ public static class MiiCsOnkoMelanomUlzerationExtensions
             _ => null,
         };
 
+    /// <summary>Looks up a concept by its FHIR code, throwing if there is none.</summary>
     /// <param name="code">The FHIR code to look up.</param>
     /// <returns>The matching <see cref="Onkologie.CodeSystems.MiiCsOnkoMelanomUlzeration"/>.</returns>
     /// <exception cref="ArgumentException">If no constant has that code.</exception>
@@ -5662,10 +5752,12 @@ public static class MiiCsOnkoMelanomUlzerationExtensions
 )]
 public static class MiiCsOnkoNebenwirkungCtcaeGradExtensions
 {
+    /// <summary>Gets the canonical URL of the CodeSystem this concept belongs to.</summary>
     /// <returns>The CodeSystem URL <c>https://www.medizininformatik-initiative.de/fhir/ext/modul-onko/CodeSystem/mii-cs-onko-nebenwirkung-ctcae-grad</c>.</returns>
     public static string Url(this Onkologie.CodeSystems.MiiCsOnkoNebenwirkungCtcaeGrad _) =>
         "https://www.medizininformatik-initiative.de/fhir/ext/modul-onko/CodeSystem/mii-cs-onko-nebenwirkung-ctcae-grad";
 
+    /// <summary>Gets the FHIR code of this concept.</summary>
     /// <returns>The FHIR code for this concept.</returns>
     public static string Code(this Onkologie.CodeSystems.MiiCsOnkoNebenwirkungCtcaeGrad value) =>
         value switch
@@ -5680,6 +5772,7 @@ public static class MiiCsOnkoNebenwirkungCtcaeGradExtensions
             _ => throw new ArgumentOutOfRangeException(nameof(value), value, null),
         };
 
+    /// <summary>Gets the display label of this concept.</summary>
     /// <returns>The display label for this concept, or <c>null</c> if none.</returns>
     public static string? Display(
         this Onkologie.CodeSystems.MiiCsOnkoNebenwirkungCtcaeGrad value
@@ -5696,10 +5789,12 @@ public static class MiiCsOnkoNebenwirkungCtcaeGradExtensions
             _ => throw new ArgumentOutOfRangeException(nameof(value), value, null),
         };
 
+    /// <summary>Creates a <see cref="Coding"/> with the system, code, and display of this concept.</summary>
     /// <returns>A new <see cref="Coding"/> for this concept.</returns>
     public static Coding Coding(this Onkologie.CodeSystems.MiiCsOnkoNebenwirkungCtcaeGrad value) =>
         new(value.Url(), value.Code(), value.Display());
 
+    /// <summary>Looks up a concept by its FHIR code.</summary>
     /// <param name="code">The FHIR code to look up.</param>
     /// <returns>The matching <see cref="Onkologie.CodeSystems.MiiCsOnkoNebenwirkungCtcaeGrad"/>, or <c>null</c> if none matches.</returns>
     public static Onkologie.CodeSystems.MiiCsOnkoNebenwirkungCtcaeGrad? FromValue(string code) =>
@@ -5715,6 +5810,7 @@ public static class MiiCsOnkoNebenwirkungCtcaeGradExtensions
             _ => null,
         };
 
+    /// <summary>Looks up a concept by its FHIR code, throwing if there is none.</summary>
     /// <param name="code">The FHIR code to look up.</param>
     /// <returns>The matching <see cref="Onkologie.CodeSystems.MiiCsOnkoNebenwirkungCtcaeGrad"/>.</returns>
     /// <exception cref="ArgumentException">If no constant has that code.</exception>
@@ -5730,10 +5826,12 @@ public static class MiiCsOnkoNebenwirkungCtcaeGradExtensions
 )]
 public static class MiiCsOnkoNebenwirkungCtcaeVersionExtensions
 {
+    /// <summary>Gets the canonical URL of the CodeSystem this concept belongs to.</summary>
     /// <returns>The CodeSystem URL <c>https://www.medizininformatik-initiative.de/fhir/ext/modul-onko/CodeSystem/mii-cs-onko-nebenwirkung-ctcae-version</c>.</returns>
     public static string Url(this Onkologie.CodeSystems.MiiCsOnkoNebenwirkungCtcaeVersion _) =>
         "https://www.medizininformatik-initiative.de/fhir/ext/modul-onko/CodeSystem/mii-cs-onko-nebenwirkung-ctcae-version";
 
+    /// <summary>Gets the FHIR code of this concept.</summary>
     /// <returns>The FHIR code for this concept.</returns>
     public static string Code(this Onkologie.CodeSystems.MiiCsOnkoNebenwirkungCtcaeVersion value) =>
         value switch
@@ -5745,6 +5843,7 @@ public static class MiiCsOnkoNebenwirkungCtcaeVersionExtensions
             _ => throw new ArgumentOutOfRangeException(nameof(value), value, null),
         };
 
+    /// <summary>Gets the display label of this concept.</summary>
     /// <returns>The display label for this concept, or <c>null</c> if none.</returns>
     public static string? Display(
         this Onkologie.CodeSystems.MiiCsOnkoNebenwirkungCtcaeVersion value
@@ -5758,11 +5857,13 @@ public static class MiiCsOnkoNebenwirkungCtcaeVersionExtensions
             _ => throw new ArgumentOutOfRangeException(nameof(value), value, null),
         };
 
+    /// <summary>Creates a <see cref="Coding"/> with the system, code, and display of this concept.</summary>
     /// <returns>A new <see cref="Coding"/> for this concept.</returns>
     public static Coding Coding(
         this Onkologie.CodeSystems.MiiCsOnkoNebenwirkungCtcaeVersion value
     ) => new(value.Url(), value.Code(), value.Display());
 
+    /// <summary>Looks up a concept by its FHIR code.</summary>
     /// <param name="code">The FHIR code to look up.</param>
     /// <returns>The matching <see cref="Onkologie.CodeSystems.MiiCsOnkoNebenwirkungCtcaeVersion"/>, or <c>null</c> if none matches.</returns>
     public static Onkologie.CodeSystems.MiiCsOnkoNebenwirkungCtcaeVersion? FromValue(string code) =>
@@ -5775,6 +5876,7 @@ public static class MiiCsOnkoNebenwirkungCtcaeVersionExtensions
             _ => null,
         };
 
+    /// <summary>Looks up a concept by its FHIR code, throwing if there is none.</summary>
     /// <param name="code">The FHIR code to look up.</param>
     /// <returns>The matching <see cref="Onkologie.CodeSystems.MiiCsOnkoNebenwirkungCtcaeVersion"/>.</returns>
     /// <exception cref="ArgumentException">If no constant has that code.</exception>
@@ -5790,10 +5892,12 @@ public static class MiiCsOnkoNebenwirkungCtcaeVersionExtensions
 )]
 public static class MiiCsOnkoOperationKomplikationExtensions
 {
+    /// <summary>Gets the canonical URL of the CodeSystem this concept belongs to.</summary>
     /// <returns>The CodeSystem URL <c>https://www.medizininformatik-initiative.de/fhir/ext/modul-onko/CodeSystem/mii-cs-onko-operation-komplikation</c>.</returns>
     public static string Url(this Onkologie.CodeSystems.MiiCsOnkoOperationKomplikation _) =>
         "https://www.medizininformatik-initiative.de/fhir/ext/modul-onko/CodeSystem/mii-cs-onko-operation-komplikation";
 
+    /// <summary>Gets the FHIR code of this concept.</summary>
     /// <returns>The FHIR code for this concept.</returns>
     public static string Code(this Onkologie.CodeSystems.MiiCsOnkoOperationKomplikation value) =>
         value switch
@@ -5880,6 +5984,7 @@ public static class MiiCsOnkoOperationKomplikationExtensions
             _ => throw new ArgumentOutOfRangeException(nameof(value), value, null),
         };
 
+    /// <summary>Gets the display label of this concept.</summary>
     /// <returns>The display label for this concept, or <c>null</c> if none.</returns>
     public static string? Display(
         this Onkologie.CodeSystems.MiiCsOnkoOperationKomplikation value
@@ -5998,10 +6103,12 @@ public static class MiiCsOnkoOperationKomplikationExtensions
             _ => throw new ArgumentOutOfRangeException(nameof(value), value, null),
         };
 
+    /// <summary>Creates a <see cref="Coding"/> with the system, code, and display of this concept.</summary>
     /// <returns>A new <see cref="Coding"/> for this concept.</returns>
     public static Coding Coding(this Onkologie.CodeSystems.MiiCsOnkoOperationKomplikation value) =>
         new(value.Url(), value.Code(), value.Display());
 
+    /// <summary>Looks up a concept by its FHIR code.</summary>
     /// <param name="code">The FHIR code to look up.</param>
     /// <returns>The matching <see cref="Onkologie.CodeSystems.MiiCsOnkoOperationKomplikation"/>, or <c>null</c> if none matches.</returns>
     public static Onkologie.CodeSystems.MiiCsOnkoOperationKomplikation? FromValue(string code) =>
@@ -6089,6 +6196,7 @@ public static class MiiCsOnkoOperationKomplikationExtensions
             _ => null,
         };
 
+    /// <summary>Looks up a concept by its FHIR code, throwing if there is none.</summary>
     /// <param name="code">The FHIR code to look up.</param>
     /// <returns>The matching <see cref="Onkologie.CodeSystems.MiiCsOnkoOperationKomplikation"/>.</returns>
     /// <exception cref="ArgumentException">If no constant has that code.</exception>
@@ -6104,10 +6212,12 @@ public static class MiiCsOnkoOperationKomplikationExtensions
 )]
 public static class MiiCsOnkoOperationUrgencyExtensions
 {
+    /// <summary>Gets the canonical URL of the CodeSystem this concept belongs to.</summary>
     /// <returns>The CodeSystem URL <c>https://www.medizininformatik-initiative.de/fhir/ext/modul-onko/CodeSystem/mii-cs-onko-operation-urgency</c>.</returns>
     public static string Url(this Onkologie.CodeSystems.MiiCsOnkoOperationUrgency _) =>
         "https://www.medizininformatik-initiative.de/fhir/ext/modul-onko/CodeSystem/mii-cs-onko-operation-urgency";
 
+    /// <summary>Gets the FHIR code of this concept.</summary>
     /// <returns>The FHIR code for this concept.</returns>
     public static string Code(this Onkologie.CodeSystems.MiiCsOnkoOperationUrgency value) =>
         value switch
@@ -6118,6 +6228,7 @@ public static class MiiCsOnkoOperationUrgencyExtensions
             _ => throw new ArgumentOutOfRangeException(nameof(value), value, null),
         };
 
+    /// <summary>Gets the display label of this concept.</summary>
     /// <returns>The display label for this concept, or <c>null</c> if none.</returns>
     public static string? Display(this Onkologie.CodeSystems.MiiCsOnkoOperationUrgency value) =>
         value switch
@@ -6128,10 +6239,12 @@ public static class MiiCsOnkoOperationUrgencyExtensions
             _ => throw new ArgumentOutOfRangeException(nameof(value), value, null),
         };
 
+    /// <summary>Creates a <see cref="Coding"/> with the system, code, and display of this concept.</summary>
     /// <returns>A new <see cref="Coding"/> for this concept.</returns>
     public static Coding Coding(this Onkologie.CodeSystems.MiiCsOnkoOperationUrgency value) =>
         new(value.Url(), value.Code(), value.Display());
 
+    /// <summary>Looks up a concept by its FHIR code.</summary>
     /// <param name="code">The FHIR code to look up.</param>
     /// <returns>The matching <see cref="Onkologie.CodeSystems.MiiCsOnkoOperationUrgency"/>, or <c>null</c> if none matches.</returns>
     public static Onkologie.CodeSystems.MiiCsOnkoOperationUrgency? FromValue(string code) =>
@@ -6143,6 +6256,7 @@ public static class MiiCsOnkoOperationUrgencyExtensions
             _ => null,
         };
 
+    /// <summary>Looks up a concept by its FHIR code, throwing if there is none.</summary>
     /// <param name="code">The FHIR code to look up.</param>
     /// <returns>The matching <see cref="Onkologie.CodeSystems.MiiCsOnkoOperationUrgency"/>.</returns>
     /// <exception cref="ArgumentException">If no constant has that code.</exception>
@@ -6157,10 +6271,12 @@ public static class MiiCsOnkoOperationUrgencyExtensions
 )]
 public static class MiiCsOnkoPrimaertumorDiagnosesicherungExtensions
 {
+    /// <summary>Gets the canonical URL of the CodeSystem this concept belongs to.</summary>
     /// <returns>The CodeSystem URL <c>https://www.medizininformatik-initiative.de/fhir/ext/modul-onko/CodeSystem/mii-cs-onko-primaertumor-diagnosesicherung</c>.</returns>
     public static string Url(this Onkologie.CodeSystems.MiiCsOnkoPrimaertumorDiagnosesicherung _) =>
         "https://www.medizininformatik-initiative.de/fhir/ext/modul-onko/CodeSystem/mii-cs-onko-primaertumor-diagnosesicherung";
 
+    /// <summary>Gets the FHIR code of this concept.</summary>
     /// <returns>The FHIR code for this concept.</returns>
     public static string Code(
         this Onkologie.CodeSystems.MiiCsOnkoPrimaertumorDiagnosesicherung value
@@ -6182,6 +6298,7 @@ public static class MiiCsOnkoPrimaertumorDiagnosesicherungExtensions
             _ => throw new ArgumentOutOfRangeException(nameof(value), value, null),
         };
 
+    /// <summary>Gets the display label of this concept.</summary>
     /// <returns>The display label for this concept, or <c>null</c> if none.</returns>
     public static string? Display(
         this Onkologie.CodeSystems.MiiCsOnkoPrimaertumorDiagnosesicherung value
@@ -6211,11 +6328,13 @@ public static class MiiCsOnkoPrimaertumorDiagnosesicherungExtensions
             _ => throw new ArgumentOutOfRangeException(nameof(value), value, null),
         };
 
+    /// <summary>Creates a <see cref="Coding"/> with the system, code, and display of this concept.</summary>
     /// <returns>A new <see cref="Coding"/> for this concept.</returns>
     public static Coding Coding(
         this Onkologie.CodeSystems.MiiCsOnkoPrimaertumorDiagnosesicherung value
     ) => new(value.Url(), value.Code(), value.Display());
 
+    /// <summary>Looks up a concept by its FHIR code.</summary>
     /// <param name="code">The FHIR code to look up.</param>
     /// <returns>The matching <see cref="Onkologie.CodeSystems.MiiCsOnkoPrimaertumorDiagnosesicherung"/>, or <c>null</c> if none matches.</returns>
     public static Onkologie.CodeSystems.MiiCsOnkoPrimaertumorDiagnosesicherung? FromValue(
@@ -6238,6 +6357,7 @@ public static class MiiCsOnkoPrimaertumorDiagnosesicherungExtensions
             _ => null,
         };
 
+    /// <summary>Looks up a concept by its FHIR code, throwing if there is none.</summary>
     /// <param name="code">The FHIR code to look up.</param>
     /// <returns>The matching <see cref="Onkologie.CodeSystems.MiiCsOnkoPrimaertumorDiagnosesicherung"/>.</returns>
     /// <exception cref="ArgumentException">If no constant has that code.</exception>
@@ -6253,12 +6373,14 @@ public static class MiiCsOnkoPrimaertumorDiagnosesicherungExtensions
 )]
 public static class MiiCsOnkoProstataPostsurgicalComplicationsExtensions
 {
+    /// <summary>Gets the canonical URL of the CodeSystem this concept belongs to.</summary>
     /// <returns>The CodeSystem URL <c>https://www.medizininformatik-initiative.de/fhir/ext/modul-onko/CodeSystem/mii-cs-onko-prostata-postsurgical-complications</c>.</returns>
     public static string Url(
         this Onkologie.CodeSystems.MiiCsOnkoProstataPostsurgicalComplications _
     ) =>
         "https://www.medizininformatik-initiative.de/fhir/ext/modul-onko/CodeSystem/mii-cs-onko-prostata-postsurgical-complications";
 
+    /// <summary>Gets the FHIR code of this concept.</summary>
     /// <returns>The FHIR code for this concept.</returns>
     public static string Code(
         this Onkologie.CodeSystems.MiiCsOnkoProstataPostsurgicalComplications value
@@ -6271,6 +6393,7 @@ public static class MiiCsOnkoProstataPostsurgicalComplicationsExtensions
             _ => throw new ArgumentOutOfRangeException(nameof(value), value, null),
         };
 
+    /// <summary>Gets the display label of this concept.</summary>
     /// <returns>The display label for this concept, or <c>null</c> if none.</returns>
     public static string? Display(
         this Onkologie.CodeSystems.MiiCsOnkoProstataPostsurgicalComplications value
@@ -6284,11 +6407,13 @@ public static class MiiCsOnkoProstataPostsurgicalComplicationsExtensions
             _ => throw new ArgumentOutOfRangeException(nameof(value), value, null),
         };
 
+    /// <summary>Creates a <see cref="Coding"/> with the system, code, and display of this concept.</summary>
     /// <returns>A new <see cref="Coding"/> for this concept.</returns>
     public static Coding Coding(
         this Onkologie.CodeSystems.MiiCsOnkoProstataPostsurgicalComplications value
     ) => new(value.Url(), value.Code(), value.Display());
 
+    /// <summary>Looks up a concept by its FHIR code.</summary>
     /// <param name="code">The FHIR code to look up.</param>
     /// <returns>The matching <see cref="Onkologie.CodeSystems.MiiCsOnkoProstataPostsurgicalComplications"/>, or <c>null</c> if none matches.</returns>
     public static Onkologie.CodeSystems.MiiCsOnkoProstataPostsurgicalComplications? FromValue(
@@ -6302,6 +6427,7 @@ public static class MiiCsOnkoProstataPostsurgicalComplicationsExtensions
             _ => null,
         };
 
+    /// <summary>Looks up a concept by its FHIR code, throwing if there is none.</summary>
     /// <param name="code">The FHIR code to look up.</param>
     /// <returns>The matching <see cref="Onkologie.CodeSystems.MiiCsOnkoProstataPostsurgicalComplications"/>.</returns>
     /// <exception cref="ArgumentException">If no constant has that code.</exception>
@@ -6317,10 +6443,12 @@ public static class MiiCsOnkoProstataPostsurgicalComplicationsExtensions
 )]
 public static class MiiCsOnkoResidualstatusExtensions
 {
+    /// <summary>Gets the canonical URL of the CodeSystem this concept belongs to.</summary>
     /// <returns>The CodeSystem URL <c>https://www.medizininformatik-initiative.de/fhir/ext/modul-onko/CodeSystem/mii-cs-onko-residualstatus</c>.</returns>
     public static string Url(this Onkologie.CodeSystems.MiiCsOnkoResidualstatus _) =>
         "https://www.medizininformatik-initiative.de/fhir/ext/modul-onko/CodeSystem/mii-cs-onko-residualstatus";
 
+    /// <summary>Gets the FHIR code of this concept.</summary>
     /// <returns>The FHIR code for this concept.</returns>
     public static string Code(this Onkologie.CodeSystems.MiiCsOnkoResidualstatus value) =>
         value switch
@@ -6335,6 +6463,7 @@ public static class MiiCsOnkoResidualstatusExtensions
             _ => throw new ArgumentOutOfRangeException(nameof(value), value, null),
         };
 
+    /// <summary>Gets the display label of this concept.</summary>
     /// <returns>The display label for this concept, or <c>null</c> if none.</returns>
     public static string? Display(this Onkologie.CodeSystems.MiiCsOnkoResidualstatus value) =>
         value switch
@@ -6351,10 +6480,12 @@ public static class MiiCsOnkoResidualstatusExtensions
             _ => throw new ArgumentOutOfRangeException(nameof(value), value, null),
         };
 
+    /// <summary>Creates a <see cref="Coding"/> with the system, code, and display of this concept.</summary>
     /// <returns>A new <see cref="Coding"/> for this concept.</returns>
     public static Coding Coding(this Onkologie.CodeSystems.MiiCsOnkoResidualstatus value) =>
         new(value.Url(), value.Code(), value.Display());
 
+    /// <summary>Looks up a concept by its FHIR code.</summary>
     /// <param name="code">The FHIR code to look up.</param>
     /// <returns>The matching <see cref="Onkologie.CodeSystems.MiiCsOnkoResidualstatus"/>, or <c>null</c> if none matches.</returns>
     public static Onkologie.CodeSystems.MiiCsOnkoResidualstatus? FromValue(string code) =>
@@ -6370,6 +6501,7 @@ public static class MiiCsOnkoResidualstatusExtensions
             _ => null,
         };
 
+    /// <summary>Looks up a concept by its FHIR code, throwing if there is none.</summary>
     /// <param name="code">The FHIR code to look up.</param>
     /// <returns>The matching <see cref="Onkologie.CodeSystems.MiiCsOnkoResidualstatus"/>.</returns>
     /// <exception cref="ArgumentException">If no constant has that code.</exception>
@@ -6384,10 +6516,12 @@ public static class MiiCsOnkoResidualstatusExtensions
 )]
 public static class MiiCsOnkoSeitenlokalisationExtensions
 {
+    /// <summary>Gets the canonical URL of the CodeSystem this concept belongs to.</summary>
     /// <returns>The CodeSystem URL <c>https://www.medizininformatik-initiative.de/fhir/ext/modul-onko/CodeSystem/mii-cs-onko-seitenlokalisation</c>.</returns>
     public static string Url(this Onkologie.CodeSystems.MiiCsOnkoSeitenlokalisation _) =>
         "https://www.medizininformatik-initiative.de/fhir/ext/modul-onko/CodeSystem/mii-cs-onko-seitenlokalisation";
 
+    /// <summary>Gets the FHIR code of this concept.</summary>
     /// <returns>The FHIR code for this concept.</returns>
     public static string Code(this Onkologie.CodeSystems.MiiCsOnkoSeitenlokalisation value) =>
         value switch
@@ -6401,6 +6535,7 @@ public static class MiiCsOnkoSeitenlokalisationExtensions
             _ => throw new ArgumentOutOfRangeException(nameof(value), value, null),
         };
 
+    /// <summary>Gets the display label of this concept.</summary>
     /// <returns>The display label for this concept, or <c>null</c> if none.</returns>
     public static string? Display(this Onkologie.CodeSystems.MiiCsOnkoSeitenlokalisation value) =>
         value switch
@@ -6414,10 +6549,12 @@ public static class MiiCsOnkoSeitenlokalisationExtensions
             _ => throw new ArgumentOutOfRangeException(nameof(value), value, null),
         };
 
+    /// <summary>Creates a <see cref="Coding"/> with the system, code, and display of this concept.</summary>
     /// <returns>A new <see cref="Coding"/> for this concept.</returns>
     public static Coding Coding(this Onkologie.CodeSystems.MiiCsOnkoSeitenlokalisation value) =>
         new(value.Url(), value.Code(), value.Display());
 
+    /// <summary>Looks up a concept by its FHIR code.</summary>
     /// <param name="code">The FHIR code to look up.</param>
     /// <returns>The matching <see cref="Onkologie.CodeSystems.MiiCsOnkoSeitenlokalisation"/>, or <c>null</c> if none matches.</returns>
     public static Onkologie.CodeSystems.MiiCsOnkoSeitenlokalisation? FromValue(string code) =>
@@ -6432,6 +6569,7 @@ public static class MiiCsOnkoSeitenlokalisationExtensions
             _ => null,
         };
 
+    /// <summary>Looks up a concept by its FHIR code, throwing if there is none.</summary>
     /// <param name="code">The FHIR code to look up.</param>
     /// <returns>The matching <see cref="Onkologie.CodeSystems.MiiCsOnkoSeitenlokalisation"/>.</returns>
     /// <exception cref="ArgumentException">If no constant has that code.</exception>
@@ -6446,12 +6584,14 @@ public static class MiiCsOnkoSeitenlokalisationExtensions
 )]
 public static class MiiCsOnkoStrahlentherapieApplikationsartExtensions
 {
+    /// <summary>Gets the canonical URL of the CodeSystem this concept belongs to.</summary>
     /// <returns>The CodeSystem URL <c>https://www.medizininformatik-initiative.de/fhir/ext/modul-onko/CodeSystem/mii-cs-onko-strahlentherapie-applikationsart</c>.</returns>
     public static string Url(
         this Onkologie.CodeSystems.MiiCsOnkoStrahlentherapieApplikationsart _
     ) =>
         "https://www.medizininformatik-initiative.de/fhir/ext/modul-onko/CodeSystem/mii-cs-onko-strahlentherapie-applikationsart";
 
+    /// <summary>Gets the FHIR code of this concept.</summary>
     /// <returns>The FHIR code for this concept.</returns>
     public static string Code(
         this Onkologie.CodeSystems.MiiCsOnkoStrahlentherapieApplikationsart value
@@ -6488,6 +6628,7 @@ public static class MiiCsOnkoStrahlentherapieApplikationsartExtensions
             _ => throw new ArgumentOutOfRangeException(nameof(value), value, null),
         };
 
+    /// <summary>Gets the display label of this concept.</summary>
     /// <returns>The display label for this concept, or <c>null</c> if none.</returns>
     public static string? Display(
         this Onkologie.CodeSystems.MiiCsOnkoStrahlentherapieApplikationsart value
@@ -6549,11 +6690,13 @@ public static class MiiCsOnkoStrahlentherapieApplikationsartExtensions
             _ => throw new ArgumentOutOfRangeException(nameof(value), value, null),
         };
 
+    /// <summary>Creates a <see cref="Coding"/> with the system, code, and display of this concept.</summary>
     /// <returns>A new <see cref="Coding"/> for this concept.</returns>
     public static Coding Coding(
         this Onkologie.CodeSystems.MiiCsOnkoStrahlentherapieApplikationsart value
     ) => new(value.Url(), value.Code(), value.Display());
 
+    /// <summary>Looks up a concept by its FHIR code.</summary>
     /// <param name="code">The FHIR code to look up.</param>
     /// <returns>The matching <see cref="Onkologie.CodeSystems.MiiCsOnkoStrahlentherapieApplikationsart"/>, or <c>null</c> if none matches.</returns>
     public static Onkologie.CodeSystems.MiiCsOnkoStrahlentherapieApplikationsart? FromValue(
@@ -6591,6 +6734,7 @@ public static class MiiCsOnkoStrahlentherapieApplikationsartExtensions
             _ => null,
         };
 
+    /// <summary>Looks up a concept by its FHIR code, throwing if there is none.</summary>
     /// <param name="code">The FHIR code to look up.</param>
     /// <returns>The matching <see cref="Onkologie.CodeSystems.MiiCsOnkoStrahlentherapieApplikationsart"/>.</returns>
     /// <exception cref="ArgumentException">If no constant has that code.</exception>
@@ -6606,10 +6750,12 @@ public static class MiiCsOnkoStrahlentherapieApplikationsartExtensions
 )]
 public static class MiiCsOnkoStrahlentherapieBoostExtensions
 {
+    /// <summary>Gets the canonical URL of the CodeSystem this concept belongs to.</summary>
     /// <returns>The CodeSystem URL <c>https://www.medizininformatik-initiative.de/fhir/ext/modul-onko/CodeSystem/mii-cs-onko-strahlentherapie-boost</c>.</returns>
     public static string Url(this Onkologie.CodeSystems.MiiCsOnkoStrahlentherapieBoost _) =>
         "https://www.medizininformatik-initiative.de/fhir/ext/modul-onko/CodeSystem/mii-cs-onko-strahlentherapie-boost";
 
+    /// <summary>Gets the FHIR code of this concept.</summary>
     /// <returns>The FHIR code for this concept.</returns>
     public static string Code(this Onkologie.CodeSystems.MiiCsOnkoStrahlentherapieBoost value) =>
         value switch
@@ -6622,6 +6768,7 @@ public static class MiiCsOnkoStrahlentherapieBoostExtensions
             _ => throw new ArgumentOutOfRangeException(nameof(value), value, null),
         };
 
+    /// <summary>Gets the display label of this concept.</summary>
     /// <returns>The display label for this concept, or <c>null</c> if none.</returns>
     public static string? Display(
         this Onkologie.CodeSystems.MiiCsOnkoStrahlentherapieBoost value
@@ -6637,10 +6784,12 @@ public static class MiiCsOnkoStrahlentherapieBoostExtensions
             _ => throw new ArgumentOutOfRangeException(nameof(value), value, null),
         };
 
+    /// <summary>Creates a <see cref="Coding"/> with the system, code, and display of this concept.</summary>
     /// <returns>A new <see cref="Coding"/> for this concept.</returns>
     public static Coding Coding(this Onkologie.CodeSystems.MiiCsOnkoStrahlentherapieBoost value) =>
         new(value.Url(), value.Code(), value.Display());
 
+    /// <summary>Looks up a concept by its FHIR code.</summary>
     /// <param name="code">The FHIR code to look up.</param>
     /// <returns>The matching <see cref="Onkologie.CodeSystems.MiiCsOnkoStrahlentherapieBoost"/>, or <c>null</c> if none matches.</returns>
     public static Onkologie.CodeSystems.MiiCsOnkoStrahlentherapieBoost? FromValue(string code) =>
@@ -6654,6 +6803,7 @@ public static class MiiCsOnkoStrahlentherapieBoostExtensions
             _ => null,
         };
 
+    /// <summary>Looks up a concept by its FHIR code, throwing if there is none.</summary>
     /// <param name="code">The FHIR code to look up.</param>
     /// <returns>The matching <see cref="Onkologie.CodeSystems.MiiCsOnkoStrahlentherapieBoost"/>.</returns>
     /// <exception cref="ArgumentException">If no constant has that code.</exception>
@@ -6669,10 +6819,12 @@ public static class MiiCsOnkoStrahlentherapieBoostExtensions
 )]
 public static class MiiCsOnkoStrahlentherapieStrahlenartExtensions
 {
+    /// <summary>Gets the canonical URL of the CodeSystem this concept belongs to.</summary>
     /// <returns>The CodeSystem URL <c>https://www.medizininformatik-initiative.de/fhir/ext/modul-onko/CodeSystem/mii-cs-onko-strahlentherapie-strahlenart</c>.</returns>
     public static string Url(this Onkologie.CodeSystems.MiiCsOnkoStrahlentherapieStrahlenart _) =>
         "https://www.medizininformatik-initiative.de/fhir/ext/modul-onko/CodeSystem/mii-cs-onko-strahlentherapie-strahlenart";
 
+    /// <summary>Gets the FHIR code of this concept.</summary>
     /// <returns>The FHIR code for this concept.</returns>
     public static string Code(
         this Onkologie.CodeSystems.MiiCsOnkoStrahlentherapieStrahlenart value
@@ -6700,6 +6852,7 @@ public static class MiiCsOnkoStrahlentherapieStrahlenartExtensions
             _ => throw new ArgumentOutOfRangeException(nameof(value), value, null),
         };
 
+    /// <summary>Gets the display label of this concept.</summary>
     /// <returns>The display label for this concept, or <c>null</c> if none.</returns>
     public static string? Display(
         this Onkologie.CodeSystems.MiiCsOnkoStrahlentherapieStrahlenart value
@@ -6731,11 +6884,13 @@ public static class MiiCsOnkoStrahlentherapieStrahlenartExtensions
             _ => throw new ArgumentOutOfRangeException(nameof(value), value, null),
         };
 
+    /// <summary>Creates a <see cref="Coding"/> with the system, code, and display of this concept.</summary>
     /// <returns>A new <see cref="Coding"/> for this concept.</returns>
     public static Coding Coding(
         this Onkologie.CodeSystems.MiiCsOnkoStrahlentherapieStrahlenart value
     ) => new(value.Url(), value.Code(), value.Display());
 
+    /// <summary>Looks up a concept by its FHIR code.</summary>
     /// <param name="code">The FHIR code to look up.</param>
     /// <returns>The matching <see cref="Onkologie.CodeSystems.MiiCsOnkoStrahlentherapieStrahlenart"/>, or <c>null</c> if none matches.</returns>
     public static Onkologie.CodeSystems.MiiCsOnkoStrahlentherapieStrahlenart? FromValue(
@@ -6764,6 +6919,7 @@ public static class MiiCsOnkoStrahlentherapieStrahlenartExtensions
             _ => null,
         };
 
+    /// <summary>Looks up a concept by its FHIR code, throwing if there is none.</summary>
     /// <param name="code">The FHIR code to look up.</param>
     /// <returns>The matching <see cref="Onkologie.CodeSystems.MiiCsOnkoStrahlentherapieStrahlenart"/>.</returns>
     /// <exception cref="ArgumentException">If no constant has that code.</exception>
@@ -6779,10 +6935,12 @@ public static class MiiCsOnkoStrahlentherapieStrahlenartExtensions
 )]
 public static class MiiCsOnkoStrahlentherapieZielgebietExtensions
 {
+    /// <summary>Gets the canonical URL of the CodeSystem this concept belongs to.</summary>
     /// <returns>The CodeSystem URL <c>https://www.medizininformatik-initiative.de/fhir/ext/modul-onko/CodeSystem/mii-cs-onko-strahlentherapie-zielgebiet</c>.</returns>
     public static string Url(this Onkologie.CodeSystems.MiiCsOnkoStrahlentherapieZielgebiet _) =>
         "https://www.medizininformatik-initiative.de/fhir/ext/modul-onko/CodeSystem/mii-cs-onko-strahlentherapie-zielgebiet";
 
+    /// <summary>Gets the FHIR code of this concept.</summary>
     /// <returns>The FHIR code for this concept.</returns>
     public static string Code(
         this Onkologie.CodeSystems.MiiCsOnkoStrahlentherapieZielgebiet value
@@ -6890,6 +7048,7 @@ public static class MiiCsOnkoStrahlentherapieZielgebietExtensions
             _ => throw new ArgumentOutOfRangeException(nameof(value), value, null),
         };
 
+    /// <summary>Gets the display label of this concept.</summary>
     /// <returns>The display label for this concept, or <c>null</c> if none.</returns>
     public static string? Display(
         this Onkologie.CodeSystems.MiiCsOnkoStrahlentherapieZielgebiet value
@@ -7027,11 +7186,13 @@ public static class MiiCsOnkoStrahlentherapieZielgebietExtensions
             _ => throw new ArgumentOutOfRangeException(nameof(value), value, null),
         };
 
+    /// <summary>Creates a <see cref="Coding"/> with the system, code, and display of this concept.</summary>
     /// <returns>A new <see cref="Coding"/> for this concept.</returns>
     public static Coding Coding(
         this Onkologie.CodeSystems.MiiCsOnkoStrahlentherapieZielgebiet value
     ) => new(value.Url(), value.Code(), value.Display());
 
+    /// <summary>Looks up a concept by its FHIR code.</summary>
     /// <param name="code">The FHIR code to look up.</param>
     /// <returns>The matching <see cref="Onkologie.CodeSystems.MiiCsOnkoStrahlentherapieZielgebiet"/>, or <c>null</c> if none matches.</returns>
     public static Onkologie.CodeSystems.MiiCsOnkoStrahlentherapieZielgebiet? FromValue(
@@ -7140,6 +7301,7 @@ public static class MiiCsOnkoStrahlentherapieZielgebietExtensions
             _ => null,
         };
 
+    /// <summary>Looks up a concept by its FHIR code, throwing if there is none.</summary>
     /// <param name="code">The FHIR code to look up.</param>
     /// <returns>The matching <see cref="Onkologie.CodeSystems.MiiCsOnkoStrahlentherapieZielgebiet"/>.</returns>
     /// <exception cref="ArgumentException">If no constant has that code.</exception>
@@ -7155,12 +7317,14 @@ public static class MiiCsOnkoStrahlentherapieZielgebietExtensions
 )]
 public static class MiiCsOnkoStrahlentherapieZielgebiet2014Extensions
 {
+    /// <summary>Gets the canonical URL of the CodeSystem this concept belongs to.</summary>
     /// <returns>The CodeSystem URL <c>https://www.medizininformatik-initiative.de/fhir/ext/modul-onko/CodeSystem/mii-cs-onko-strahlentherapie-zielgebiet-2014</c>.</returns>
     public static string Url(
         this Onkologie.CodeSystems.MiiCsOnkoStrahlentherapieZielgebiet2014 _
     ) =>
         "https://www.medizininformatik-initiative.de/fhir/ext/modul-onko/CodeSystem/mii-cs-onko-strahlentherapie-zielgebiet-2014";
 
+    /// <summary>Gets the FHIR code of this concept.</summary>
     /// <returns>The FHIR code for this concept.</returns>
     public static string Code(
         this Onkologie.CodeSystems.MiiCsOnkoStrahlentherapieZielgebiet2014 value
@@ -7320,6 +7484,7 @@ public static class MiiCsOnkoStrahlentherapieZielgebiet2014Extensions
             _ => throw new ArgumentOutOfRangeException(nameof(value), value, null),
         };
 
+    /// <summary>Gets the display label of this concept.</summary>
     /// <returns>The display label for this concept, or <c>null</c> if none.</returns>
     public static string? Display(
         this Onkologie.CodeSystems.MiiCsOnkoStrahlentherapieZielgebiet2014 value
@@ -7554,11 +7719,13 @@ public static class MiiCsOnkoStrahlentherapieZielgebiet2014Extensions
             _ => throw new ArgumentOutOfRangeException(nameof(value), value, null),
         };
 
+    /// <summary>Creates a <see cref="Coding"/> with the system, code, and display of this concept.</summary>
     /// <returns>A new <see cref="Coding"/> for this concept.</returns>
     public static Coding Coding(
         this Onkologie.CodeSystems.MiiCsOnkoStrahlentherapieZielgebiet2014 value
     ) => new(value.Url(), value.Code(), value.Display());
 
+    /// <summary>Looks up a concept by its FHIR code.</summary>
     /// <param name="code">The FHIR code to look up.</param>
     /// <returns>The matching <see cref="Onkologie.CodeSystems.MiiCsOnkoStrahlentherapieZielgebiet2014"/>, or <c>null</c> if none matches.</returns>
     public static Onkologie.CodeSystems.MiiCsOnkoStrahlentherapieZielgebiet2014? FromValue(
@@ -7719,6 +7886,7 @@ public static class MiiCsOnkoStrahlentherapieZielgebiet2014Extensions
             _ => null,
         };
 
+    /// <summary>Looks up a concept by its FHIR code, throwing if there is none.</summary>
     /// <param name="code">The FHIR code to look up.</param>
     /// <returns>The matching <see cref="Onkologie.CodeSystems.MiiCsOnkoStrahlentherapieZielgebiet2014"/>.</returns>
     /// <exception cref="ArgumentException">If no constant has that code.</exception>
@@ -7734,10 +7902,12 @@ public static class MiiCsOnkoStrahlentherapieZielgebiet2014Extensions
 )]
 public static class MiiCsOnkoStudienteilnahmeExtensions
 {
+    /// <summary>Gets the canonical URL of the CodeSystem this concept belongs to.</summary>
     /// <returns>The CodeSystem URL <c>https://www.medizininformatik-initiative.de/fhir/ext/modul-onko/CodeSystem/mii-cs-onko-studienteilnahme</c>.</returns>
     public static string Url(this Onkologie.CodeSystems.MiiCsOnkoStudienteilnahme _) =>
         "https://www.medizininformatik-initiative.de/fhir/ext/modul-onko/CodeSystem/mii-cs-onko-studienteilnahme";
 
+    /// <summary>Gets the FHIR code of this concept.</summary>
     /// <returns>The FHIR code for this concept.</returns>
     public static string Code(this Onkologie.CodeSystems.MiiCsOnkoStudienteilnahme value) =>
         value switch
@@ -7748,6 +7918,7 @@ public static class MiiCsOnkoStudienteilnahmeExtensions
             _ => throw new ArgumentOutOfRangeException(nameof(value), value, null),
         };
 
+    /// <summary>Gets the display label of this concept.</summary>
     /// <returns>The display label for this concept, or <c>null</c> if none.</returns>
     public static string? Display(this Onkologie.CodeSystems.MiiCsOnkoStudienteilnahme value) =>
         value switch
@@ -7758,10 +7929,12 @@ public static class MiiCsOnkoStudienteilnahmeExtensions
             _ => throw new ArgumentOutOfRangeException(nameof(value), value, null),
         };
 
+    /// <summary>Creates a <see cref="Coding"/> with the system, code, and display of this concept.</summary>
     /// <returns>A new <see cref="Coding"/> for this concept.</returns>
     public static Coding Coding(this Onkologie.CodeSystems.MiiCsOnkoStudienteilnahme value) =>
         new(value.Url(), value.Code(), value.Display());
 
+    /// <summary>Looks up a concept by its FHIR code.</summary>
     /// <param name="code">The FHIR code to look up.</param>
     /// <returns>The matching <see cref="Onkologie.CodeSystems.MiiCsOnkoStudienteilnahme"/>, or <c>null</c> if none matches.</returns>
     public static Onkologie.CodeSystems.MiiCsOnkoStudienteilnahme? FromValue(string code) =>
@@ -7773,6 +7946,7 @@ public static class MiiCsOnkoStudienteilnahmeExtensions
             _ => null,
         };
 
+    /// <summary>Looks up a concept by its FHIR code, throwing if there is none.</summary>
     /// <param name="code">The FHIR code to look up.</param>
     /// <returns>The matching <see cref="Onkologie.CodeSystems.MiiCsOnkoStudienteilnahme"/>.</returns>
     /// <exception cref="ArgumentException">If no constant has that code.</exception>
@@ -7787,10 +7961,12 @@ public static class MiiCsOnkoStudienteilnahmeExtensions
 )]
 public static class MiiCsOnkoSystemischeTherapieProtokolleExtensions
 {
+    /// <summary>Gets the canonical URL of the CodeSystem this concept belongs to.</summary>
     /// <returns>The CodeSystem URL <c>https://www.medizininformatik-initiative.de/fhir/ext/modul-onko/CodeSystem/mii-cs-onko-systemische-therapie-protokolle</c>.</returns>
     public static string Url(this Onkologie.CodeSystems.MiiCsOnkoSystemischeTherapieProtokolle _) =>
         "https://www.medizininformatik-initiative.de/fhir/ext/modul-onko/CodeSystem/mii-cs-onko-systemische-therapie-protokolle";
 
+    /// <summary>Gets the FHIR code of this concept.</summary>
     /// <returns>The FHIR code for this concept.</returns>
     public static string Code(
         this Onkologie.CodeSystems.MiiCsOnkoSystemischeTherapieProtokolle value
@@ -8025,6 +8201,7 @@ public static class MiiCsOnkoSystemischeTherapieProtokolleExtensions
             _ => throw new ArgumentOutOfRangeException(nameof(value), value, null),
         };
 
+    /// <summary>Gets the display label of this concept.</summary>
     /// <returns>The display label for this concept, or <c>null</c> if none.</returns>
     public static string? Display(
         this Onkologie.CodeSystems.MiiCsOnkoSystemischeTherapieProtokolle value
@@ -8259,11 +8436,13 @@ public static class MiiCsOnkoSystemischeTherapieProtokolleExtensions
             _ => throw new ArgumentOutOfRangeException(nameof(value), value, null),
         };
 
+    /// <summary>Creates a <see cref="Coding"/> with the system, code, and display of this concept.</summary>
     /// <returns>A new <see cref="Coding"/> for this concept.</returns>
     public static Coding Coding(
         this Onkologie.CodeSystems.MiiCsOnkoSystemischeTherapieProtokolle value
     ) => new(value.Url(), value.Code(), value.Display());
 
+    /// <summary>Looks up a concept by its FHIR code.</summary>
     /// <param name="code">The FHIR code to look up.</param>
     /// <returns>The matching <see cref="Onkologie.CodeSystems.MiiCsOnkoSystemischeTherapieProtokolle"/>, or <c>null</c> if none matches.</returns>
     public static Onkologie.CodeSystems.MiiCsOnkoSystemischeTherapieProtokolle? FromValue(
@@ -8552,6 +8731,7 @@ public static class MiiCsOnkoSystemischeTherapieProtokolleExtensions
             _ => null,
         };
 
+    /// <summary>Looks up a concept by its FHIR code, throwing if there is none.</summary>
     /// <param name="code">The FHIR code to look up.</param>
     /// <returns>The matching <see cref="Onkologie.CodeSystems.MiiCsOnkoSystemischeTherapieProtokolle"/>.</returns>
     /// <exception cref="ArgumentException">If no constant has that code.</exception>
@@ -8567,10 +8747,12 @@ public static class MiiCsOnkoSystemischeTherapieProtokolleExtensions
 )]
 public static class MiiCsOnkoTherapieabweichungExtensions
 {
+    /// <summary>Gets the canonical URL of the CodeSystem this concept belongs to.</summary>
     /// <returns>The CodeSystem URL <c>https://www.medizininformatik-initiative.de/fhir/ext/modul-onko/CodeSystem/mii-cs-onko-therapieabweichung</c>.</returns>
     public static string Url(this Onkologie.CodeSystems.MiiCsOnkoTherapieabweichung _) =>
         "https://www.medizininformatik-initiative.de/fhir/ext/modul-onko/CodeSystem/mii-cs-onko-therapieabweichung";
 
+    /// <summary>Gets the FHIR code of this concept.</summary>
     /// <returns>The FHIR code for this concept.</returns>
     public static string Code(this Onkologie.CodeSystems.MiiCsOnkoTherapieabweichung value) =>
         value switch
@@ -8581,6 +8763,7 @@ public static class MiiCsOnkoTherapieabweichungExtensions
             _ => throw new ArgumentOutOfRangeException(nameof(value), value, null),
         };
 
+    /// <summary>Gets the display label of this concept.</summary>
     /// <returns>The display label for this concept, or <c>null</c> if none.</returns>
     public static string? Display(this Onkologie.CodeSystems.MiiCsOnkoTherapieabweichung value) =>
         value switch
@@ -8591,10 +8774,12 @@ public static class MiiCsOnkoTherapieabweichungExtensions
             _ => throw new ArgumentOutOfRangeException(nameof(value), value, null),
         };
 
+    /// <summary>Creates a <see cref="Coding"/> with the system, code, and display of this concept.</summary>
     /// <returns>A new <see cref="Coding"/> for this concept.</returns>
     public static Coding Coding(this Onkologie.CodeSystems.MiiCsOnkoTherapieabweichung value) =>
         new(value.Url(), value.Code(), value.Display());
 
+    /// <summary>Looks up a concept by its FHIR code.</summary>
     /// <param name="code">The FHIR code to look up.</param>
     /// <returns>The matching <see cref="Onkologie.CodeSystems.MiiCsOnkoTherapieabweichung"/>, or <c>null</c> if none matches.</returns>
     public static Onkologie.CodeSystems.MiiCsOnkoTherapieabweichung? FromValue(string code) =>
@@ -8606,6 +8791,7 @@ public static class MiiCsOnkoTherapieabweichungExtensions
             _ => null,
         };
 
+    /// <summary>Looks up a concept by its FHIR code, throwing if there is none.</summary>
     /// <param name="code">The FHIR code to look up.</param>
     /// <returns>The matching <see cref="Onkologie.CodeSystems.MiiCsOnkoTherapieabweichung"/>.</returns>
     /// <exception cref="ArgumentException">If no constant has that code.</exception>
@@ -8620,10 +8806,12 @@ public static class MiiCsOnkoTherapieabweichungExtensions
 )]
 public static class MiiCsOnkoTherapieplanungTypExtensions
 {
+    /// <summary>Gets the canonical URL of the CodeSystem this concept belongs to.</summary>
     /// <returns>The CodeSystem URL <c>https://www.medizininformatik-initiative.de/fhir/ext/modul-onko/CodeSystem/mii-cs-onko-therapieplanung-typ</c>.</returns>
     public static string Url(this Onkologie.CodeSystems.MiiCsOnkoTherapieplanungTyp _) =>
         "https://www.medizininformatik-initiative.de/fhir/ext/modul-onko/CodeSystem/mii-cs-onko-therapieplanung-typ";
 
+    /// <summary>Gets the FHIR code of this concept.</summary>
     /// <returns>The FHIR code for this concept.</returns>
     public static string Code(this Onkologie.CodeSystems.MiiCsOnkoTherapieplanungTyp value) =>
         value switch
@@ -8635,6 +8823,7 @@ public static class MiiCsOnkoTherapieplanungTypExtensions
             _ => throw new ArgumentOutOfRangeException(nameof(value), value, null),
         };
 
+    /// <summary>Gets the display label of this concept.</summary>
     /// <returns>The display label for this concept, or <c>null</c> if none.</returns>
     public static string? Display(this Onkologie.CodeSystems.MiiCsOnkoTherapieplanungTyp value) =>
         value switch
@@ -8650,10 +8839,12 @@ public static class MiiCsOnkoTherapieplanungTypExtensions
             _ => throw new ArgumentOutOfRangeException(nameof(value), value, null),
         };
 
+    /// <summary>Creates a <see cref="Coding"/> with the system, code, and display of this concept.</summary>
     /// <returns>A new <see cref="Coding"/> for this concept.</returns>
     public static Coding Coding(this Onkologie.CodeSystems.MiiCsOnkoTherapieplanungTyp value) =>
         new(value.Url(), value.Code(), value.Display());
 
+    /// <summary>Looks up a concept by its FHIR code.</summary>
     /// <param name="code">The FHIR code to look up.</param>
     /// <returns>The matching <see cref="Onkologie.CodeSystems.MiiCsOnkoTherapieplanungTyp"/>, or <c>null</c> if none matches.</returns>
     public static Onkologie.CodeSystems.MiiCsOnkoTherapieplanungTyp? FromValue(string code) =>
@@ -8666,6 +8857,7 @@ public static class MiiCsOnkoTherapieplanungTypExtensions
             _ => null,
         };
 
+    /// <summary>Looks up a concept by its FHIR code, throwing if there is none.</summary>
     /// <param name="code">The FHIR code to look up.</param>
     /// <returns>The matching <see cref="Onkologie.CodeSystems.MiiCsOnkoTherapieplanungTyp"/>.</returns>
     /// <exception cref="ArgumentException">If no constant has that code.</exception>
@@ -8680,10 +8872,12 @@ public static class MiiCsOnkoTherapieplanungTypExtensions
 )]
 public static class MiiCsOnkoTherapieEndeGrundExtensions
 {
+    /// <summary>Gets the canonical URL of the CodeSystem this concept belongs to.</summary>
     /// <returns>The CodeSystem URL <c>https://www.medizininformatik-initiative.de/fhir/ext/modul-onko/CodeSystem/mii-cs-onko-therapie-ende-grund</c>.</returns>
     public static string Url(this Onkologie.CodeSystems.MiiCsOnkoTherapieEndeGrund _) =>
         "https://www.medizininformatik-initiative.de/fhir/ext/modul-onko/CodeSystem/mii-cs-onko-therapie-ende-grund";
 
+    /// <summary>Gets the FHIR code of this concept.</summary>
     /// <returns>The FHIR code for this concept.</returns>
     public static string Code(this Onkologie.CodeSystems.MiiCsOnkoTherapieEndeGrund value) =>
         value switch
@@ -8701,6 +8895,7 @@ public static class MiiCsOnkoTherapieEndeGrundExtensions
             _ => throw new ArgumentOutOfRangeException(nameof(value), value, null),
         };
 
+    /// <summary>Gets the display label of this concept.</summary>
     /// <returns>The display label for this concept, or <c>null</c> if none.</returns>
     public static string? Display(this Onkologie.CodeSystems.MiiCsOnkoTherapieEndeGrund value) =>
         value switch
@@ -8722,10 +8917,12 @@ public static class MiiCsOnkoTherapieEndeGrundExtensions
             _ => throw new ArgumentOutOfRangeException(nameof(value), value, null),
         };
 
+    /// <summary>Creates a <see cref="Coding"/> with the system, code, and display of this concept.</summary>
     /// <returns>A new <see cref="Coding"/> for this concept.</returns>
     public static Coding Coding(this Onkologie.CodeSystems.MiiCsOnkoTherapieEndeGrund value) =>
         new(value.Url(), value.Code(), value.Display());
 
+    /// <summary>Looks up a concept by its FHIR code.</summary>
     /// <param name="code">The FHIR code to look up.</param>
     /// <returns>The matching <see cref="Onkologie.CodeSystems.MiiCsOnkoTherapieEndeGrund"/>, or <c>null</c> if none matches.</returns>
     public static Onkologie.CodeSystems.MiiCsOnkoTherapieEndeGrund? FromValue(string code) =>
@@ -8744,6 +8941,7 @@ public static class MiiCsOnkoTherapieEndeGrundExtensions
             _ => null,
         };
 
+    /// <summary>Looks up a concept by its FHIR code, throwing if there is none.</summary>
     /// <param name="code">The FHIR code to look up.</param>
     /// <returns>The matching <see cref="Onkologie.CodeSystems.MiiCsOnkoTherapieEndeGrund"/>.</returns>
     /// <exception cref="ArgumentException">If no constant has that code.</exception>
@@ -8758,10 +8956,12 @@ public static class MiiCsOnkoTherapieEndeGrundExtensions
 )]
 public static class MiiCsOnkoTherapieStellungzuropExtensions
 {
+    /// <summary>Gets the canonical URL of the CodeSystem this concept belongs to.</summary>
     /// <returns>The CodeSystem URL <c>https://www.medizininformatik-initiative.de/fhir/ext/modul-onko/CodeSystem/mii-cs-onko-therapie-stellungzurop</c>.</returns>
     public static string Url(this Onkologie.CodeSystems.MiiCsOnkoTherapieStellungzurop _) =>
         "https://www.medizininformatik-initiative.de/fhir/ext/modul-onko/CodeSystem/mii-cs-onko-therapie-stellungzurop";
 
+    /// <summary>Gets the FHIR code of this concept.</summary>
     /// <returns>The FHIR code for this concept.</returns>
     public static string Code(this Onkologie.CodeSystems.MiiCsOnkoTherapieStellungzurop value) =>
         value switch
@@ -8775,6 +8975,7 @@ public static class MiiCsOnkoTherapieStellungzuropExtensions
             _ => throw new ArgumentOutOfRangeException(nameof(value), value, null),
         };
 
+    /// <summary>Gets the display label of this concept.</summary>
     /// <returns>The display label for this concept, or <c>null</c> if none.</returns>
     public static string? Display(
         this Onkologie.CodeSystems.MiiCsOnkoTherapieStellungzurop value
@@ -8791,10 +8992,12 @@ public static class MiiCsOnkoTherapieStellungzuropExtensions
             _ => throw new ArgumentOutOfRangeException(nameof(value), value, null),
         };
 
+    /// <summary>Creates a <see cref="Coding"/> with the system, code, and display of this concept.</summary>
     /// <returns>A new <see cref="Coding"/> for this concept.</returns>
     public static Coding Coding(this Onkologie.CodeSystems.MiiCsOnkoTherapieStellungzurop value) =>
         new(value.Url(), value.Code(), value.Display());
 
+    /// <summary>Looks up a concept by its FHIR code.</summary>
     /// <param name="code">The FHIR code to look up.</param>
     /// <returns>The matching <see cref="Onkologie.CodeSystems.MiiCsOnkoTherapieStellungzurop"/>, or <c>null</c> if none matches.</returns>
     public static Onkologie.CodeSystems.MiiCsOnkoTherapieStellungzurop? FromValue(string code) =>
@@ -8809,6 +9012,7 @@ public static class MiiCsOnkoTherapieStellungzuropExtensions
             _ => null,
         };
 
+    /// <summary>Looks up a concept by its FHIR code, throwing if there is none.</summary>
     /// <param name="code">The FHIR code to look up.</param>
     /// <returns>The matching <see cref="Onkologie.CodeSystems.MiiCsOnkoTherapieStellungzurop"/>.</returns>
     /// <exception cref="ArgumentException">If no constant has that code.</exception>
@@ -8824,10 +9028,12 @@ public static class MiiCsOnkoTherapieStellungzuropExtensions
 )]
 public static class MiiCsOnkoTherapieTypExtensions
 {
+    /// <summary>Gets the canonical URL of the CodeSystem this concept belongs to.</summary>
     /// <returns>The CodeSystem URL <c>https://www.medizininformatik-initiative.de/fhir/ext/modul-onko/CodeSystem/mii-cs-onko-therapie-typ</c>.</returns>
     public static string Url(this Onkologie.CodeSystems.MiiCsOnkoTherapieTyp _) =>
         "https://www.medizininformatik-initiative.de/fhir/ext/modul-onko/CodeSystem/mii-cs-onko-therapie-typ";
 
+    /// <summary>Gets the FHIR code of this concept.</summary>
     /// <returns>The FHIR code for this concept.</returns>
     public static string Code(this Onkologie.CodeSystems.MiiCsOnkoTherapieTyp value) =>
         value switch
@@ -8851,6 +9057,7 @@ public static class MiiCsOnkoTherapieTypExtensions
             _ => throw new ArgumentOutOfRangeException(nameof(value), value, null),
         };
 
+    /// <summary>Gets the display label of this concept.</summary>
     /// <returns>The display label for this concept, or <c>null</c> if none.</returns>
     public static string? Display(this Onkologie.CodeSystems.MiiCsOnkoTherapieTyp value) =>
         value switch
@@ -8879,10 +9086,12 @@ public static class MiiCsOnkoTherapieTypExtensions
             _ => throw new ArgumentOutOfRangeException(nameof(value), value, null),
         };
 
+    /// <summary>Creates a <see cref="Coding"/> with the system, code, and display of this concept.</summary>
     /// <returns>A new <see cref="Coding"/> for this concept.</returns>
     public static Coding Coding(this Onkologie.CodeSystems.MiiCsOnkoTherapieTyp value) =>
         new(value.Url(), value.Code(), value.Display());
 
+    /// <summary>Looks up a concept by its FHIR code.</summary>
     /// <param name="code">The FHIR code to look up.</param>
     /// <returns>The matching <see cref="Onkologie.CodeSystems.MiiCsOnkoTherapieTyp"/>, or <c>null</c> if none matches.</returns>
     public static Onkologie.CodeSystems.MiiCsOnkoTherapieTyp? FromValue(string code) =>
@@ -8907,6 +9116,7 @@ public static class MiiCsOnkoTherapieTypExtensions
             _ => null,
         };
 
+    /// <summary>Looks up a concept by its FHIR code, throwing if there is none.</summary>
     /// <param name="code">The FHIR code to look up.</param>
     /// <returns>The matching <see cref="Onkologie.CodeSystems.MiiCsOnkoTherapieTyp"/>.</returns>
     /// <exception cref="ArgumentException">If no constant has that code.</exception>
@@ -8921,10 +9131,12 @@ public static class MiiCsOnkoTherapieTypExtensions
 )]
 public static class MiiCsOnkoTnmFormelExtensions
 {
+    /// <summary>Gets the canonical URL of the CodeSystem this concept belongs to.</summary>
     /// <returns>The CodeSystem URL <c>https://www.medizininformatik-initiative.de/fhir/ext/modul-onko/CodeSystem/mii-cs-onko-tnm-formel</c>.</returns>
     public static string Url(this Onkologie.CodeSystems.MiiCsOnkoTnmFormel _) =>
         "https://www.medizininformatik-initiative.de/fhir/ext/modul-onko/CodeSystem/mii-cs-onko-tnm-formel";
 
+    /// <summary>Gets the FHIR code of this concept.</summary>
     /// <returns>The FHIR code for this concept.</returns>
     public static string Code(this Onkologie.CodeSystems.MiiCsOnkoTnmFormel value) =>
         value switch
@@ -8933,6 +9145,7 @@ public static class MiiCsOnkoTnmFormelExtensions
             _ => throw new ArgumentOutOfRangeException(nameof(value), value, null),
         };
 
+    /// <summary>Gets the display label of this concept.</summary>
     /// <returns>The display label for this concept, or <c>null</c> if none.</returns>
     public static string? Display(this Onkologie.CodeSystems.MiiCsOnkoTnmFormel value) =>
         value switch
@@ -8941,10 +9154,12 @@ public static class MiiCsOnkoTnmFormelExtensions
             _ => throw new ArgumentOutOfRangeException(nameof(value), value, null),
         };
 
+    /// <summary>Creates a <see cref="Coding"/> with the system, code, and display of this concept.</summary>
     /// <returns>A new <see cref="Coding"/> for this concept.</returns>
     public static Coding Coding(this Onkologie.CodeSystems.MiiCsOnkoTnmFormel value) =>
         new(value.Url(), value.Code(), value.Display());
 
+    /// <summary>Looks up a concept by its FHIR code.</summary>
     /// <param name="code">The FHIR code to look up.</param>
     /// <returns>The matching <see cref="Onkologie.CodeSystems.MiiCsOnkoTnmFormel"/>, or <c>null</c> if none matches.</returns>
     public static Onkologie.CodeSystems.MiiCsOnkoTnmFormel? FromValue(string code) =>
@@ -8954,6 +9169,7 @@ public static class MiiCsOnkoTnmFormelExtensions
             _ => null,
         };
 
+    /// <summary>Looks up a concept by its FHIR code, throwing if there is none.</summary>
     /// <param name="code">The FHIR code to look up.</param>
     /// <returns>The matching <see cref="Onkologie.CodeSystems.MiiCsOnkoTnmFormel"/>.</returns>
     /// <exception cref="ArgumentException">If no constant has that code.</exception>
@@ -8968,10 +9184,12 @@ public static class MiiCsOnkoTnmFormelExtensions
 )]
 public static class MiiCsOnkoTnmInSituAnteilExtensions
 {
+    /// <summary>Gets the canonical URL of the CodeSystem this concept belongs to.</summary>
     /// <returns>The CodeSystem URL <c>https://www.medizininformatik-initiative.de/fhir/ext/modul-onko/CodeSystem/mii-cs-onko-tnm-in-situ-anteil</c>.</returns>
     public static string Url(this Onkologie.CodeSystems.MiiCsOnkoTnmInSituAnteil _) =>
         "https://www.medizininformatik-initiative.de/fhir/ext/modul-onko/CodeSystem/mii-cs-onko-tnm-in-situ-anteil";
 
+    /// <summary>Gets the FHIR code of this concept.</summary>
     /// <returns>The FHIR code for this concept.</returns>
     public static string Code(this Onkologie.CodeSystems.MiiCsOnkoTnmInSituAnteil value) =>
         value switch
@@ -8980,6 +9198,7 @@ public static class MiiCsOnkoTnmInSituAnteilExtensions
             _ => throw new ArgumentOutOfRangeException(nameof(value), value, null),
         };
 
+    /// <summary>Gets the display label of this concept.</summary>
     /// <returns>The display label for this concept, or <c>null</c> if none.</returns>
     public static string? Display(this Onkologie.CodeSystems.MiiCsOnkoTnmInSituAnteil value) =>
         value switch
@@ -8988,10 +9207,12 @@ public static class MiiCsOnkoTnmInSituAnteilExtensions
             _ => throw new ArgumentOutOfRangeException(nameof(value), value, null),
         };
 
+    /// <summary>Creates a <see cref="Coding"/> with the system, code, and display of this concept.</summary>
     /// <returns>A new <see cref="Coding"/> for this concept.</returns>
     public static Coding Coding(this Onkologie.CodeSystems.MiiCsOnkoTnmInSituAnteil value) =>
         new(value.Url(), value.Code(), value.Display());
 
+    /// <summary>Looks up a concept by its FHIR code.</summary>
     /// <param name="code">The FHIR code to look up.</param>
     /// <returns>The matching <see cref="Onkologie.CodeSystems.MiiCsOnkoTnmInSituAnteil"/>, or <c>null</c> if none matches.</returns>
     public static Onkologie.CodeSystems.MiiCsOnkoTnmInSituAnteil? FromValue(string code) =>
@@ -9001,6 +9222,7 @@ public static class MiiCsOnkoTnmInSituAnteilExtensions
             _ => null,
         };
 
+    /// <summary>Looks up a concept by its FHIR code, throwing if there is none.</summary>
     /// <param name="code">The FHIR code to look up.</param>
     /// <returns>The matching <see cref="Onkologie.CodeSystems.MiiCsOnkoTnmInSituAnteil"/>.</returns>
     /// <exception cref="ArgumentException">If no constant has that code.</exception>
@@ -9015,10 +9237,12 @@ public static class MiiCsOnkoTnmInSituAnteilExtensions
 )]
 public static class MiiCsOnkoTnmUiccExtensions
 {
+    /// <summary>Gets the canonical URL of the CodeSystem this concept belongs to.</summary>
     /// <returns>The CodeSystem URL <c>https://www.uicc.org/resources/tnm</c>.</returns>
     public static string Url(this Onkologie.CodeSystems.MiiCsOnkoTnmUicc _) =>
         "https://www.uicc.org/resources/tnm";
 
+    /// <summary>Gets the FHIR code of this concept.</summary>
     /// <returns>The FHIR code for this concept.</returns>
     public static string Code(this Onkologie.CodeSystems.MiiCsOnkoTnmUicc value) =>
         value switch
@@ -9165,6 +9389,7 @@ public static class MiiCsOnkoTnmUiccExtensions
             _ => throw new ArgumentOutOfRangeException(nameof(value), value, null),
         };
 
+    /// <summary>Gets the display label of this concept.</summary>
     /// <returns>The display label for this concept, or <c>null</c> if none.</returns>
     public static string? Display(this Onkologie.CodeSystems.MiiCsOnkoTnmUicc value) =>
         value switch
@@ -9311,10 +9536,12 @@ public static class MiiCsOnkoTnmUiccExtensions
             _ => throw new ArgumentOutOfRangeException(nameof(value), value, null),
         };
 
+    /// <summary>Creates a <see cref="Coding"/> with the system, code, and display of this concept.</summary>
     /// <returns>A new <see cref="Coding"/> for this concept.</returns>
     public static Coding Coding(this Onkologie.CodeSystems.MiiCsOnkoTnmUicc value) =>
         new(value.Url(), value.Code(), value.Display());
 
+    /// <summary>Looks up a concept by its FHIR code.</summary>
     /// <param name="code">The FHIR code to look up.</param>
     /// <returns>The matching <see cref="Onkologie.CodeSystems.MiiCsOnkoTnmUicc"/>, or <c>null</c> if none matches.</returns>
     public static Onkologie.CodeSystems.MiiCsOnkoTnmUicc? FromValue(string code) =>
@@ -9462,6 +9689,7 @@ public static class MiiCsOnkoTnmUiccExtensions
             _ => null,
         };
 
+    /// <summary>Looks up a concept by its FHIR code, throwing if there is none.</summary>
     /// <param name="code">The FHIR code to look up.</param>
     /// <returns>The matching <see cref="Onkologie.CodeSystems.MiiCsOnkoTnmUicc"/>.</returns>
     /// <exception cref="ArgumentException">If no constant has that code.</exception>
@@ -9476,10 +9704,12 @@ public static class MiiCsOnkoTnmUiccExtensions
 )]
 public static class MiiCsOnkoTnmVersionExtensions
 {
+    /// <summary>Gets the canonical URL of the CodeSystem this concept belongs to.</summary>
     /// <returns>The CodeSystem URL <c>https://www.medizininformatik-initiative.de/fhir/ext/modul-onko/CodeSystem/mii-cs-onko-tnm-version</c>.</returns>
     public static string Url(this Onkologie.CodeSystems.MiiCsOnkoTnmVersion _) =>
         "https://www.medizininformatik-initiative.de/fhir/ext/modul-onko/CodeSystem/mii-cs-onko-tnm-version";
 
+    /// <summary>Gets the FHIR code of this concept.</summary>
     /// <returns>The FHIR code for this concept.</returns>
     public static string Code(this Onkologie.CodeSystems.MiiCsOnkoTnmVersion value) =>
         value switch
@@ -9496,6 +9726,7 @@ public static class MiiCsOnkoTnmVersionExtensions
             _ => throw new ArgumentOutOfRangeException(nameof(value), value, null),
         };
 
+    /// <summary>Gets the display label of this concept.</summary>
     /// <returns>The display label for this concept, or <c>null</c> if none.</returns>
     public static string? Display(this Onkologie.CodeSystems.MiiCsOnkoTnmVersion value) =>
         value switch
@@ -9512,10 +9743,12 @@ public static class MiiCsOnkoTnmVersionExtensions
             _ => throw new ArgumentOutOfRangeException(nameof(value), value, null),
         };
 
+    /// <summary>Creates a <see cref="Coding"/> with the system, code, and display of this concept.</summary>
     /// <returns>A new <see cref="Coding"/> for this concept.</returns>
     public static Coding Coding(this Onkologie.CodeSystems.MiiCsOnkoTnmVersion value) =>
         new(value.Url(), value.Code(), value.Display());
 
+    /// <summary>Looks up a concept by its FHIR code.</summary>
     /// <param name="code">The FHIR code to look up.</param>
     /// <returns>The matching <see cref="Onkologie.CodeSystems.MiiCsOnkoTnmVersion"/>, or <c>null</c> if none matches.</returns>
     public static Onkologie.CodeSystems.MiiCsOnkoTnmVersion? FromValue(string code) =>
@@ -9533,6 +9766,7 @@ public static class MiiCsOnkoTnmVersionExtensions
             _ => null,
         };
 
+    /// <summary>Looks up a concept by its FHIR code, throwing if there is none.</summary>
     /// <param name="code">The FHIR code to look up.</param>
     /// <returns>The matching <see cref="Onkologie.CodeSystems.MiiCsOnkoTnmVersion"/>.</returns>
     /// <exception cref="ArgumentException">If no constant has that code.</exception>
@@ -9547,10 +9781,12 @@ public static class MiiCsOnkoTnmVersionExtensions
 )]
 public static class MiiCsOnkoTodExtensions
 {
+    /// <summary>Gets the canonical URL of the CodeSystem this concept belongs to.</summary>
     /// <returns>The CodeSystem URL <c>https://www.medizininformatik-initiative.de/fhir/ext/modul-onko/CodeSystem/mii-cs-onko-tod</c>.</returns>
     public static string Url(this Onkologie.CodeSystems.MiiCsOnkoTod _) =>
         "https://www.medizininformatik-initiative.de/fhir/ext/modul-onko/CodeSystem/mii-cs-onko-tod";
 
+    /// <summary>Gets the FHIR code of this concept.</summary>
     /// <returns>The FHIR code for this concept.</returns>
     public static string Code(this Onkologie.CodeSystems.MiiCsOnkoTod value) =>
         value switch
@@ -9561,6 +9797,7 @@ public static class MiiCsOnkoTodExtensions
             _ => throw new ArgumentOutOfRangeException(nameof(value), value, null),
         };
 
+    /// <summary>Gets the display label of this concept.</summary>
     /// <returns>The display label for this concept, or <c>null</c> if none.</returns>
     public static string? Display(this Onkologie.CodeSystems.MiiCsOnkoTod value) =>
         value switch
@@ -9573,10 +9810,12 @@ public static class MiiCsOnkoTodExtensions
             _ => throw new ArgumentOutOfRangeException(nameof(value), value, null),
         };
 
+    /// <summary>Creates a <see cref="Coding"/> with the system, code, and display of this concept.</summary>
     /// <returns>A new <see cref="Coding"/> for this concept.</returns>
     public static Coding Coding(this Onkologie.CodeSystems.MiiCsOnkoTod value) =>
         new(value.Url(), value.Code(), value.Display());
 
+    /// <summary>Looks up a concept by its FHIR code.</summary>
     /// <param name="code">The FHIR code to look up.</param>
     /// <returns>The matching <see cref="Onkologie.CodeSystems.MiiCsOnkoTod"/>, or <c>null</c> if none matches.</returns>
     public static Onkologie.CodeSystems.MiiCsOnkoTod? FromValue(string code) =>
@@ -9588,6 +9827,7 @@ public static class MiiCsOnkoTodExtensions
             _ => null,
         };
 
+    /// <summary>Looks up a concept by its FHIR code, throwing if there is none.</summary>
     /// <param name="code">The FHIR code to look up.</param>
     /// <returns>The matching <see cref="Onkologie.CodeSystems.MiiCsOnkoTod"/>.</returns>
     /// <exception cref="ArgumentException">If no constant has that code.</exception>
@@ -9602,10 +9842,12 @@ public static class MiiCsOnkoTodExtensions
 )]
 public static class MiiCsOnkoVerlaufFernmetastasenExtensions
 {
+    /// <summary>Gets the canonical URL of the CodeSystem this concept belongs to.</summary>
     /// <returns>The CodeSystem URL <c>https://www.medizininformatik-initiative.de/fhir/ext/modul-onko/CodeSystem/mii-cs-onko-verlauf-fernmetastasen</c>.</returns>
     public static string Url(this Onkologie.CodeSystems.MiiCsOnkoVerlaufFernmetastasen _) =>
         "https://www.medizininformatik-initiative.de/fhir/ext/modul-onko/CodeSystem/mii-cs-onko-verlauf-fernmetastasen";
 
+    /// <summary>Gets the FHIR code of this concept.</summary>
     /// <returns>The FHIR code for this concept.</returns>
     public static string Code(this Onkologie.CodeSystems.MiiCsOnkoVerlaufFernmetastasen value) =>
         value switch
@@ -9621,6 +9863,7 @@ public static class MiiCsOnkoVerlaufFernmetastasenExtensions
             _ => throw new ArgumentOutOfRangeException(nameof(value), value, null),
         };
 
+    /// <summary>Gets the display label of this concept.</summary>
     /// <returns>The display label for this concept, or <c>null</c> if none.</returns>
     public static string? Display(
         this Onkologie.CodeSystems.MiiCsOnkoVerlaufFernmetastasen value
@@ -9640,10 +9883,12 @@ public static class MiiCsOnkoVerlaufFernmetastasenExtensions
             _ => throw new ArgumentOutOfRangeException(nameof(value), value, null),
         };
 
+    /// <summary>Creates a <see cref="Coding"/> with the system, code, and display of this concept.</summary>
     /// <returns>A new <see cref="Coding"/> for this concept.</returns>
     public static Coding Coding(this Onkologie.CodeSystems.MiiCsOnkoVerlaufFernmetastasen value) =>
         new(value.Url(), value.Code(), value.Display());
 
+    /// <summary>Looks up a concept by its FHIR code.</summary>
     /// <param name="code">The FHIR code to look up.</param>
     /// <returns>The matching <see cref="Onkologie.CodeSystems.MiiCsOnkoVerlaufFernmetastasen"/>, or <c>null</c> if none matches.</returns>
     public static Onkologie.CodeSystems.MiiCsOnkoVerlaufFernmetastasen? FromValue(string code) =>
@@ -9660,6 +9905,7 @@ public static class MiiCsOnkoVerlaufFernmetastasenExtensions
             _ => null,
         };
 
+    /// <summary>Looks up a concept by its FHIR code, throwing if there is none.</summary>
     /// <param name="code">The FHIR code to look up.</param>
     /// <returns>The matching <see cref="Onkologie.CodeSystems.MiiCsOnkoVerlaufFernmetastasen"/>.</returns>
     /// <exception cref="ArgumentException">If no constant has that code.</exception>
@@ -9675,10 +9921,12 @@ public static class MiiCsOnkoVerlaufFernmetastasenExtensions
 )]
 public static class MiiCsOnkoVerlaufGesamtbeurteilungExtensions
 {
+    /// <summary>Gets the canonical URL of the CodeSystem this concept belongs to.</summary>
     /// <returns>The CodeSystem URL <c>https://www.medizininformatik-initiative.de/fhir/ext/modul-onko/CodeSystem/mii-cs-onko-verlauf-gesamtbeurteilung</c>.</returns>
     public static string Url(this Onkologie.CodeSystems.MiiCsOnkoVerlaufGesamtbeurteilung _) =>
         "https://www.medizininformatik-initiative.de/fhir/ext/modul-onko/CodeSystem/mii-cs-onko-verlauf-gesamtbeurteilung";
 
+    /// <summary>Gets the FHIR code of this concept.</summary>
     /// <returns>The FHIR code for this concept.</returns>
     public static string Code(this Onkologie.CodeSystems.MiiCsOnkoVerlaufGesamtbeurteilung value) =>
         value switch
@@ -9696,6 +9944,7 @@ public static class MiiCsOnkoVerlaufGesamtbeurteilungExtensions
             _ => throw new ArgumentOutOfRangeException(nameof(value), value, null),
         };
 
+    /// <summary>Gets the display label of this concept.</summary>
     /// <returns>The display label for this concept, or <c>null</c> if none.</returns>
     public static string? Display(
         this Onkologie.CodeSystems.MiiCsOnkoVerlaufGesamtbeurteilung value
@@ -9720,11 +9969,13 @@ public static class MiiCsOnkoVerlaufGesamtbeurteilungExtensions
             _ => throw new ArgumentOutOfRangeException(nameof(value), value, null),
         };
 
+    /// <summary>Creates a <see cref="Coding"/> with the system, code, and display of this concept.</summary>
     /// <returns>A new <see cref="Coding"/> for this concept.</returns>
     public static Coding Coding(
         this Onkologie.CodeSystems.MiiCsOnkoVerlaufGesamtbeurteilung value
     ) => new(value.Url(), value.Code(), value.Display());
 
+    /// <summary>Looks up a concept by its FHIR code.</summary>
     /// <param name="code">The FHIR code to look up.</param>
     /// <returns>The matching <see cref="Onkologie.CodeSystems.MiiCsOnkoVerlaufGesamtbeurteilung"/>, or <c>null</c> if none matches.</returns>
     public static Onkologie.CodeSystems.MiiCsOnkoVerlaufGesamtbeurteilung? FromValue(string code) =>
@@ -9743,6 +9994,7 @@ public static class MiiCsOnkoVerlaufGesamtbeurteilungExtensions
             _ => null,
         };
 
+    /// <summary>Looks up a concept by its FHIR code, throwing if there is none.</summary>
     /// <param name="code">The FHIR code to look up.</param>
     /// <returns>The matching <see cref="Onkologie.CodeSystems.MiiCsOnkoVerlaufGesamtbeurteilung"/>.</returns>
     /// <exception cref="ArgumentException">If no constant has that code.</exception>
@@ -9758,10 +10010,12 @@ public static class MiiCsOnkoVerlaufGesamtbeurteilungExtensions
 )]
 public static class MiiCsOnkoVerlaufLymphknotenExtensions
 {
+    /// <summary>Gets the canonical URL of the CodeSystem this concept belongs to.</summary>
     /// <returns>The CodeSystem URL <c>https://www.medizininformatik-initiative.de/fhir/ext/modul-onko/CodeSystem/mii-cs-onko-verlauf-lymphknoten</c>.</returns>
     public static string Url(this Onkologie.CodeSystems.MiiCsOnkoVerlaufLymphknoten _) =>
         "https://www.medizininformatik-initiative.de/fhir/ext/modul-onko/CodeSystem/mii-cs-onko-verlauf-lymphknoten";
 
+    /// <summary>Gets the FHIR code of this concept.</summary>
     /// <returns>The FHIR code for this concept.</returns>
     public static string Code(this Onkologie.CodeSystems.MiiCsOnkoVerlaufLymphknoten value) =>
         value switch
@@ -9777,6 +10031,7 @@ public static class MiiCsOnkoVerlaufLymphknotenExtensions
             _ => throw new ArgumentOutOfRangeException(nameof(value), value, null),
         };
 
+    /// <summary>Gets the display label of this concept.</summary>
     /// <returns>The display label for this concept, or <c>null</c> if none.</returns>
     public static string? Display(this Onkologie.CodeSystems.MiiCsOnkoVerlaufLymphknoten value) =>
         value switch
@@ -9797,10 +10052,12 @@ public static class MiiCsOnkoVerlaufLymphknotenExtensions
             _ => throw new ArgumentOutOfRangeException(nameof(value), value, null),
         };
 
+    /// <summary>Creates a <see cref="Coding"/> with the system, code, and display of this concept.</summary>
     /// <returns>A new <see cref="Coding"/> for this concept.</returns>
     public static Coding Coding(this Onkologie.CodeSystems.MiiCsOnkoVerlaufLymphknoten value) =>
         new(value.Url(), value.Code(), value.Display());
 
+    /// <summary>Looks up a concept by its FHIR code.</summary>
     /// <param name="code">The FHIR code to look up.</param>
     /// <returns>The matching <see cref="Onkologie.CodeSystems.MiiCsOnkoVerlaufLymphknoten"/>, or <c>null</c> if none matches.</returns>
     public static Onkologie.CodeSystems.MiiCsOnkoVerlaufLymphknoten? FromValue(string code) =>
@@ -9817,6 +10074,7 @@ public static class MiiCsOnkoVerlaufLymphknotenExtensions
             _ => null,
         };
 
+    /// <summary>Looks up a concept by its FHIR code, throwing if there is none.</summary>
     /// <param name="code">The FHIR code to look up.</param>
     /// <returns>The matching <see cref="Onkologie.CodeSystems.MiiCsOnkoVerlaufLymphknoten"/>.</returns>
     /// <exception cref="ArgumentException">If no constant has that code.</exception>
@@ -9831,10 +10089,12 @@ public static class MiiCsOnkoVerlaufLymphknotenExtensions
 )]
 public static class MiiCsOnkoVerlaufPrimaertumorExtensions
 {
+    /// <summary>Gets the canonical URL of the CodeSystem this concept belongs to.</summary>
     /// <returns>The CodeSystem URL <c>https://www.medizininformatik-initiative.de/fhir/ext/modul-onko/CodeSystem/mii-cs-onko-verlauf-primaertumor</c>.</returns>
     public static string Url(this Onkologie.CodeSystems.MiiCsOnkoVerlaufPrimaertumor _) =>
         "https://www.medizininformatik-initiative.de/fhir/ext/modul-onko/CodeSystem/mii-cs-onko-verlauf-primaertumor";
 
+    /// <summary>Gets the FHIR code of this concept.</summary>
     /// <returns>The FHIR code for this concept.</returns>
     public static string Code(this Onkologie.CodeSystems.MiiCsOnkoVerlaufPrimaertumor value) =>
         value switch
@@ -9850,6 +10110,7 @@ public static class MiiCsOnkoVerlaufPrimaertumorExtensions
             _ => throw new ArgumentOutOfRangeException(nameof(value), value, null),
         };
 
+    /// <summary>Gets the display label of this concept.</summary>
     /// <returns>The display label for this concept, or <c>null</c> if none.</returns>
     public static string? Display(this Onkologie.CodeSystems.MiiCsOnkoVerlaufPrimaertumor value) =>
         value switch
@@ -9867,10 +10128,12 @@ public static class MiiCsOnkoVerlaufPrimaertumorExtensions
             _ => throw new ArgumentOutOfRangeException(nameof(value), value, null),
         };
 
+    /// <summary>Creates a <see cref="Coding"/> with the system, code, and display of this concept.</summary>
     /// <returns>A new <see cref="Coding"/> for this concept.</returns>
     public static Coding Coding(this Onkologie.CodeSystems.MiiCsOnkoVerlaufPrimaertumor value) =>
         new(value.Url(), value.Code(), value.Display());
 
+    /// <summary>Looks up a concept by its FHIR code.</summary>
     /// <param name="code">The FHIR code to look up.</param>
     /// <returns>The matching <see cref="Onkologie.CodeSystems.MiiCsOnkoVerlaufPrimaertumor"/>, or <c>null</c> if none matches.</returns>
     public static Onkologie.CodeSystems.MiiCsOnkoVerlaufPrimaertumor? FromValue(string code) =>
@@ -9887,6 +10150,7 @@ public static class MiiCsOnkoVerlaufPrimaertumorExtensions
             _ => null,
         };
 
+    /// <summary>Looks up a concept by its FHIR code, throwing if there is none.</summary>
     /// <param name="code">The FHIR code to look up.</param>
     /// <returns>The matching <see cref="Onkologie.CodeSystems.MiiCsOnkoVerlaufPrimaertumor"/>.</returns>
     /// <exception cref="ArgumentException">If no constant has that code.</exception>
@@ -9902,10 +10166,12 @@ public static class MiiCsOnkoVerlaufPrimaertumorExtensions
 )]
 public static class MiiCsOnkoWeitereKlassifikationenObdsExtensions
 {
+    /// <summary>Gets the canonical URL of the CodeSystem this concept belongs to.</summary>
     /// <returns>The CodeSystem URL <c>https://www.medizininformatik-initiative.de/fhir/ext/modul-onko/CodeSystem/mii-cs-onko-weitere-klassifikationen-obds</c>.</returns>
     public static string Url(this Onkologie.CodeSystems.MiiCsOnkoWeitereKlassifikationenObds _) =>
         "https://www.medizininformatik-initiative.de/fhir/ext/modul-onko/CodeSystem/mii-cs-onko-weitere-klassifikationen-obds";
 
+    /// <summary>Gets the FHIR code of this concept.</summary>
     /// <returns>The FHIR code for this concept.</returns>
     public static string Code(
         this Onkologie.CodeSystems.MiiCsOnkoWeitereKlassifikationenObds value
@@ -10241,6 +10507,7 @@ public static class MiiCsOnkoWeitereKlassifikationenObdsExtensions
             _ => throw new ArgumentOutOfRangeException(nameof(value), value, null),
         };
 
+    /// <summary>Gets the display label of this concept.</summary>
     /// <returns>The display label for this concept, or <c>null</c> if none.</returns>
     public static string? Display(
         this Onkologie.CodeSystems.MiiCsOnkoWeitereKlassifikationenObds value
@@ -10511,11 +10778,13 @@ public static class MiiCsOnkoWeitereKlassifikationenObdsExtensions
             _ => throw new ArgumentOutOfRangeException(nameof(value), value, null),
         };
 
+    /// <summary>Creates a <see cref="Coding"/> with the system, code, and display of this concept.</summary>
     /// <returns>A new <see cref="Coding"/> for this concept.</returns>
     public static Coding Coding(
         this Onkologie.CodeSystems.MiiCsOnkoWeitereKlassifikationenObds value
     ) => new(value.Url(), value.Code(), value.Display());
 
+    /// <summary>Looks up a concept by its FHIR code.</summary>
     /// <param name="code">The FHIR code to look up.</param>
     /// <returns>The matching <see cref="Onkologie.CodeSystems.MiiCsOnkoWeitereKlassifikationenObds"/>, or <c>null</c> if none matches.</returns>
     public static Onkologie.CodeSystems.MiiCsOnkoWeitereKlassifikationenObds? FromValue(
@@ -11066,6 +11335,7 @@ public static class MiiCsOnkoWeitereKlassifikationenObdsExtensions
             _ => null,
         };
 
+    /// <summary>Looks up a concept by its FHIR code, throwing if there is none.</summary>
     /// <param name="code">The FHIR code to look up.</param>
     /// <returns>The matching <see cref="Onkologie.CodeSystems.MiiCsOnkoWeitereKlassifikationenObds"/>.</returns>
     /// <exception cref="ArgumentException">If no constant has that code.</exception>
