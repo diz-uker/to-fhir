@@ -132,7 +132,7 @@
       "DizUker.IgCodegen": {
         "type": "Project",
         "dependencies": {
-          "DizUker.IgCodegen.Core": "[0.2.23, )"
+          "DizUker.IgCodegen.Core": "[0.3.0, )"
         }
       },
       "DizUker.IgCodegen.Core": {
